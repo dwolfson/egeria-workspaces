@@ -160,6 +160,12 @@ What to expect:
   to widen the comparison.
 - **Counts can differ legitimately** when the two ran at different times against changing
   data. Compare runs made close together.
+- **`subscription_staging` shows "Nothing to compare".** Its tables are empty or nearly so (in
+  the 2026-10-21 run, every profiled column was in a table of 10 rows or fewer), so TestGen
+  generates only `Dupe_Rows`, one per table, which is not one of RE's seven types. TestGen
+  proposes those only from data (Required needs more than 10 rows, Unique more than 500), so
+  until the staging tables hold data, the most this database can show is `re_only` rows such
+  as `Row_Ct_Pct`. That is the expected result, not a fault.
 
 `out/` is git-ignored.
 

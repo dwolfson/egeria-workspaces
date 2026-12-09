@@ -1,0 +1,700 @@
+---
+title: SolutionBlueprint - Oracle Database Content Pack [f1061cf4-cd30-4a03-81f9-bfdb54d6f764]
+---
+flowchart TD
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+
+1@{ shape: rounded, label: "*Solution Blueprint*
+**Oracle Database Content Pack**"}
+2@{ shape: rect, label: "*Collection Folder*
+**Content Pack Contents**"}
+2==>|"Collection Membership"|1
+3@{ shape: rect, label: "*Solution Component*
+**Print Survey Report**"}
+1==>|"Collection Membership"|3
+4@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Oracle Database Server**"}
+4==>|"step 3 [Solution Linking Wire]"|3
+5@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for PostgreSQL Relational Database**"}
+5==>|"step 3 [Solution Linking Wire]"|3
+6@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for DuckDB Relational Database**"}
+6==>|"step 3 [Solution Linking Wire]"|3
+7@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Databricks Unity Catalog Server**"}
+7==>|"step 3 [Solution Linking Wire]"|3
+8@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Oracle Relational Database**"}
+8==>|"step 3 [Solution Linking Wire]"|3
+9@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Microsoft SQL Server**"}
+9==>|"step 3 [Solution Linking Wire]"|3
+10@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Db2 for Linux, UNIX and Windows Database Server**"}
+10==>|"step 3 [Solution Linking Wire]"|3
+11@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for File System Directory**"}
+11==>|"step 3 [Solution Linking Wire]"|3
+12@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for PostgreSQL Server**"}
+12==>|"step 3 [Solution Linking Wire]"|3
+13@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Microsoft SQL Server Relational Database**"}
+13==>|"step 3 [Solution Linking Wire]"|3
+14@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Apache Kafka Server**"}
+14==>|"step 3 [Solution Linking Wire]"|3
+15@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Db2 for Linux, UNIX and Windows Relational Database**"}
+15==>|"step 3 [Solution Linking Wire]"|3
+16@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Data Folder**"}
+16==>|"step 3 [Solution Linking Wire]"|3
+17@{ shape: rect, label: "*Solution Component*
+**Create and Survey Governance Action Process for Unity Catalog Server**"}
+17==>|"step 3 [Solution Linking Wire]"|3
+18@{ shape: rect, label: "*Solution Component*
+**File**"}
+3==>|"works with [Solution Linking Wire]"|18
+19@{ shape: rect, label: "*Solution Blueprint*
+**Microsoft SQL Server Content Pack**"}
+19==>|"Collection Membership"|3
+20@{ shape: rect, label: "*Solution Blueprint*
+**Core Content Pack**"}
+20==>|"Collection Membership"|3
+21@{ shape: rect, label: "*Solution Blueprint*
+**PostgreSQL Content Pack**"}
+21==>|"Collection Membership"|3
+22@{ shape: rect, label: "*Solution Blueprint*
+**DuckDB Content Pack**"}
+22==>|"Collection Membership"|3
+23@{ shape: rect, label: "*Solution Blueprint*
+**Db2 for Linux, UNIX and Windows Content Pack**"}
+23==>|"Collection Membership"|3
+24@{ shape: rect, label: "*Solution Blueprint*
+**Files Content Pack**"}
+24==>|"Collection Membership"|3
+25@{ shape: rect, label: "*Solution Blueprint*
+**Unity Catalog Content Pack**"}
+25==>|"Collection Membership"|3
+26@{ shape: tag-rect, label: "*Governance Action Type*
+**print-survey-report (Stewardship)**"}
+3==>|"Implemented By"|26
+27@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Oracle Database Server**"}
+1==>|"Collection Membership"|27
+28@{ shape: trap-t, label: "*Solution Actor Role*
+**Open Metadata User**"}
+28==>|"delete Oracle Database Server [Solution Component Actor]"|27
+29@{ shape: rect, label: "*Solution Component*
+**Delete Oracle Database Server from Open Metadata**"}
+27==>|"step 1 [Solution Linking Wire]"|29
+30@{ shape: rect, label: "*Solution Component*
+**Create Oracle Database Server asset in Open Metadata**"}
+1==>|"Collection Membership"|30
+31@{ shape: tag-rect, label: "*Governance Action Type*
+**create-oracle-server (OracleGovernance)**"}
+30==>|"Implemented By"|31
+4==>|"step 1 [Solution Linking Wire]"|30
+32@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Oracle Database Server**"}
+32==>|"step 1 [Solution Linking Wire]"|30
+33@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Oracle Relational Database Schema**"}
+1==>|"Collection Membership"|33
+34@{ shape: rect, label: "*Solution Component*
+**Create Oracle Schema in Open Metadata**"}
+33==>|"step 1 [Solution Linking Wire]"|34
+35@{ shape: rect, label: "*Solution Component*
+**Configure Oracle Schema Cataloguer**"}
+33==>|"step 2 [Solution Linking Wire]"|35
+28==>|"requests catalog [Solution Component Actor]"|33
+1==>|"Collection Membership"|29
+36@{ shape: tag-rect, label: "*Governance Action Type*
+**delete-oracle-server (OracleGovernance)**"}
+29==>|"Implemented By"|36
+1==>|"Collection Membership"|34
+37@{ shape: tag-rect, label: "*Governance Action Type*
+**create-oracle-schema (OracleGovernance)**"}
+34==>|"Implemented By"|37
+38@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Oracle Relational Database Schema**"}
+1==>|"Collection Membership"|38
+28==>|"delete Oracle Relational Database Schema [Solution Component Actor]"|38
+39@{ shape: rect, label: "*Solution Component*
+**Delete Oracle Schema from Open Metadata**"}
+38==>|"step 1 [Solution Linking Wire]"|39
+40@{ shape: rect, label: "*Solution Component*
+**Survey an Oracle Database Server**"}
+1==>|"Collection Membership"|40
+4==>|"step 2 [Solution Linking Wire]"|40
+41@{ shape: rect, label: "*Solution Component*
+**Oracle Database Server**"}
+40==>|"works with [Solution Linking Wire]"|41
+42@{ shape: rect, label: "*Report Type*
+**Survey report produced by survey-oracle-server (OracleSurvey)**"}
+40==>|"creates report [Solution Linking Wire]"|42
+43@{ shape: tag-rect, label: "*Governance Action Type*
+**survey-oracle-server (OracleSurvey)**"}
+40==>|"Implemented By"|43
+1==>|"Collection Membership"|39
+44@{ shape: tag-rect, label: "*Governance Action Type*
+**delete-oracle-schema (OracleGovernance)**"}
+39==>|"Implemented By"|44
+45@{ shape: rect, label: "*Solution Component*
+**Oracle Database Server Cataloguer**"}
+1==>|"Collection Membership"|45
+46@{ shape: rect, label: "*Solution Component*
+**JDBC Database Cataloguer**"}
+45==>|"handoff [Solution Linking Wire]"|46
+45==>|"Catalog Resource [Solution Linking Wire]"|41
+47@{ shape: rect, label: "*Solution Component*
+**Configure Oracle Database Server Cataloguer**"}
+47==>|"configures [Solution Linking Wire]"|45
+48@{ shape: stadium, label: "*Integration Connector*
+**OracleServerIntegrationConnector**"}
+45==>|"Implemented By"|48
+1==>|"Collection Membership"|32
+32==>|"step 2 [Solution Linking Wire]"|47
+28==>|"requests catalog [Solution Component Actor]"|32
+1==>|"Collection Membership"|46
+19==>|"Collection Membership"|46
+23==>|"Collection Membership"|46
+21==>|"Collection Membership"|46
+22==>|"Collection Membership"|46
+20==>|"Collection Membership"|46
+49@{ shape: rect, label: "*Solution Component*
+**JDBC Relational Database Schema**"}
+46==>|"Catalog Resource [Solution Linking Wire]"|49
+35==>|"configures [Solution Linking Wire]"|46
+50@{ shape: rect, label: "*Solution Component*
+**JDBC Relational Database**"}
+46==>|"Catalog Resource [Solution Linking Wire]"|50
+51@{ shape: rect, label: "*Solution Component*
+**Microsoft SQL Server**"}
+46==>|"works with [Solution Linking Wire]"|51
+52@{ shape: rect, label: "*Solution Component*
+**Configure DuckDB Schema Cataloguer**"}
+52==>|"configures [Solution Linking Wire]"|46
+53@{ shape: rect, label: "*Solution Component*
+**DuckDB Relational Database**"}
+46==>|"works with [Solution Linking Wire]"|53
+54@{ shape: rect, label: "*Solution Component*
+**DuckDB Database Cataloguer**"}
+54==>|"handoff [Solution Linking Wire]"|46
+55@{ shape: rect, label: "*Solution Component*
+**PostgreSQL Server Cataloguer**"}
+55==>|"handoff [Solution Linking Wire]"|46
+56@{ shape: rect, label: "*Solution Component*
+**Configure PostgreSQL Database Cataloguer**"}
+56==>|"configures [Solution Linking Wire]"|46
+57@{ shape: rect, label: "*Solution Component*
+**Configure Oracle Pluggable Database Cataloguer**"}
+57==>|"configures [Solution Linking Wire]"|46
+58@{ shape: rect, label: "*Solution Component*
+**Configure Db2 for Linux, UNIX and Windows Database Cataloguer**"}
+58==>|"configures [Solution Linking Wire]"|46
+59@{ shape: rect, label: "*Solution Component*
+**Configure PostgreSQL Schema Cataloguer**"}
+59==>|"configures [Solution Linking Wire]"|46
+60@{ shape: rect, label: "*Solution Component*
+**Configure Microsoft SQL Server Schema Cataloguer**"}
+60==>|"configures [Solution Linking Wire]"|46
+61@{ shape: rect, label: "*Solution Component*
+**Configure Microsoft SQL Server Database Cataloguer**"}
+61==>|"configures [Solution Linking Wire]"|46
+46==>|"works with [Solution Linking Wire]"|41
+62@{ shape: rect, label: "*Solution Component*
+**Microsoft SQL Server Cataloguer**"}
+62==>|"handoff [Solution Linking Wire]"|46
+63@{ shape: rect, label: "*Solution Component*
+**Configure Db2 for Linux, UNIX and Windows Schema Cataloguer**"}
+63==>|"configures [Solution Linking Wire]"|46
+64@{ shape: rect, label: "*Solution Component*
+**Db2 for Linux, UNIX and Windows Database Server**"}
+46==>|"works with [Solution Linking Wire]"|64
+65@{ shape: rect, label: "*Solution Component*
+**Db2 for Linux, UNIX and Windows Server Cataloguer**"}
+65==>|"handoff [Solution Linking Wire]"|46
+66@{ shape: rect, label: "*Solution Component*
+**PostgreSQL Server**"}
+46==>|"works with [Solution Linking Wire]"|66
+67@{ shape: stadium, label: "*Integration Connector*
+**JDBCIntegrationConnector**"}
+46==>|"Implemented By"|67
+1==>|"Collection Membership"|28
+68@{ shape: rect, label: "*Solution Blueprint*
+**Open Metadata Archive Solution Blueprint**"}
+68==>|"Collection Membership"|28
+69@{ shape: rect, label: "*Solution Blueprint*
+**Bitol Content Pack**"}
+69==>|"Collection Membership"|28
+23==>|"Collection Membership"|28
+70@{ shape: rect, label: "*Solution Blueprint*
+**Egeria Workspaces Servers Solution Blueprint**"}
+70==>|"Collection Membership"|28
+25==>|"Collection Membership"|28
+71@{ shape: rect, label: "*Solution Blueprint*
+**Apache Kafka Content Pack**"}
+71==>|"Collection Membership"|28
+72@{ shape: rect, label: "*Solution Blueprint*
+**Egeria Workspaces Runtimes Solution Blueprint**"}
+72==>|"Collection Membership"|28
+73@{ shape: rect, label: "*Solution Blueprint*
+**Open Lineage Content Pack**"}
+73==>|"Collection Membership"|28
+19==>|"Collection Membership"|28
+21==>|"Collection Membership"|28
+74@{ shape: rect, label: "*Solution Blueprint*
+**Egeria Content Pack**"}
+74==>|"Collection Membership"|28
+24==>|"Collection Membership"|28
+22==>|"Collection Membership"|28
+20==>|"Collection Membership"|28
+75@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for PostgreSQL Server**"}
+28==>|"delete PostgreSQL Server [Solution Component Actor]"|75
+76@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Microsoft SQL Server**"}
+28==>|"delete Microsoft SQL Server [Solution Component Actor]"|76
+28==>|"requests survey [Solution Component Actor]"|7
+77@{ shape: rect, label: "*Solution Component*
+**my_egeria**"}
+28==>|"interacts with [Solution Component Actor]"|77
+78@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Microsoft SQL Server**"}
+28==>|"requests catalog [Solution Component Actor]"|78
+79@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Databricks Unity Catalog Server**"}
+28==>|"delete Databricks Unity Catalog Server [Solution Component Actor]"|79
+80@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Apache Kafka Server**"}
+28==>|"delete Apache Kafka Server [Solution Component Actor]"|80
+81@{ shape: rect, label: "*Solution Component*
+**Enforce Data Contract**"}
+28==>|"requests contract enforcement [Solution Component Actor]"|81
+28==>|"requests survey [Solution Component Actor]"|8
+82@{ shape: rect, label: "*Solution Component*
+**Create and harvest Governance Action Process for Apache Kafka Topic**"}
+28==>|"requests harvest [Solution Component Actor]"|82
+28==>|"requests survey [Solution Component Actor]"|12
+83@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for DuckDB Relational Database**"}
+28==>|"requests catalog [Solution Component Actor]"|83
+84@{ shape: rect, label: "*Solution Component*
+**Configure the OMAG Server Platform Cataloguer**"}
+28==>|"requests [Solution Component Actor]"|84
+85@{ shape: rect, label: "*Solution Component*
+**Provision Governance Action Process for UnityCatalogVolume**"}
+28==>|"provision asset [Solution Component Actor]"|85
+86@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Oracle Relational Database**"}
+28==>|"delete Oracle Relational Database [Solution Component Actor]"|86
+87@{ shape: rect, label: "*Solution Component*
+**Provision Governance Action Process for UnityCatalogFunction**"}
+28==>|"provision asset [Solution Component Actor]"|87
+28==>|"requests survey [Solution Component Actor]"|5
+88@{ shape: rect, label: "*Solution Component*
+**Provision Governance Action Process for UnityCatalogCatalog**"}
+28==>|"provision asset [Solution Component Actor]"|88
+28==>|"requests survey [Solution Component Actor]"|10
+89@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for PostgreSQL Server**"}
+28==>|"requests catalog [Solution Component Actor]"|89
+28==>|"requests survey [Solution Component Actor]"|9
+90@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Microsoft SQL Server Relational Database Schema**"}
+28==>|"requests catalog [Solution Component Actor]"|90
+91@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for PostgreSQL Relational Database Schema**"}
+28==>|"delete PostgreSQL Relational Database Schema [Solution Component Actor]"|91
+92@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for PostgreSQL Relational Database**"}
+28==>|"delete PostgreSQL Relational Database [Solution Component Actor]"|92
+93@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for PostgreSQL Relational Database**"}
+28==>|"requests catalog [Solution Component Actor]"|93
+94@{ shape: rect, label: "*Solution Component*
+**Apache Web Server**"}
+28==>|"accesses content [Solution Component Actor]"|94
+95@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Unity Catalog Server**"}
+28==>|"requests catalog [Solution Component Actor]"|95
+96@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Db2 for Linux, UNIX and Windows Relational Database Schema**"}
+28==>|"delete Db2 for Linux, UNIX and Windows Relational Database Schema [Solution Component Actor]"|96
+97@{ shape: rect, label: "*Solution Component*
+**Delete OMAG Server Platform from Open Metadata**"}
+28==>|"requests [Solution Component Actor]"|97
+28==>|"requests survey [Solution Component Actor]"|15
+98@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Microsoft SQL Server Relational Database Schema**"}
+28==>|"delete Microsoft SQL Server Relational Database Schema [Solution Component Actor]"|98
+99@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Apache Kafka Server**"}
+28==>|"requests catalog [Solution Component Actor]"|99
+100@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for DuckDB Relational Database Schema**"}
+28==>|"requests catalog [Solution Component Actor]"|100
+101@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for DuckDB Relational Database Schema**"}
+28==>|"delete DuckDB Relational Database Schema [Solution Component Actor]"|101
+28==>|"requests survey [Solution Component Actor]"|16
+102@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for File System Directory**"}
+28==>|"requests catalog [Solution Component Actor]"|102
+103@{ shape: rect, label: "*Solution Component*
+**Provision Governance Action Process for UnityCatalogSchema**"}
+28==>|"provision asset [Solution Component Actor]"|103
+28==>|"requests survey [Solution Component Actor]"|11
+104@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Microsoft SQL Server Relational Database**"}
+28==>|"delete Microsoft SQL Server Relational Database [Solution Component Actor]"|104
+105@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Microsoft SQL Server Relational Database**"}
+28==>|"requests catalog [Solution Component Actor]"|105
+106@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for PostgreSQL Relational Database Schema**"}
+28==>|"requests catalog [Solution Component Actor]"|106
+107@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Apache Kafka Topic**"}
+28==>|"delete Apache Kafka Topic [Solution Component Actor]"|107
+108@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Db2 for Linux, UNIX and Windows Relational Database**"}
+28==>|"requests catalog [Solution Component Actor]"|108
+109@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Unity Catalog Server**"}
+28==>|"delete Unity Catalog Server [Solution Component Actor]"|109
+28==>|"requests survey [Solution Component Actor]"|14
+28==>|"requests survey [Solution Component Actor]"|17
+110@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Db2 for Linux, UNIX and Windows Database Server**"}
+28==>|"delete Db2 for Linux, UNIX and Windows Database Server [Solution Component Actor]"|110
+111@{ shape: rect, label: "*Solution Component*
+**Daily Governance Action Process**"}
+28==>|"requests daily process [Solution Component Actor]"|111
+112@{ shape: rect, label: "*Solution Component*
+**Provision Governance Action Process for UnityCatalogTable**"}
+28==>|"provision asset [Solution Component Actor]"|112
+113@{ shape: rect, label: "*Solution Component*
+**hey_egeria**"}
+28==>|"interacts with [Solution Component Actor]"|113
+28==>|"requests survey [Solution Component Actor]"|4
+114@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Data Folder**"}
+28==>|"delete Data Folder [Solution Component Actor]"|114
+28==>|"requests survey [Solution Component Actor]"|13
+115@{ shape: rect, label: "*Solution Component*
+**Create OMAG Server Platform in Open Metadata**"}
+28==>|"requests [Solution Component Actor]"|115
+116@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Databricks Unity Catalog Server**"}
+28==>|"requests catalog [Solution Component Actor]"|116
+117@{ shape: rect, label: "*Solution Component*
+**Dr.Egeria**"}
+28==>|"work with markdown [Solution Component Actor]"|117
+28==>|"requests survey [Solution Component Actor]"|6
+118@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for Db2 for Linux, UNIX and Windows Relational Database**"}
+28==>|"delete Db2 for Linux, UNIX and Windows Relational Database [Solution Component Actor]"|118
+119@{ shape: rect, label: "*Solution Component*
+**Load Archive**"}
+28==>|"calls [Solution Component Actor]"|119
+120@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for File System Directory**"}
+28==>|"requests catalog [Solution Component Actor]"|120
+121@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for File System Directory**"}
+28==>|"delete File System Directory [Solution Component Actor]"|121
+122@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Db2 for Linux, UNIX and Windows Database Server**"}
+28==>|"requests catalog [Solution Component Actor]"|122
+123@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Oracle Relational Database**"}
+28==>|"requests catalog [Solution Component Actor]"|123
+124@{ shape: rect, label: "*Solution Component*
+**Delete with Template Governance Action Process for DuckDB Relational Database**"}
+28==>|"delete DuckDB Relational Database [Solution Component Actor]"|124
+125@{ shape: rect, label: "*Solution Component*
+**Create and catalog Governance Action Process for Db2 for Linux, UNIX and Windows Relational Database Schema**"}
+28==>|"requests catalog [Solution Component Actor]"|125
+126@{ shape: rect, label: "*Solution Component*
+**Delete Oracle Pluggable Database from Open Metadata**"}
+1==>|"Collection Membership"|126
+86==>|"step 1 [Solution Linking Wire]"|126
+127@{ shape: tag-rect, label: "*Governance Action Type*
+**delete-oracle-database (OracleGovernance)**"}
+126==>|"Implemented By"|127
+128@{ shape: rect, label: "*Solution Component*
+**Create Oracle Pluggable Database from Open Metadata**"}
+1==>|"Collection Membership"|128
+129@{ shape: tag-rect, label: "*Governance Action Type*
+**create-oracle-database (OracleGovernance)**"}
+128==>|"Implemented By"|129
+123==>|"step 1 [Solution Linking Wire]"|128
+8==>|"step 1 [Solution Linking Wire]"|128
+1==>|"Collection Membership"|35
+130@{ shape: tag-rect, label: "*Governance Action Type*
+**catalog-oracle-schema (OracleGovernance)**"}
+35==>|"Implemented By"|130
+1==>|"Collection Membership"|8
+131@{ shape: rect, label: "*Solution Component*
+**Survey Oracle Pluggable Database**"}
+8==>|"step 2 [Solution Linking Wire]"|131
+1==>|"Collection Membership"|86
+1==>|"Collection Membership"|41
+131==>|"works with [Solution Linking Wire]"|41
+1==>|"Collection Membership"|47
+132@{ shape: tag-rect, label: "*Governance Action Type*
+**catalog-oracle-server (OracleGovernance)**"}
+47==>|"Implemented By"|132
+1==>|"Collection Membership"|4
+1==>|"Collection Membership"|123
+123==>|"step 2 [Solution Linking Wire]"|57
+1==>|"Collection Membership"|131
+133@{ shape: rect, label: "*Report Type*
+**Survey report produced by survey-oracle-database (OracleSurvey)**"}
+131==>|"creates report [Solution Linking Wire]"|133
+134@{ shape: tag-rect, label: "*Governance Action Type*
+**survey-oracle-database (OracleSurvey)**"}
+131==>|"Implemented By"|134
+1==>|"Collection Membership"|57
+135@{ shape: tag-rect, label: "*Governance Action Type*
+**catalog-oracle-database (OracleGovernance)**"}
+57==>|"Implemented By"|135
+style 88 color:#000000, fill:#DDA0DD, stroke:#000000
+style 89 color:#000000, fill:#DDA0DD, stroke:#000000
+style 110 color:#000000, fill:#DDA0DD, stroke:#000000
+style 111 color:#000000, fill:#DDA0DD, stroke:#000000
+style 112 color:#000000, fill:#DDA0DD, stroke:#000000
+style 113 color:#000000, fill:#DDA0DD, stroke:#000000
+style 114 color:#000000, fill:#DDA0DD, stroke:#000000
+style 115 color:#000000, fill:#DDA0DD, stroke:#000000
+style 116 color:#000000, fill:#DDA0DD, stroke:#000000
+style 90 color:#000000, fill:#DDA0DD, stroke:#000000
+style 117 color:#000000, fill:#DDA0DD, stroke:#000000
+style 91 color:#000000, fill:#DDA0DD, stroke:#000000
+style 118 color:#000000, fill:#DDA0DD, stroke:#000000
+style 92 color:#000000, fill:#DDA0DD, stroke:#000000
+style 119 color:#000000, fill:#DDA0DD, stroke:#000000
+style 93 color:#000000, fill:#DDA0DD, stroke:#000000
+style 94 color:#000000, fill:#DDA0DD, stroke:#000000
+style 95 color:#000000, fill:#DDA0DD, stroke:#000000
+style 96 color:#000000, fill:#DDA0DD, stroke:#000000
+style 97 color:#000000, fill:#DDA0DD, stroke:#000000
+style 10 color:#000000, fill:#DDA0DD, stroke:#000000
+style 98 color:#000000, fill:#DDA0DD, stroke:#000000
+style 11 color:#000000, fill:#DDA0DD, stroke:#000000
+style 99 color:#000000, fill:#DDA0DD, stroke:#000000
+style 12 color:#000000, fill:#DDA0DD, stroke:#000000
+style 13 color:#000000, fill:#DDA0DD, stroke:#000000
+style 14 color:#000000, fill:#DDA0DD, stroke:#000000
+style 15 color:#000000, fill:#DDA0DD, stroke:#000000
+style 16 color:#000000, fill:#DDA0DD, stroke:#000000
+style 17 color:#000000, fill:#DDA0DD, stroke:#000000
+style 18 color:#000000, fill:#DDA0DD, stroke:#000000
+style 19 color:#000000, fill:#f5fffa, stroke:#000000
+style 120 color:#000000, fill:#DDA0DD, stroke:#000000
+style 121 color:#000000, fill:#DDA0DD, stroke:#000000
+style 1 color:#000000, fill:#e0ab18, stroke:#004563
+style 122 color:#000000, fill:#DDA0DD, stroke:#000000
+style 2 color:#000000, fill:#8fbc8f, stroke:#000000
+style 123 color:#000000, fill:#DDA0DD, stroke:#000000
+style 3 color:#000000, fill:#DDA0DD, stroke:#000000
+style 124 color:#000000, fill:#DDA0DD, stroke:#000000
+style 4 color:#000000, fill:#DDA0DD, stroke:#000000
+style 125 color:#000000, fill:#DDA0DD, stroke:#000000
+style 5 color:#000000, fill:#DDA0DD, stroke:#000000
+style 126 color:#000000, fill:#DDA0DD, stroke:#000000
+style 6 color:#000000, fill:#DDA0DD, stroke:#000000
+style 127 color:#000000, fill:#40E0D0, stroke:#000000
+style 7 color:#000000, fill:#DDA0DD, stroke:#000000
+style 128 color:#000000, fill:#DDA0DD, stroke:#000000
+style 8 color:#000000, fill:#DDA0DD, stroke:#000000
+style 129 color:#000000, fill:#40E0D0, stroke:#000000
+style 9 color:#000000, fill:#DDA0DD, stroke:#000000
+style 20 color:#000000, fill:#f5fffa, stroke:#000000
+style 21 color:#000000, fill:#f5fffa, stroke:#000000
+style 22 color:#000000, fill:#f5fffa, stroke:#000000
+style 23 color:#000000, fill:#f5fffa, stroke:#000000
+style 24 color:#000000, fill:#f5fffa, stroke:#000000
+style 25 color:#000000, fill:#f5fffa, stroke:#000000
+style 26 color:#000000, fill:#40E0D0, stroke:#000000
+style 27 color:#000000, fill:#DDA0DD, stroke:#000000
+style 28 color:#000000, fill:#FFE599, stroke:#000000
+style 29 color:#000000, fill:#DDA0DD, stroke:#000000
+style 130 color:#000000, fill:#40E0D0, stroke:#000000
+style 131 color:#000000, fill:#DDA0DD, stroke:#000000
+style 132 color:#000000, fill:#40E0D0, stroke:#000000
+style 133 color:#000000, fill:#DEB887, stroke:#000000
+style 134 color:#000000, fill:#40E0D0, stroke:#000000
+style 135 color:#000000, fill:#40E0D0, stroke:#000000
+style 30 color:#000000, fill:#DDA0DD, stroke:#000000
+style 31 color:#000000, fill:#40E0D0, stroke:#000000
+style 32 color:#000000, fill:#DDA0DD, stroke:#000000
+style 33 color:#000000, fill:#DDA0DD, stroke:#000000
+style 34 color:#000000, fill:#DDA0DD, stroke:#000000
+style 35 color:#000000, fill:#DDA0DD, stroke:#000000
+style 36 color:#000000, fill:#40E0D0, stroke:#000000
+style 37 color:#000000, fill:#40E0D0, stroke:#000000
+style 38 color:#000000, fill:#DDA0DD, stroke:#000000
+style 39 color:#000000, fill:#DDA0DD, stroke:#000000
+style 40 color:#000000, fill:#DDA0DD, stroke:#000000
+style 41 color:#000000, fill:#DDA0DD, stroke:#000000
+style 42 color:#000000, fill:#DEB887, stroke:#000000
+style 43 color:#000000, fill:#40E0D0, stroke:#000000
+style 44 color:#000000, fill:#40E0D0, stroke:#000000
+style 45 color:#000000, fill:#DDA0DD, stroke:#000000
+style 46 color:#000000, fill:#DDA0DD, stroke:#000000
+style 47 color:#000000, fill:#DDA0DD, stroke:#000000
+style 48 color:#000000, fill:#BDB76B, stroke:#004563
+style 49 color:#000000, fill:#DDA0DD, stroke:#000000
+style 50 color:#000000, fill:#DDA0DD, stroke:#000000
+style 51 color:#000000, fill:#DDA0DD, stroke:#000000
+style 52 color:#000000, fill:#DDA0DD, stroke:#000000
+style 53 color:#000000, fill:#DDA0DD, stroke:#000000
+style 54 color:#000000, fill:#DDA0DD, stroke:#000000
+style 55 color:#000000, fill:#DDA0DD, stroke:#000000
+style 56 color:#000000, fill:#DDA0DD, stroke:#000000
+style 57 color:#000000, fill:#DDA0DD, stroke:#000000
+style 58 color:#000000, fill:#DDA0DD, stroke:#000000
+style 59 color:#000000, fill:#DDA0DD, stroke:#000000
+style 60 color:#000000, fill:#DDA0DD, stroke:#000000
+style 61 color:#000000, fill:#DDA0DD, stroke:#000000
+style 62 color:#000000, fill:#DDA0DD, stroke:#000000
+style 63 color:#000000, fill:#DDA0DD, stroke:#000000
+style 64 color:#000000, fill:#DDA0DD, stroke:#000000
+style 65 color:#000000, fill:#DDA0DD, stroke:#000000
+style 66 color:#000000, fill:#DDA0DD, stroke:#000000
+style 67 color:#000000, fill:#BDB76B, stroke:#004563
+style 68 color:#000000, fill:#f5fffa, stroke:#000000
+style 69 color:#000000, fill:#f5fffa, stroke:#000000
+style 70 color:#000000, fill:#f5fffa, stroke:#000000
+style 71 color:#000000, fill:#f5fffa, stroke:#000000
+style 72 color:#000000, fill:#f5fffa, stroke:#000000
+style 73 color:#000000, fill:#f5fffa, stroke:#000000
+style 74 color:#000000, fill:#f5fffa, stroke:#000000
+style 75 color:#000000, fill:#DDA0DD, stroke:#000000
+style 76 color:#000000, fill:#DDA0DD, stroke:#000000
+style 77 color:#000000, fill:#DDA0DD, stroke:#000000
+style 78 color:#000000, fill:#DDA0DD, stroke:#000000
+style 79 color:#000000, fill:#DDA0DD, stroke:#000000
+style 100 color:#000000, fill:#DDA0DD, stroke:#000000
+style 101 color:#000000, fill:#DDA0DD, stroke:#000000
+style 102 color:#000000, fill:#DDA0DD, stroke:#000000
+style 103 color:#000000, fill:#DDA0DD, stroke:#000000
+style 104 color:#000000, fill:#DDA0DD, stroke:#000000
+style 105 color:#000000, fill:#DDA0DD, stroke:#000000
+style 106 color:#000000, fill:#DDA0DD, stroke:#000000
+style 80 color:#000000, fill:#DDA0DD, stroke:#000000
+style 107 color:#000000, fill:#DDA0DD, stroke:#000000
+style 81 color:#000000, fill:#DDA0DD, stroke:#000000
+style 108 color:#000000, fill:#DDA0DD, stroke:#000000
+style 82 color:#000000, fill:#DDA0DD, stroke:#000000
+style 109 color:#000000, fill:#DDA0DD, stroke:#000000
+style 83 color:#000000, fill:#DDA0DD, stroke:#000000
+style 84 color:#000000, fill:#DDA0DD, stroke:#000000
+style 85 color:#000000, fill:#DDA0DD, stroke:#000000
+style 86 color:#000000, fill:#DDA0DD, stroke:#000000
+style 87 color:#000000, fill:#DDA0DD, stroke:#000000
+click 88 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 89 "https://egeria-project.org/egeria-solutions/leveraging-postgres/overview/" "Click for more documentation" _blank
+click 110 "https://egeria-project.org/egeria-solutions/leveraging-db2luw/overview/" "Click for more documentation" _blank
+click 111 "https://egeria-project.org/concepts/guard/" "Click for more documentation" _blank
+click 112 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 113 "https://egeria-project.org/user-interfaces/hey-egeria/overview/" "Click for more documentation" _blank
+click 114 "https://egeria-project.org/egeria-solutions/leveraging-files/overview/" "Click for more documentation" _blank
+click 115 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 116 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 90 "https://egeria-project.org/egeria-solutions/leveraging-mssql/overview/" "Click for more documentation" _blank
+click 91 "https://egeria-project.org/egeria-solutions/leveraging-postgres/overview/" "Click for more documentation" _blank
+click 118 "https://egeria-project.org/egeria-solutions/leveraging-db2luw/overview/" "Click for more documentation" _blank
+click 92 "https://egeria-project.org/egeria-solutions/leveraging-postgres/overview/" "Click for more documentation" _blank
+click 119 "https://egeria-project.org/concepts/open-metadata-archive/" "Click for more documentation" _blank
+click 93 "https://egeria-project.org/egeria-solutions/leveraging-postgres/overview/" "Click for more documentation" _blank
+click 94 "https://httpd.apache.org/" "Click for more documentation" _blank
+click 95 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 96 "https://egeria-project.org/egeria-solutions/leveraging-db2luw/overview/" "Click for more documentation" _blank
+click 97 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 10 "https://egeria-project.org/egeria-solutions/leveraging-db2luw/overview/" "Click for more documentation" _blank
+click 98 "https://egeria-project.org/egeria-solutions/leveraging-mssql/overview/" "Click for more documentation" _blank
+click 11 "https://egeria-project.org/egeria-solutions/leveraging-files/overview/" "Click for more documentation" _blank
+click 99 "https://egeria-project.org/egeria-solutions/leveraging-apache-kafka/overview/" "Click for more documentation" _blank
+click 12 "https://egeria-project.org/egeria-solutions/leveraging-postgres/overview/" "Click for more documentation" _blank
+click 13 "https://egeria-project.org/egeria-solutions/leveraging-mssql/overview/" "Click for more documentation" _blank
+click 14 "https://egeria-project.org/egeria-solutions/leveraging-apache-kafka/overview/" "Click for more documentation" _blank
+click 15 "https://egeria-project.org/egeria-solutions/leveraging-db2luw/overview/" "Click for more documentation" _blank
+click 16 "https://egeria-project.org/egeria-solutions/leveraging-files/overview/" "Click for more documentation" _blank
+click 17 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 18 "https://egeria-project.org/types/2/0220-Files-and-Folders/" "Click for more documentation" _blank
+click 120 "https://egeria-project.org/egeria-solutions/leveraging-files/overview/" "Click for more documentation" _blank
+click 121 "https://egeria-project.org/egeria-solutions/leveraging-files/overview/" "Click for more documentation" _blank
+click 122 "https://egeria-project.org/egeria-solutions/leveraging-db2luw/overview/" "Click for more documentation" _blank
+click 123 "https://egeria-project.org/egeria-solutions/leveraging-oracle/overview/" "Click for more documentation" _blank
+click 3 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 124 "https://egeria-project.org/egeria-solutions/leveraging-duckdb/overview/" "Click for more documentation" _blank
+click 4 "https://egeria-project.org/egeria-solutions/leveraging-oracle/overview/" "Click for more documentation" _blank
+click 125 "https://egeria-project.org/egeria-solutions/leveraging-db2luw/overview/" "Click for more documentation" _blank
+click 5 "https://egeria-project.org/egeria-solutions/leveraging-postgres/overview/" "Click for more documentation" _blank
+click 126 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 6 "https://egeria-project.org/egeria-solutions/leveraging-duckdb/overview/" "Click for more documentation" _blank
+click 7 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 128 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 8 "https://egeria-project.org/egeria-solutions/leveraging-oracle/overview/" "Click for more documentation" _blank
+click 9 "https://egeria-project.org/egeria-solutions/leveraging-mssql/overview/" "Click for more documentation" _blank
+click 27 "https://egeria-project.org/egeria-solutions/leveraging-oracle/overview/" "Click for more documentation" _blank
+click 29 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 131 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 30 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 32 "https://egeria-project.org/egeria-solutions/leveraging-oracle/overview/" "Click for more documentation" _blank
+click 33 "https://egeria-project.org/egeria-solutions/leveraging-oracle/overview/" "Click for more documentation" _blank
+click 34 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 35 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 38 "https://egeria-project.org/egeria-solutions/leveraging-oracle/overview/" "Click for more documentation" _blank
+click 39 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 40 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 41 "https://www.oracle.com/database/" "Click for more documentation" _blank
+click 45 "https://egeria-project.org/concepts/integration-connector/" "Click for more documentation" _blank
+click 46 "https://egeria-project.org/concepts/integration-connector/" "Click for more documentation" _blank
+click 47 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 49 "https://en.wikipedia.org/wiki/Java_Database_Connectivity" "Click for more documentation" _blank
+click 50 "https://en.wikipedia.org/wiki/Java_Database_Connectivity" "Click for more documentation" _blank
+click 51 "https://www.microsoft.com/en-us/sql-server/" "Click for more documentation" _blank
+click 52 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 53 "https://duckdb.org/" "Click for more documentation" _blank
+click 54 "https://egeria-project.org/concepts/integration-connector/" "Click for more documentation" _blank
+click 55 "https://egeria-project.org/concepts/integration-connector/" "Click for more documentation" _blank
+click 56 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 57 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 58 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 59 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 60 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 61 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 62 "https://egeria-project.org/concepts/integration-connector/" "Click for more documentation" _blank
+click 63 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 64 "https://www.ibm.com/products/db2" "Click for more documentation" _blank
+click 65 "https://egeria-project.org/concepts/integration-connector/" "Click for more documentation" _blank
+click 66 "https://www.postgresql.org/" "Click for more documentation" _blank
+click 75 "https://egeria-project.org/egeria-solutions/leveraging-postgres/overview/" "Click for more documentation" _blank
+click 76 "https://egeria-project.org/egeria-solutions/leveraging-mssql/overview/" "Click for more documentation" _blank
+click 78 "https://egeria-project.org/egeria-solutions/leveraging-mssql/overview/" "Click for more documentation" _blank
+click 79 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 100 "https://egeria-project.org/egeria-solutions/leveraging-duckdb/overview/" "Click for more documentation" _blank
+click 101 "https://egeria-project.org/egeria-solutions/leveraging-duckdb/overview/" "Click for more documentation" _blank
+click 102 "https://egeria-project.org/egeria-solutions/leveraging-files/overview/" "Click for more documentation" _blank
+click 103 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 104 "https://egeria-project.org/egeria-solutions/leveraging-mssql/overview/" "Click for more documentation" _blank
+click 105 "https://egeria-project.org/egeria-solutions/leveraging-mssql/overview/" "Click for more documentation" _blank
+click 106 "https://egeria-project.org/egeria-solutions/leveraging-postgres/overview/" "Click for more documentation" _blank
+click 80 "https://egeria-project.org/egeria-solutions/leveraging-apache-kafka/overview/" "Click for more documentation" _blank
+click 107 "https://egeria-project.org/egeria-solutions/leveraging-apache-kafka/overview/" "Click for more documentation" _blank
+click 81 "https://egeria-project.org/content-packs/bitol-content-pack/overview/" "Click for more documentation" _blank
+click 108 "https://egeria-project.org/egeria-solutions/leveraging-db2luw/overview/" "Click for more documentation" _blank
+click 82 "https://egeria-project.org/egeria-solutions/leveraging-open-lineage/overview/" "Click for more documentation" _blank
+click 109 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 83 "https://egeria-project.org/egeria-solutions/leveraging-duckdb/overview/" "Click for more documentation" _blank
+click 84 "https://egeria-project.org/concepts/governance-action-type/" "Click for more documentation" _blank
+click 85 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank
+click 86 "https://egeria-project.org/egeria-solutions/leveraging-oracle/overview/" "Click for more documentation" _blank
+click 87 "https://egeria-project.org/egeria-solutions/leveraging-unity-catalog/overview/" "Click for more documentation" _blank

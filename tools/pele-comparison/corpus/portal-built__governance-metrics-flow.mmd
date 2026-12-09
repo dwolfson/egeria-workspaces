@@ -1,0 +1,11 @@
+graph LR
+  DS["Data source<br/>(not yet an Egeria element)"]
+  FN["Analytic function<br/>(not yet an Egeria element)"]
+  RPT["Report: Stale Assets (No Update in 180 days)"]
+  GM["GovernanceMetric: Stale Assets"]
+  DS -.-> FN -.-> RPT
+  RPT ==>|GovernanceResults| GM
+  classDef real fill:#16213e,stroke:#4caf50,color:#e0e0e0;
+  classDef conceptual fill:#12203c,stroke:#8b93a7,stroke-dasharray:3 3,color:#8b93a7;
+  class RPT,GM real;
+  class DS,FN conceptual;

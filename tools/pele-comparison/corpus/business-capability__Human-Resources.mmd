@@ -1,0 +1,25 @@
+---
+title: BusinessCapability - Human Resources [953ab78c-59b7-41cb-8511-f38b3dcf7167]
+---
+flowchart TD
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+
+1@{ shape: rounded, label: "*Business Capability*
+**Human Resources**"}
+2@{ shape: rect, label: "*Root Collection*
+**Coco Pharmaceuticals Business Areas**"}
+2==>|"Collection Membership"|1
+3@{ shape: trap-b, label: "*Team*
+**Human Resources**"}
+1==>|"Owner [Collection Membership]"|3
+4@{ shape: trap-t, label: "*Governance Role*
+**HR Sustainability Champion**"}
+4==>|"Assignment Scope"|1
+5@{ shape: trap-t, label: "*Person*
+**Faith Broker**"}
+4==>|"Person Role Appointment"|5
+style 1 color:#000000, fill:#e0ab18, stroke:#004563
+style 2 color:#000000, fill:#2e8b57, stroke:#000000
+style 3 color:#000000, fill:#FFE599, stroke:#000000
+style 4 color:#000000, fill:#FFE599, stroke:#000000
+style 5 color:#000000, fill:#FFE599, stroke:#000000

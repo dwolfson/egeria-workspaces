@@ -1,0 +1,2978 @@
+---
+title: DigitalProductCatalog - Open Metadata Digital Product Catalog [c100eedf-81b9-4757-a38a-f1eb9c88140b]
+---
+flowchart TD
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+
+1@{ shape: rounded, label: "*Digital Product Catalog*
+**Open Metadata Digital Product Catalog**"}
+2@{ shape: doc, label: "*Governance Approach*
+**Digital Products**"}
+1==>|"More Information"|2
+3@{ shape: rect, label: "*Root Collection*
+**Digital Product Catalogs**"}
+3==>|"Collection Membership"|1
+4@{ shape: rect, label: "*Digital Product Catalog*
+**Digital Products derived from Open Metadata**"}
+1==>|"Collection Membership"|4
+5@{ shape: rect, label: "*Digital Product Family*
+**IT Operations Observability**"}
+4==>|"Collection Membership"|5
+6@{ shape: rect, label: "*Digital Product*
+**Software Servers**"}
+5==>|"includes product [Collection Membership]"|6
+7@{ shape: rect, label: "*Solution Component*
+**Software Servers**"}
+6==>|"product design [Collection Membership]"|7
+8@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Software Servers**"}
+6==>|"product data set [Collection Membership]"|8
+9@{ shape: rect, label: "*Solution Component*
+**IT Operations Observability**"}
+5==>|"product design [Collection Membership]"|9
+10@{ shape: cyl, label: "*Tabular Data Set Collection*
+**Data sets for IT Operations Observability**"}
+5==>|"product data set [Collection Membership]"|10
+11@{ shape: rect, label: "*Digital Product Family*
+**Governance Observability**"}
+4==>|"Collection Membership"|11
+12@{ shape: rect, label: "*Digital Product*
+**Licenses**"}
+11==>|"includes product [Collection Membership]"|12
+13@{ shape: rect, label: "*Solution Component*
+**Licenses**"}
+12==>|"product design [Collection Membership]"|13
+14@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Licenses**"}
+12==>|"product data set [Collection Membership]"|14
+15@{ shape: rect, label: "*Digital Product*
+**Certifications**"}
+11==>|"includes product [Collection Membership]"|15
+16@{ shape: rect, label: "*Solution Component*
+**Certifications**"}
+15==>|"product design [Collection Membership]"|16
+17@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Certifications**"}
+15==>|"product data set [Collection Membership]"|17
+18@{ shape: rect, label: "*Digital Product*
+**Exceptions**"}
+11==>|"includes product [Collection Membership]"|18
+19@{ shape: rect, label: "*Solution Component*
+**Exceptions**"}
+18==>|"product design [Collection Membership]"|19
+20@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Exceptions**"}
+18==>|"product data set [Collection Membership]"|20
+21@{ shape: rect, label: "*Digital Product*
+**Governance Controls**"}
+11==>|"includes product [Collection Membership]"|21
+22@{ shape: rect, label: "*Solution Component*
+**Governance Controls**"}
+21==>|"product design [Collection Membership]"|22
+23@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Governance Controls**"}
+21==>|"product data set [Collection Membership]"|23
+24@{ shape: rect, label: "*Solution Component*
+**Governance Observability**"}
+11==>|"product design [Collection Membership]"|24
+25@{ shape: cyl, label: "*Tabular Data Set Collection*
+**Data sets for Governance Observability**"}
+11==>|"product data set [Collection Membership]"|25
+26@{ shape: rect, label: "*Digital Product Family*
+**Survey Reports**"}
+4==>|"Collection Membership"|26
+27@{ shape: rect, label: "*Digital Product*
+**Missing File Classifiers**"}
+26==>|"includes product [Collection Membership]"|27
+28@{ shape: rect, label: "*Solution Component*
+**Missing File Classifiers**"}
+27==>|"product design [Collection Membership]"|28
+29@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Missing File Classifiers**"}
+27==>|"product data set [Collection Membership]"|29
+30@{ shape: rect, label: "*Digital Product*
+**Profile measurement annotations for surveyed resources**"}
+26==>|"includes product [Collection Membership]"|30
+31@{ shape: rect, label: "*Solution Component*
+**Profile Measurements**"}
+30==>|"product design [Collection Membership]"|31
+32@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Profile measurement annotations for surveyed resources**"}
+30==>|"product data set [Collection Membership]"|32
+33@{ shape: rect, label: "*Digital Product*
+**Resource measurement annotations for surveyed resources**"}
+26==>|"includes product [Collection Membership]"|33
+34@{ shape: rect, label: "*Solution Component*
+**Resource Measurements**"}
+33==>|"product design [Collection Membership]"|34
+35@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Resource measurement annotations for surveyed resources**"}
+33==>|"product data set [Collection Membership]"|35
+36@{ shape: rect, label: "*Digital Product*
+**Resource measurement annotations for surveyed directories (folders)**"}
+26==>|"includes product [Collection Membership]"|36
+37@{ shape: rect, label: "*Solution Component*
+**File Directory (Folder) Measurements**"}
+36==>|"product design [Collection Membership]"|37
+38@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Resource measurement annotations for surveyed directories (folders)**"}
+36==>|"product data set [Collection Membership]"|38
+39@{ shape: rect, label: "*Digital Product*
+**Resource measurement annotations for surveyed Files**"}
+26==>|"includes product [Collection Membership]"|39
+40@{ shape: rect, label: "*Solution Component*
+**File Measurements**"}
+39==>|"product design [Collection Membership]"|40
+41@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Resource measurement annotations for surveyed Files**"}
+39==>|"product data set [Collection Membership]"|41
+42@{ shape: rect, label: "*Digital Product*
+**Resource measurement annotations for surveyed Relational Columns**"}
+26==>|"includes product [Collection Membership]"|42
+43@{ shape: rect, label: "*Solution Component*
+**Relational Column Measurements**"}
+42==>|"product design [Collection Membership]"|43
+44@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Resource measurement annotations for surveyed Relational Columns**"}
+42==>|"product data set [Collection Membership]"|44
+45@{ shape: rect, label: "*Digital Product*
+**Resource measurement annotations for surveyed Relational Tables**"}
+26==>|"includes product [Collection Membership]"|45
+46@{ shape: rect, label: "*Solution Component*
+**Relational Table Measurements**"}
+45==>|"product design [Collection Membership]"|46
+47@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Resource measurement annotations for surveyed Relational Tables**"}
+45==>|"product data set [Collection Membership]"|47
+48@{ shape: rect, label: "*Digital Product*
+**Resource measurement annotations for surveyed Relational Schemas**"}
+26==>|"includes product [Collection Membership]"|48
+49@{ shape: rect, label: "*Solution Component*
+**Relational Schema Measurements**"}
+48==>|"product design [Collection Membership]"|49
+50@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Resource measurement annotations for surveyed Relational Schemas**"}
+48==>|"product data set [Collection Membership]"|50
+51@{ shape: rect, label: "*Digital Product*
+**Resource measurement annotations for surveyed Relational Data Managers**"}
+26==>|"includes product [Collection Membership]"|51
+52@{ shape: rect, label: "*Solution Component*
+**Relational Data Manager Measurements**"}
+51==>|"product design [Collection Membership]"|52
+53@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Resource measurement annotations for surveyed Relational Data Managers**"}
+51==>|"product data set [Collection Membership]"|53
+54@{ shape: rect, label: "*Digital Product*
+**List of the action targets of the Request For Action Annotations from all Survey Reports**"}
+26==>|"includes product [Collection Membership]"|54
+55@{ shape: rect, label: "*Solution Component*
+**Request For Action Target List**"}
+54==>|"product design [Collection Membership]"|55
+56@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for List of the action targets of the Request For Action Annotations from all Survey Reports**"}
+54==>|"product data set [Collection Membership]"|56
+57@{ shape: rect, label: "*Digital Product*
+**List of Request For Action Annotations from all Survey Reports**"}
+26==>|"includes product [Collection Membership]"|57
+58@{ shape: rect, label: "*Solution Component*
+**Request For Action Annotations List**"}
+57==>|"product design [Collection Membership]"|58
+59@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for List of Request For Action Annotations from all Survey Reports**"}
+57==>|"product data set [Collection Membership]"|59
+60@{ shape: rect, label: "*Digital Product*
+**List of Annotations from all Survey Reports**"}
+26==>|"includes product [Collection Membership]"|60
+61@{ shape: rect, label: "*Solution Component*
+**Annotations List**"}
+60==>|"product design [Collection Membership]"|61
+62@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for List of Annotations from all Survey Reports**"}
+60==>|"product data set [Collection Membership]"|62
+63@{ shape: rect, label: "*Digital Product*
+**List of Survey Reports**"}
+26==>|"includes product [Collection Membership]"|63
+64@{ shape: rect, label: "*Solution Component*
+**Survey Report List**"}
+63==>|"product design [Collection Membership]"|64
+65@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for List of Survey Reports**"}
+63==>|"product data set [Collection Membership]"|65
+66@{ shape: rect, label: "*Solution Component*
+**Survey Reports**"}
+26==>|"product design [Collection Membership]"|66
+67@{ shape: cyl, label: "*Tabular Data Set Collection*
+**Data sets for Survey Reports**"}
+26==>|"product data set [Collection Membership]"|67
+68@{ shape: rect, label: "*Digital Product Family*
+**Actor, Places and Product Master Data**"}
+4==>|"Collection Membership"|68
+69@{ shape: rect, label: "*Digital Product Family*
+**Organization Observability**"}
+68==>|"includes product [Collection Membership]"|69
+70@{ shape: rect, label: "*Solution Component*
+**Organization Observability**"}
+69==>|"product design [Collection Membership]"|70
+71@{ shape: cyl, label: "*Tabular Data Set Collection*
+**Data sets for Organization Observability**"}
+69==>|"product data set [Collection Membership]"|71
+72@{ shape: rect, label: "*Digital Product Family*
+**Organization Structure**"}
+68==>|"includes product [Collection Membership]"|72
+73@{ shape: rect, label: "*Digital Product*
+**Business Capability Departments**"}
+72==>|"includes product [Collection Membership]"|73
+74@{ shape: rect, label: "*Solution Component*
+**Business Capability Departments**"}
+73==>|"product design [Collection Membership]"|74
+75@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Business Capability Departments**"}
+73==>|"product data set [Collection Membership]"|75
+76@{ shape: rect, label: "*Digital Product*
+**Department List**"}
+72==>|"includes product [Collection Membership]"|76
+77@{ shape: rect, label: "*Solution Component*
+**Department List**"}
+76==>|"product design [Collection Membership]"|77
+78@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Department List**"}
+76==>|"product data set [Collection Membership]"|78
+79@{ shape: rect, label: "*Digital Product*
+**Business Capability List**"}
+72==>|"includes product [Collection Membership]"|79
+80@{ shape: rect, label: "*Solution Component*
+**Business Capability List**"}
+79==>|"product design [Collection Membership]"|80
+81@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Business Capability List**"}
+79==>|"product data set [Collection Membership]"|81
+82@{ shape: rect, label: "*Solution Component*
+**Organization Structure**"}
+72==>|"product design [Collection Membership]"|82
+83@{ shape: cyl, label: "*Tabular Data Set Collection*
+**Data sets for Organization Structure**"}
+72==>|"product data set [Collection Membership]"|83
+84@{ shape: rect, label: "*Digital Product*
+**List of Locations**"}
+68==>|"includes product [Collection Membership]"|84
+85@{ shape: rect, label: "*Solution Component*
+**Location List**"}
+84==>|"product design [Collection Membership]"|85
+86@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for List of Locations**"}
+84==>|"product data set [Collection Membership]"|86
+87@{ shape: rect, label: "*Digital Product*
+**Digital Product List**"}
+68==>|"includes product [Collection Membership]"|87
+88@{ shape: rect, label: "*Solution Component*
+**Digital Product List**"}
+87==>|"product design [Collection Membership]"|88
+89@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Digital Product List**"}
+87==>|"product data set [Collection Membership]"|89
+90@{ shape: rect, label: "*Digital Product*
+**People List**"}
+68==>|"includes product [Collection Membership]"|90
+91@{ shape: rect, label: "*Solution Component*
+**List of People**"}
+90==>|"product design [Collection Membership]"|91
+92@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for People List**"}
+90==>|"product data set [Collection Membership]"|92
+93@{ shape: rect, label: "*Digital Product*
+**Organization List**"}
+68==>|"includes product [Collection Membership]"|93
+94@{ shape: rect, label: "*Solution Component*
+**Organization List**"}
+93==>|"product design [Collection Membership]"|94
+95@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Organization List**"}
+93==>|"product data set [Collection Membership]"|95
+96@{ shape: rect, label: "*Solution Component*
+**Actor, Places and Products**"}
+68==>|"product design [Collection Membership]"|96
+97@{ shape: cyl, label: "*Tabular Data Set Collection*
+**Data sets for Actor, Places and Product Master Data**"}
+68==>|"product data set [Collection Membership]"|97
+98@{ shape: rect, label: "*Digital Product Family*
+**Open Metadata Types**"}
+4==>|"Collection Membership"|98
+99@{ shape: rect, label: "*Digital Product*
+**Open Metadata Attributes For Types List**"}
+98==>|"includes product [Collection Membership]"|99
+100@{ shape: rect, label: "*Solution Component*
+**Open Metadata Attributes For Types List**"}
+99==>|"product design [Collection Membership]"|100
+101@{ shape: cyl, label: "*Tabular Data Set*
+**Data set for Open Metadata Attributes For Types List**"}
+99==>|"product data set [Collection Membership]"|101
+102@{ shape: rect, label: "*Digital Product*
+**Open Metadata Types List**"}
+98==>|"includes product [Collection Membership]"|102
+103@{ shape: rect, label: "*Solution Component*
+**Open Metadata Types List**"}
+102==>|"product design [Collection Membership]"|103
+104@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Open Metadata Types List**"}
+102==>|"product data set [Collection Membership]"|104
+105@{ shape: rect, label: "*Digital Product*
+**Open Metadata Properties List**"}
+98==>|"includes product [Collection Membership]"|105
+106@{ shape: rect, label: "*Solution Component*
+**Open Metadata Properties List**"}
+105==>|"product design [Collection Membership]"|106
+107@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Open Metadata Properties List**"}
+105==>|"product data set [Collection Membership]"|107
+108@{ shape: rect, label: "*Digital Product*
+**Open Metadata Data Types List**"}
+98==>|"includes product [Collection Membership]"|108
+109@{ shape: rect, label: "*Solution Component*
+**Open Metadata Data Types List**"}
+108==>|"product design [Collection Membership]"|109
+110@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Open Metadata Data Types List**"}
+108==>|"product data set [Collection Membership]"|110
+111@{ shape: rect, label: "*Solution Component*
+**Open Metadata Types**"}
+98==>|"product design [Collection Membership]"|111
+112@{ shape: cyl, label: "*Tabular Data Set Collection*
+**Data sets for Open Metadata Types**"}
+98==>|"product data set [Collection Membership]"|112
+113@{ shape: rect, label: "*Digital Product Family*
+**Reference Data Sets**"}
+4==>|"Collection Membership"|113
+114@{ shape: rect, label: "*Digital Product*
+**Facility Type Reference Data Set**"}
+113==>|"includes product [Collection Membership]"|114
+115@{ shape: rect, label: "*Solution Component*
+**Reference Data Set - facilityType**"}
+114==>|"product design [Collection Membership]"|115
+116@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Facility Type Reference Data Set**"}
+114==>|"product data set [Collection Membership]"|116
+117@{ shape: rect, label: "*Digital Product*
+**Work Location Reference Data Set**"}
+113==>|"includes product [Collection Membership]"|117
+118@{ shape: rect, label: "*Solution Component*
+**Reference Data Set - workLocation**"}
+117==>|"product design [Collection Membership]"|118
+119@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Work Location Reference Data Set**"}
+117==>|"product data set [Collection Membership]"|119
+120@{ shape: rect, label: "*Digital Product*
+**Job Level Reference Data Set**"}
+113==>|"includes product [Collection Membership]"|120
+121@{ shape: rect, label: "*Solution Component*
+**Reference Data Set - jobLevel**"}
+120==>|"product design [Collection Membership]"|121
+122@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Job Level Reference Data Set**"}
+120==>|"product data set [Collection Membership]"|122
+123@{ shape: rect, label: "*Digital Product*
+**Country Code Reference Data Set**"}
+113==>|"includes product [Collection Membership]"|123
+124@{ shape: rect, label: "*Solution Component*
+**Reference Data Set - countryCode**"}
+123==>|"product design [Collection Membership]"|124
+125@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Country Code Reference Data Set**"}
+123==>|"product data set [Collection Membership]"|125
+126@{ shape: rect, label: "*Digital Product*
+**Reference Data Set List**"}
+113==>|"includes product [Collection Membership]"|126
+127@{ shape: rect, label: "*Solution Component*
+**Reference Data Set List**"}
+126==>|"product design [Collection Membership]"|127
+128@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Reference Data Set List**"}
+126==>|"product data set [Collection Membership]"|128
+129@{ shape: rect, label: "*Solution Component*
+**Reference Data Sets**"}
+113==>|"product design [Collection Membership]"|129
+130@{ shape: cyl, label: "*Tabular Data Set Collection*
+**Data sets for Reference Data Sets**"}
+113==>|"product data set [Collection Membership]"|130
+131@{ shape: rect, label: "*Digital Product Family*
+**Valid Metadata Value Sets**"}
+4==>|"Collection Membership"|131
+132@{ shape: rect, label: "*Digital Product*
+**Measurement State Valid Values**"}
+131==>|"includes product [Collection Membership]"|132
+133@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - measurementState**"}
+132==>|"product design [Collection Membership]"|133
+134@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Measurement State Valid Values**"}
+132==>|"product data set [Collection Membership]"|134
+135@{ shape: rect, label: "*Digital Product*
+**Seal Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|135
+136@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - sealStatus**"}
+135==>|"product design [Collection Membership]"|136
+137@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Seal Status Valid Values**"}
+135==>|"product data set [Collection Membership]"|137
+138@{ shape: rect, label: "*Digital Product*
+**Relevance Class Valid Values**"}
+131==>|"includes product [Collection Membership]"|138
+139@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - relevanceClass**"}
+138==>|"product design [Collection Membership]"|139
+140@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Relevance Class Valid Values**"}
+138==>|"product data set [Collection Membership]"|140
+141@{ shape: rect, label: "*Digital Product*
+**Content Relevance Rule Valid Values**"}
+131==>|"includes product [Collection Membership]"|141
+142@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - contentRelevanceRule**"}
+141==>|"product design [Collection Membership]"|142
+143@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Content Relevance Rule Valid Values**"}
+141==>|"product data set [Collection Membership]"|143
+144@{ shape: rect, label: "*Digital Product*
+**Compound Asset Rule Valid Values**"}
+131==>|"includes product [Collection Membership]"|144
+145@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - compoundAssetRule**"}
+144==>|"product design [Collection Membership]"|145
+146@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Compound Asset Rule Valid Values**"}
+144==>|"product data set [Collection Membership]"|146
+147@{ shape: rect, label: "*Digital Product*
+**Span Valid Values**"}
+131==>|"includes product [Collection Membership]"|147
+148@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - span**"}
+147==>|"product design [Collection Membership]"|148
+149@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Span Valid Values**"}
+147==>|"product data set [Collection Membership]"|149
+150@{ shape: rect, label: "*Digital Product*
+**Uncertainty Form Valid Values**"}
+131==>|"includes product [Collection Membership]"|150
+151@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - uncertaintyForm**"}
+150==>|"product design [Collection Membership]"|151
+152@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Uncertainty Form Valid Values**"}
+150==>|"product data set [Collection Membership]"|152
+153@{ shape: rect, label: "*Digital Product*
+**Completeness Declared Valid Values**"}
+131==>|"includes product [Collection Membership]"|153
+154@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - completenessDeclared**"}
+153==>|"product design [Collection Membership]"|154
+155@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Completeness Declared Valid Values**"}
+153==>|"product data set [Collection Membership]"|155
+156@{ shape: rect, label: "*Digital Product*
+**Placement Kind Valid Values**"}
+131==>|"includes product [Collection Membership]"|156
+157@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - placementKind**"}
+156==>|"product design [Collection Membership]"|157
+158@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Placement Kind Valid Values**"}
+156==>|"product data set [Collection Membership]"|158
+159@{ shape: rect, label: "*Digital Product*
+**Renderer Valid Values**"}
+131==>|"includes product [Collection Membership]"|159
+160@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - renderer**"}
+159==>|"product design [Collection Membership]"|160
+161@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Renderer Valid Values**"}
+159==>|"product data set [Collection Membership]"|161
+162@{ shape: rect, label: "*Digital Product*
+**Confidence Form Valid Values**"}
+131==>|"includes product [Collection Membership]"|162
+163@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - confidenceForm**"}
+162==>|"product design [Collection Membership]"|163
+164@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Confidence Form Valid Values**"}
+162==>|"product data set [Collection Membership]"|164
+165@{ shape: rect, label: "*Digital Product*
+**Output Format Valid Values**"}
+131==>|"includes product [Collection Membership]"|165
+166@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - outputFormat**"}
+165==>|"product design [Collection Membership]"|166
+167@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Output Format Valid Values**"}
+165==>|"product data set [Collection Membership]"|167
+168@{ shape: rect, label: "*Digital Product*
+**Layout Style Valid Values**"}
+131==>|"includes product [Collection Membership]"|168
+169@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - layoutStyle**"}
+168==>|"product design [Collection Membership]"|169
+170@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Layout Style Valid Values**"}
+168==>|"product data set [Collection Membership]"|170
+171@{ shape: rect, label: "*Digital Product*
+**Presentation Style Valid Values**"}
+131==>|"includes product [Collection Membership]"|171
+172@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - presentationStyle**"}
+171==>|"product design [Collection Membership]"|172
+173@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Presentation Style Valid Values**"}
+171==>|"product data set [Collection Membership]"|173
+174@{ shape: rect, label: "*Digital Product*
+**Refrigerant Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|174
+175@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - refrigerantType**"}
+174==>|"product design [Collection Membership]"|175
+176@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Refrigerant Type Valid Values**"}
+174==>|"product data set [Collection Membership]"|176
+177@{ shape: rect, label: "*Digital Product*
+**File Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|177
+178@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - fileType**"}
+177==>|"product design [Collection Membership]"|178
+179@{ shape: cyl, label: "*Reference Code Table*
+**Data set for File Type Valid Values**"}
+177==>|"product data set [Collection Membership]"|179
+180@{ shape: rect, label: "*Digital Product*
+**Activity Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|180
+181@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - activityType**"}
+180==>|"product design [Collection Membership]"|181
+182@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Activity Type Valid Values**"}
+180==>|"product data set [Collection Membership]"|182
+183@{ shape: rect, label: "*Digital Product*
+**User Account Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|183
+184@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - userAccountType**"}
+183==>|"product design [Collection Membership]"|184
+185@{ shape: cyl, label: "*Reference Code Table*
+**Data set for User Account Type Valid Values**"}
+183==>|"product data set [Collection Membership]"|185
+186@{ shape: rect, label: "*Digital Product*
+**Category Valid Values**"}
+131==>|"includes product [Collection Membership]"|186
+187@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - category**"}
+186==>|"product design [Collection Membership]"|187
+188@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Category Valid Values**"}
+186==>|"product data set [Collection Membership]"|188
+189@{ shape: rect, label: "*Digital Product*
+**Quality Dimension Valid Values**"}
+131==>|"includes product [Collection Membership]"|189
+190@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - qualityDimension**"}
+189==>|"product design [Collection Membership]"|190
+191@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Quality Dimension Valid Values**"}
+189==>|"product data set [Collection Membership]"|191
+192@{ shape: rect, label: "*Digital Product*
+**Containment Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|192
+193@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - containmentType**"}
+192==>|"product design [Collection Membership]"|193
+194@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Containment Type Valid Values**"}
+192==>|"product data set [Collection Membership]"|194
+195@{ shape: rect, label: "*Digital Product*
+**Metric Valid Values**"}
+131==>|"includes product [Collection Membership]"|195
+196@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - metric**"}
+195==>|"product design [Collection Membership]"|196
+197@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Metric Valid Values**"}
+195==>|"product data set [Collection Membership]"|197
+198@{ shape: rect, label: "*Digital Product*
+**Property Name Valid Values**"}
+131==>|"includes product [Collection Membership]"|198
+199@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - propertyName**"}
+198==>|"product design [Collection Membership]"|199
+200@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Property Name Valid Values**"}
+198==>|"product data set [Collection Membership]"|200
+201@{ shape: rect, label: "*Digital Product*
+**Employee Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|201
+202@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - employeeType**"}
+201==>|"product design [Collection Membership]"|202
+203@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Employee Type Valid Values**"}
+201==>|"product data set [Collection Membership]"|203
+204@{ shape: rect, label: "*Digital Product*
+**Project Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|204
+205@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - projectStatus**"}
+204==>|"product design [Collection Membership]"|205
+206@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Project Status Valid Values**"}
+204==>|"product data set [Collection Membership]"|206
+207@{ shape: rect, label: "*Digital Product*
+**Actor Role Groups Valid Values**"}
+131==>|"includes product [Collection Membership]"|207
+208@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - actorRoleGroups**"}
+207==>|"product design [Collection Membership]"|208
+209@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Actor Role Groups Valid Values**"}
+207==>|"product data set [Collection Membership]"|209
+210@{ shape: rect, label: "*Digital Product*
+**Label Valid Values**"}
+131==>|"includes product [Collection Membership]"|210
+211@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - label**"}
+210==>|"product design [Collection Membership]"|211
+212@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Label Valid Values**"}
+210==>|"product data set [Collection Membership]"|212
+213@{ shape: rect, label: "*Digital Product*
+**Stars Valid Values**"}
+131==>|"includes product [Collection Membership]"|213
+214@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - stars**"}
+213==>|"product design [Collection Membership]"|214
+215@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Stars Valid Values**"}
+213==>|"product data set [Collection Membership]"|215
+216@{ shape: rect, label: "*Digital Product*
+**Annotation Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|216
+217@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - annotationStatus**"}
+216==>|"product design [Collection Membership]"|217
+218@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Annotation Status Valid Values**"}
+216==>|"product data set [Collection Membership]"|218
+219@{ shape: rect, label: "*Digital Product*
+**Operation Name Valid Values**"}
+131==>|"includes product [Collection Membership]"|219
+220@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - operationName**"}
+219==>|"product design [Collection Membership]"|220
+221@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Operation Name Valid Values**"}
+219==>|"product data set [Collection Membership]"|221
+222@{ shape: rect, label: "*Digital Product*
+**Business Impact Valid Values**"}
+131==>|"includes product [Collection Membership]"|222
+223@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - businessImpact**"}
+222==>|"product design [Collection Membership]"|223
+224@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Business Impact Valid Values**"}
+222==>|"product data set [Collection Membership]"|224
+225@{ shape: rect, label: "*Digital Product*
+**Criticality Level Valid Values**"}
+131==>|"includes product [Collection Membership]"|225
+226@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - criticalityLevel**"}
+225==>|"product design [Collection Membership]"|226
+227@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Criticality Level Valid Values**"}
+225==>|"product data set [Collection Membership]"|227
+228@{ shape: rect, label: "*Digital Product*
+**Match Criteria Valid Values**"}
+131==>|"includes product [Collection Membership]"|228
+229@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - matchCriteria**"}
+228==>|"product design [Collection Membership]"|229
+230@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Match Criteria Valid Values**"}
+228==>|"product data set [Collection Membership]"|230
+231@{ shape: rect, label: "*Digital Product*
+**Permitted Synchronization Valid Values**"}
+131==>|"includes product [Collection Membership]"|231
+232@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - permittedSynchronization**"}
+231==>|"product design [Collection Membership]"|232
+233@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Permitted Synchronization Valid Values**"}
+231==>|"product data set [Collection Membership]"|233
+234@{ shape: rect, label: "*Digital Product*
+**Parameter Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|234
+235@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - parameterType**"}
+234==>|"product design [Collection Membership]"|235
+236@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Parameter Type Valid Values**"}
+234==>|"product data set [Collection Membership]"|236
+237@{ shape: rect, label: "*Digital Product*
+**Assignment Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|237
+238@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - assignmentStatus**"}
+237==>|"product design [Collection Membership]"|238
+239@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Assignment Status Valid Values**"}
+237==>|"product data set [Collection Membership]"|239
+240@{ shape: rect, label: "*Digital Product*
+**Severity Valid Values**"}
+131==>|"includes product [Collection Membership]"|240
+241@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - severity**"}
+240==>|"product design [Collection Membership]"|241
+242@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Severity Valid Values**"}
+240==>|"product data set [Collection Membership]"|242
+243@{ shape: rect, label: "*Digital Product*
+**Direction Valid Values**"}
+131==>|"includes product [Collection Membership]"|243
+244@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - direction**"}
+243==>|"product design [Collection Membership]"|244
+245@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Direction Valid Values**"}
+243==>|"product data set [Collection Membership]"|245
+246@{ shape: rect, label: "*Digital Product*
+**Solution Component Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|246
+247@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - solutionComponentType**"}
+246==>|"product design [Collection Membership]"|247
+248@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Solution Component Type Valid Values**"}
+246==>|"product data set [Collection Membership]"|248
+249@{ shape: rect, label: "*Digital Product*
+**Incident Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|249
+250@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - incidentStatus**"}
+249==>|"product design [Collection Membership]"|250
+251@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Incident Status Valid Values**"}
+249==>|"product data set [Collection Membership]"|251
+252@{ shape: rect, label: "*Digital Product*
+**Comment Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|252
+253@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - commentType**"}
+252==>|"product design [Collection Membership]"|253
+254@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Comment Type Valid Values**"}
+252==>|"product data set [Collection Membership]"|254
+255@{ shape: rect, label: "*Digital Product*
+**Scope Valid Values**"}
+131==>|"includes product [Collection Membership]"|255
+256@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - scope**"}
+255==>|"product design [Collection Membership]"|256
+257@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Scope Valid Values**"}
+255==>|"product data set [Collection Membership]"|257
+258@{ shape: rect, label: "*Digital Product*
+**File Extension Valid Values**"}
+131==>|"includes product [Collection Membership]"|258
+259@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - fileExtension**"}
+258==>|"product design [Collection Membership]"|259
+260@{ shape: cyl, label: "*Reference Code Table*
+**Data set for File Extension Valid Values**"}
+258==>|"product data set [Collection Membership]"|260
+261@{ shape: rect, label: "*Digital Product*
+**Project Health Valid Values**"}
+131==>|"includes product [Collection Membership]"|261
+262@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - projectHealth**"}
+261==>|"product design [Collection Membership]"|262
+263@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Project Health Valid Values**"}
+261==>|"product data set [Collection Membership]"|263
+264@{ shape: rect, label: "*Digital Product*
+**Primitive Type Category Valid Values**"}
+131==>|"includes product [Collection Membership]"|264
+265@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - primitiveTypeCategory**"}
+264==>|"product design [Collection Membership]"|265
+266@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Primitive Type Category Valid Values**"}
+264==>|"product data set [Collection Membership]"|266
+267@{ shape: rect, label: "*Digital Product*
+**Severity Level Valid Values**"}
+131==>|"includes product [Collection Membership]"|267
+268@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - severityLevel**"}
+267==>|"product design [Collection Membership]"|268
+269@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Severity Level Valid Values**"}
+267==>|"product data set [Collection Membership]"|269
+270@{ shape: rect, label: "*Digital Product*
+**Confidentiality Level Valid Values**"}
+131==>|"includes product [Collection Membership]"|270
+271@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - confidentialityLevel**"}
+270==>|"product design [Collection Membership]"|271
+272@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Confidentiality Level Valid Values**"}
+270==>|"product data set [Collection Membership]"|272
+273@{ shape: rect, label: "*Digital Product*
+**Content Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|273
+274@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - contentStatus**"}
+273==>|"product design [Collection Membership]"|274
+275@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Content Status Valid Values**"}
+273==>|"product data set [Collection Membership]"|275
+276@{ shape: rect, label: "*Digital Product*
+**Delete Method Valid Values**"}
+131==>|"includes product [Collection Membership]"|276
+277@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - deleteMethod**"}
+276==>|"product design [Collection Membership]"|277
+278@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Delete Method Valid Values**"}
+276==>|"product data set [Collection Membership]"|278
+279@{ shape: rect, label: "*Digital Product*
+**Assignment Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|279
+280@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - assignmentType**"}
+279==>|"product design [Collection Membership]"|280
+281@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Assignment Type Valid Values**"}
+279==>|"product data set [Collection Membership]"|281
+282@{ shape: rect, label: "*Digital Product*
+**Use Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|282
+283@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - useType**"}
+282==>|"product design [Collection Membership]"|283
+284@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Use Type Valid Values**"}
+282==>|"product data set [Collection Membership]"|284
+285@{ shape: rect, label: "*Digital Product*
+**Role Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|285
+286@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - roleType**"}
+285==>|"product design [Collection Membership]"|286
+287@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Role Type Valid Values**"}
+285==>|"product data set [Collection Membership]"|287
+288@{ shape: rect, label: "*Digital Product*
+**Type Name Valid Values**"}
+131==>|"includes product [Collection Membership]"|288
+289@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - typeName**"}
+288==>|"product design [Collection Membership]"|289
+290@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Type Name Valid Values**"}
+288==>|"product data set [Collection Membership]"|290
+291@{ shape: rect, label: "*Digital Product*
+**Project Phase Valid Values**"}
+131==>|"includes product [Collection Membership]"|291
+292@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - projectPhase**"}
+291==>|"product design [Collection Membership]"|292
+293@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Project Phase Valid Values**"}
+291==>|"product data set [Collection Membership]"|293
+294@{ shape: rect, label: "*Digital Product*
+**Term Relationship Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|294
+295@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - termRelationshipStatus**"}
+294==>|"product design [Collection Membership]"|295
+296@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Term Relationship Status Valid Values**"}
+294==>|"product data set [Collection Membership]"|296
+297@{ shape: rect, label: "*Digital Product*
+**Sequencing Order Valid Values**"}
+131==>|"includes product [Collection Membership]"|297
+298@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - sequencingOrder**"}
+297==>|"product design [Collection Membership]"|298
+299@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Sequencing Order Valid Values**"}
+297==>|"product data set [Collection Membership]"|299
+300@{ shape: rect, label: "*Digital Product*
+**Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|300
+301@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - status**"}
+300==>|"product design [Collection Membership]"|301
+302@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Status Valid Values**"}
+300==>|"product data set [Collection Membership]"|302
+303@{ shape: rect, label: "*Digital Product*
+**Team Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|303
+304@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - teamType**"}
+303==>|"product design [Collection Membership]"|304
+305@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Team Type Valid Values**"}
+303==>|"product data set [Collection Membership]"|305
+306@{ shape: rect, label: "*Digital Product*
+**Additional Properties Valid Values**"}
+131==>|"includes product [Collection Membership]"|306
+307@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - additionalProperties**"}
+306==>|"product design [Collection Membership]"|307
+308@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Additional Properties Valid Values**"}
+306==>|"product data set [Collection Membership]"|308
+309@{ shape: rect, label: "*Digital Product*
+**Business Capability Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|309
+310@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - businessCapabilityType**"}
+309==>|"product design [Collection Membership]"|310
+311@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Business Capability Type Valid Values**"}
+309==>|"product data set [Collection Membership]"|311
+312@{ shape: rect, label: "*Digital Product*
+**User Account Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|312
+313@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - userAccountStatus**"}
+312==>|"product design [Collection Membership]"|313
+314@{ shape: cyl, label: "*Reference Code Table*
+**Data set for User Account Status Valid Values**"}
+312==>|"product data set [Collection Membership]"|314
+315@{ shape: rect, label: "*Digital Product*
+**Sort Order Valid Values**"}
+131==>|"includes product [Collection Membership]"|315
+316@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - sortOrder**"}
+315==>|"product design [Collection Membership]"|316
+317@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Sort Order Valid Values**"}
+315==>|"product data set [Collection Membership]"|317
+318@{ shape: rect, label: "*Digital Product*
+**Implementation Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|318
+319@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - implementationStatus**"}
+318==>|"product design [Collection Membership]"|319
+320@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Implementation Status Valid Values**"}
+318==>|"product data set [Collection Membership]"|320
+321@{ shape: rect, label: "*Digital Product*
+**Retention Basis Valid Values**"}
+131==>|"includes product [Collection Membership]"|321
+322@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - retentionBasis**"}
+321==>|"product design [Collection Membership]"|322
+323@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Retention Basis Valid Values**"}
+321==>|"product data set [Collection Membership]"|323
+324@{ shape: rect, label: "*Digital Product*
+**Byte Ordering Valid Values**"}
+131==>|"includes product [Collection Membership]"|324
+325@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - byteOrdering**"}
+324==>|"product design [Collection Membership]"|325
+326@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Byte Ordering Valid Values**"}
+324==>|"product data set [Collection Membership]"|326
+327@{ shape: rect, label: "*Digital Product*
+**Port Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|327
+328@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - portType**"}
+327==>|"product design [Collection Membership]"|328
+329@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Port Type Valid Values**"}
+327==>|"product data set [Collection Membership]"|329
+330@{ shape: rect, label: "*Digital Product*
+**Term Assignment Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|330
+331@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - termAssignmentStatus**"}
+330==>|"product design [Collection Membership]"|331
+332@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Term Assignment Status Valid Values**"}
+330==>|"product data set [Collection Membership]"|332
+333@{ shape: rect, label: "*Digital Product*
+**Membership Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|333
+334@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - membershipStatus**"}
+333==>|"product design [Collection Membership]"|334
+335@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Membership Status Valid Values**"}
+333==>|"product data set [Collection Membership]"|335
+336@{ shape: rect, label: "*Digital Product*
+**Media Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|336
+337@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - mediaType**"}
+336==>|"product design [Collection Membership]"|337
+338@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Media Type Valid Values**"}
+336==>|"product data set [Collection Membership]"|338
+339@{ shape: rect, label: "*Digital Product*
+**Annotation Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|339
+340@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - annotationType**"}
+339==>|"product design [Collection Membership]"|340
+341@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Annotation Type Valid Values**"}
+339==>|"product data set [Collection Membership]"|341
+342@{ shape: rect, label: "*Digital Product*
+**Data Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|342
+343@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - dataType**"}
+342==>|"product design [Collection Membership]"|343
+344@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Data Type Valid Values**"}
+342==>|"product data set [Collection Membership]"|344
+345@{ shape: rect, label: "*Digital Product*
+**Comparison Operator Valid Values**"}
+131==>|"includes product [Collection Membership]"|345
+346@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - comparisonOperator**"}
+345==>|"product design [Collection Membership]"|346
+347@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Comparison Operator Valid Values**"}
+345==>|"product data set [Collection Membership]"|347
+348@{ shape: rect, label: "*Digital Product*
+**Coverage Category Valid Values**"}
+131==>|"includes product [Collection Membership]"|348
+349@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - coverageCategory**"}
+348==>|"product design [Collection Membership]"|349
+350@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Coverage Category Valid Values**"}
+348==>|"product data set [Collection Membership]"|350
+351@{ shape: rect, label: "*Digital Product*
+**Domain Identifier Valid Values**"}
+131==>|"includes product [Collection Membership]"|351
+352@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - domainIdentifier**"}
+351==>|"product design [Collection Membership]"|352
+353@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Domain Identifier Valid Values**"}
+351==>|"product data set [Collection Membership]"|353
+354@{ shape: rect, label: "*Digital Product*
+**Zone Membership Valid Values**"}
+131==>|"includes product [Collection Membership]"|354
+355@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - zoneMembership**"}
+354==>|"product design [Collection Membership]"|355
+356@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Zone Membership Valid Values**"}
+354==>|"product data set [Collection Membership]"|356
+357@{ shape: rect, label: "*Digital Product*
+**Check Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|357
+358@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - checkType**"}
+357==>|"product design [Collection Membership]"|358
+359@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Check Type Valid Values**"}
+357==>|"product data set [Collection Membership]"|359
+360@{ shape: rect, label: "*Digital Product*
+**Decoration Valid Values**"}
+131==>|"includes product [Collection Membership]"|360
+361@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - decoration**"}
+360==>|"product design [Collection Membership]"|361
+362@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Decoration Valid Values**"}
+360==>|"product data set [Collection Membership]"|362
+363@{ shape: rect, label: "*Digital Product*
+**Status Identifier Valid Values**"}
+131==>|"includes product [Collection Membership]"|363
+364@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - statusIdentifier**"}
+363==>|"product design [Collection Membership]"|364
+365@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Status Identifier Valid Values**"}
+363==>|"product data set [Collection Membership]"|365
+366@{ shape: rect, label: "*Digital Product*
+**Activity Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|366
+367@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - activityStatus**"}
+366==>|"product design [Collection Membership]"|367
+368@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Activity Status Valid Values**"}
+366==>|"product data set [Collection Membership]"|368
+369@{ shape: rect, label: "*Digital Product*
+**Protocol Valid Values**"}
+131==>|"includes product [Collection Membership]"|369
+370@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - protocol**"}
+369==>|"product design [Collection Membership]"|370
+371@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Protocol Valid Values**"}
+369==>|"product data set [Collection Membership]"|371
+372@{ shape: rect, label: "*Digital Product*
+**Deployment Status Valid Values**"}
+131==>|"includes product [Collection Membership]"|372
+373@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - deploymentStatus**"}
+372==>|"product design [Collection Membership]"|373
+374@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Deployment Status Valid Values**"}
+372==>|"product data set [Collection Membership]"|374
+375@{ shape: rect, label: "*Digital Product*
+**End Match Criteria Valid Values**"}
+131==>|"includes product [Collection Membership]"|375
+376@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - endMatchCriteria**"}
+375==>|"product design [Collection Membership]"|376
+377@{ shape: cyl, label: "*Reference Code Table*
+**Data set for End Match Criteria Valid Values**"}
+375==>|"product data set [Collection Membership]"|377
+378@{ shape: rect, label: "*Digital Product*
+**Contact Method Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|378
+379@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - contactMethodType**"}
+378==>|"product design [Collection Membership]"|379
+380@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Contact Method Type Valid Values**"}
+378==>|"product data set [Collection Membership]"|380
+381@{ shape: rect, label: "*Digital Product*
+**Deployed Implementation Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|381
+382@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - deployedImplementationType**"}
+381==>|"product design [Collection Membership]"|382
+383@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Deployed Implementation Type Valid Values**"}
+381==>|"product data set [Collection Membership]"|383
+384@{ shape: rect, label: "*Digital Product*
+**Media Usage Valid Values**"}
+131==>|"includes product [Collection Membership]"|384
+385@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - mediaUsage**"}
+384==>|"product design [Collection Membership]"|385
+386@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Media Usage Valid Values**"}
+384==>|"product data set [Collection Membership]"|386
+387@{ shape: rect, label: "*Digital Product*
+**Operator Valid Values**"}
+131==>|"includes product [Collection Membership]"|387
+388@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - operator**"}
+387==>|"product design [Collection Membership]"|388
+389@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Operator Valid Values**"}
+387==>|"product data set [Collection Membership]"|389
+390@{ shape: rect, label: "*Digital Product*
+**Origin Category Valid Values**"}
+131==>|"includes product [Collection Membership]"|390
+391@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - originCategory**"}
+390==>|"product design [Collection Membership]"|391
+392@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Origin Category Valid Values**"}
+390==>|"product data set [Collection Membership]"|392
+393@{ shape: rect, label: "*Digital Product*
+**Resource Use Valid Values**"}
+131==>|"includes product [Collection Membership]"|393
+394@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - resourceUse**"}
+393==>|"product design [Collection Membership]"|394
+395@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Resource Use Valid Values**"}
+393==>|"product data set [Collection Membership]"|395
+396@{ shape: rect, label: "*Digital Product*
+**Contact Type Valid Values**"}
+131==>|"includes product [Collection Membership]"|396
+397@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - contactType**"}
+396==>|"product design [Collection Membership]"|397
+398@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Contact Type Valid Values**"}
+396==>|"product data set [Collection Membership]"|398
+399@{ shape: rect, label: "*Digital Product*
+**Default Media Usage Valid Values**"}
+131==>|"includes product [Collection Membership]"|399
+400@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - defaultMediaUsage**"}
+399==>|"product design [Collection Membership]"|400
+401@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Default Media Usage Valid Values**"}
+399==>|"product data set [Collection Membership]"|401
+402@{ shape: rect, label: "*Digital Product*
+**Contact Method Service Valid Values**"}
+131==>|"includes product [Collection Membership]"|402
+403@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - contactMethodService**"}
+402==>|"product design [Collection Membership]"|403
+404@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Contact Method Service Valid Values**"}
+402==>|"product data set [Collection Membership]"|404
+405@{ shape: rect, label: "*Digital Product*
+**Confidence Level Valid Values**"}
+131==>|"includes product [Collection Membership]"|405
+406@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - confidenceLevel**"}
+405==>|"product design [Collection Membership]"|406
+407@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Confidence Level Valid Values**"}
+405==>|"product data set [Collection Membership]"|407
+408@{ shape: rect, label: "*Digital Product*
+**Analysis Step Valid Values**"}
+131==>|"includes product [Collection Membership]"|408
+409@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - analysisStep**"}
+408==>|"product design [Collection Membership]"|409
+410@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Analysis Step Valid Values**"}
+408==>|"product data set [Collection Membership]"|410
+411@{ shape: rect, label: "*Digital Product*
+**File Name Valid Values**"}
+131==>|"includes product [Collection Membership]"|411
+412@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - fileName**"}
+411==>|"product design [Collection Membership]"|412
+413@{ shape: cyl, label: "*Reference Code Table*
+**Data set for File Name Valid Values**"}
+411==>|"product data set [Collection Membership]"|413
+414@{ shape: rect, label: "*Digital Product*
+**Key Pattern Valid Values**"}
+131==>|"includes product [Collection Membership]"|414
+415@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set - keyPattern**"}
+414==>|"product design [Collection Membership]"|415
+416@{ shape: cyl, label: "*Reference Code Table*
+**Data set for Key Pattern Valid Values**"}
+414==>|"product data set [Collection Membership]"|416
+417@{ shape: rect, label: "*Digital Product*
+**Valid Metadata Value Set List**"}
+131==>|"includes product [Collection Membership]"|417
+418@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Set List**"}
+417==>|"product design [Collection Membership]"|418
+419@{ shape: cyl, label: "*Reference Code Table*
+**Open Metadata Property List for Valid Metadata Value Set List**"}
+417==>|"product data set [Collection Membership]"|419
+420@{ shape: rect, label: "*Solution Component*
+**Valid Metadata Value Sets**"}
+131==>|"product design [Collection Membership]"|420
+421@{ shape: cyl, label: "*Tabular Data Set Collection*
+**Data sets for Valid Metadata Value Sets**"}
+131==>|"product data set [Collection Membership]"|421
+422@{ shape: rect, label: "*Data Dictionary*
+**Data Dictionary**"}
+1==>|"Collection Membership"|422
+423@{ shape: rect, label: "*Data Field*
+**Last Statistics Reset**"}
+422==>|"Collection Membership"|423
+424@{ shape: rect, label: "*Data Field*
+**Active Time**"}
+422==>|"Collection Membership"|424
+425@{ shape: rect, label: "*Data Field*
+**Session Time**"}
+422==>|"Collection Membership"|425
+426@{ shape: rect, label: "*Data Field*
+**Query Definition**"}
+422==>|"Collection Membership"|426
+427@{ shape: rect, label: "*Data Field*
+**Has Row Security**"}
+422==>|"Collection Membership"|427
+428@{ shape: rect, label: "*Data Field*
+**Has Triggers**"}
+422==>|"Collection Membership"|428
+429@{ shape: rect, label: "*Data Field*
+**Has Rules**"}
+422==>|"Collection Membership"|429
+430@{ shape: rect, label: "*Data Field*
+**Has Indexes**"}
+422==>|"Collection Membership"|430
+431@{ shape: rect, label: "*Data Field*
+**Is Populated**"}
+422==>|"Collection Membership"|431
+432@{ shape: rect, label: "*Data Field*
+**Rows Deleted**"}
+422==>|"Collection Membership"|432
+433@{ shape: rect, label: "*Data Field*
+**Rows Updated**"}
+422==>|"Collection Membership"|433
+434@{ shape: rect, label: "*Data Field*
+**Rows Inserted**"}
+422==>|"Collection Membership"|434
+435@{ shape: rect, label: "*Data Field*
+**Rows Fetched**"}
+422==>|"Collection Membership"|435
+436@{ shape: rect, label: "*Data Field*
+**Most Common Values Frequency**"}
+422==>|"Collection Membership"|436
+437@{ shape: rect, label: "*Data Field*
+**Most Common Values**"}
+422==>|"Collection Membership"|437
+438@{ shape: rect, label: "*Data Field*
+**Distinct Value Count**"}
+422==>|"Collection Membership"|438
+439@{ shape: rect, label: "*Data Field*
+**Data Width**"}
+422==>|"Collection Membership"|439
+440@{ shape: rect, label: "*Data Field*
+**Not Null**"}
+422==>|"Collection Membership"|440
+441@{ shape: rect, label: "*Data Field*
+**Resource Owner**"}
+422==>|"Collection Membership"|441
+442@{ shape: rect, label: "*Data Field*
+**Table Type**"}
+422==>|"Collection Membership"|442
+443@{ shape: rect, label: "*Data Field*
+**Data Size**"}
+422==>|"Collection Membership"|443
+444@{ shape: rect, label: "*Data Field*
+**Column Count**"}
+422==>|"Collection Membership"|444
+445@{ shape: rect, label: "*Data Field*
+**Materialized View Count**"}
+422==>|"Collection Membership"|445
+446@{ shape: rect, label: "*Data Field*
+**View Count**"}
+422==>|"Collection Membership"|446
+447@{ shape: rect, label: "*Data Field*
+**Table Count**"}
+422==>|"Collection Membership"|447
+448@{ shape: rect, label: "*Data Field*
+**Schema Count**"}
+422==>|"Collection Membership"|448
+449@{ shape: rect, label: "*Data Field*
+**Last File Modification Time**"}
+422==>|"Collection Membership"|449
+450@{ shape: rect, label: "*Data Field*
+**Last File Creation Time**"}
+422==>|"Collection Membership"|450
+451@{ shape: rect, label: "*Data Field*
+**Inaccessible File Count**"}
+422==>|"Collection Membership"|451
+452@{ shape: rect, label: "*Data Field*
+**Unclassified File Count**"}
+422==>|"Collection Membership"|452
+453@{ shape: rect, label: "*Data Field*
+**Deployed Implementation Type Count**"}
+422==>|"Collection Membership"|453
+454@{ shape: rect, label: "*Data Field*
+**Asset Type Count**"}
+422==>|"Collection Membership"|454
+455@{ shape: rect, label: "*Data Field*
+**File Type Count**"}
+422==>|"Collection Membership"|455
+456@{ shape: rect, label: "*Data Field*
+**File Extension Count**"}
+422==>|"Collection Membership"|456
+457@{ shape: rect, label: "*Data Field*
+**File Name Count**"}
+422==>|"Collection Membership"|457
+458@{ shape: rect, label: "*Data Field*
+**Hidden File Count**"}
+422==>|"Collection Membership"|458
+459@{ shape: rect, label: "*Data Field*
+**Symbolic Link File Count**"}
+422==>|"Collection Membership"|459
+460@{ shape: rect, label: "*Data Field*
+**Executable File Count**"}
+422==>|"Collection Membership"|460
+461@{ shape: rect, label: "*Data Field*
+**Writeable File Count**"}
+422==>|"Collection Membership"|461
+462@{ shape: rect, label: "*Data Field*
+**Readable File Count**"}
+422==>|"Collection Membership"|462
+463@{ shape: rect, label: "*Data Field*
+**Sub Directory Count**"}
+422==>|"Collection Membership"|463
+464@{ shape: rect, label: "*Data Field*
+**Total File Size**"}
+422==>|"Collection Membership"|464
+465@{ shape: rect, label: "*Data Field*
+**File Count**"}
+422==>|"Collection Membership"|465
+466@{ shape: rect, label: "*Data Field*
+**Directory Name**"}
+422==>|"Collection Membership"|466
+467@{ shape: rect, label: "*Data Field*
+**Record Count**"}
+422==>|"Collection Membership"|467
+468@{ shape: rect, label: "*Data Field*
+**File Size**"}
+422==>|"Collection Membership"|468
+469@{ shape: rect, label: "*Data Field*
+**Last Modified Time**"}
+422==>|"Collection Membership"|469
+470@{ shape: rect, label: "*Data Field*
+**File Creation Time**"}
+422==>|"Collection Membership"|470
+471@{ shape: rect, label: "*Data Field*
+**Is Hidden**"}
+422==>|"Collection Membership"|471
+472@{ shape: rect, label: "*Data Field*
+**Is Symbolic Link**"}
+422==>|"Collection Membership"|472
+473@{ shape: rect, label: "*Data Field*
+**Can Execute**"}
+422==>|"Collection Membership"|473
+474@{ shape: rect, label: "*Data Field*
+**Can Write**"}
+422==>|"Collection Membership"|474
+475@{ shape: rect, label: "*Data Field*
+**Can Read**"}
+422==>|"Collection Membership"|475
+476@{ shape: rect, label: "*Data Field*
+**Data Encoding**"}
+422==>|"Collection Membership"|476
+477@{ shape: rect, label: "*Data Field*
+**File Type**"}
+422==>|"Collection Membership"|477
+478@{ shape: rect, label: "*Data Field*
+**Pathname**"}
+422==>|"Collection Membership"|478
+479@{ shape: rect, label: "*Data Field*
+**File Extension**"}
+422==>|"Collection Membership"|479
+480@{ shape: rect, label: "*Data Field*
+**Filename**"}
+422==>|"Collection Membership"|480
+481@{ shape: rect, label: "*Data Field*
+**Resource Size**"}
+422==>|"Collection Membership"|481
+482@{ shape: rect, label: "*Data Field*
+**Resource Creation Time**"}
+422==>|"Collection Membership"|482
+483@{ shape: rect, label: "*Data Field*
+**Resource Properties**"}
+422==>|"Collection Membership"|483
+484@{ shape: rect, label: "*Data Field*
+**Measurement Category**"}
+422==>|"Collection Membership"|484
+485@{ shape: rect, label: "*Data Field*
+**Measurement Numeric Value**"}
+422==>|"Collection Membership"|485
+486@{ shape: rect, label: "*Data Field*
+**Measurement String Value**"}
+422==>|"Collection Membership"|486
+487@{ shape: rect, label: "*Data Field*
+**Measurement Display Value**"}
+422==>|"Collection Membership"|487
+488@{ shape: rect, label: "*Data Field*
+**Measurement Name**"}
+422==>|"Collection Membership"|488
+489@{ shape: rect, label: "*Data Field*
+**JSON Properties**"}
+422==>|"Collection Membership"|489
+490@{ shape: rect, label: "*Data Field*
+**Expression**"}
+422==>|"Collection Membership"|490
+491@{ shape: rect, label: "*Data Field*
+**Analysis Step**"}
+422==>|"Collection Membership"|491
+492@{ shape: rect, label: "*Data Field*
+**Explanation**"}
+422==>|"Collection Membership"|492
+493@{ shape: rect, label: "*Data Field*
+**Start Timestamp**"}
+422==>|"Collection Membership"|493
+494@{ shape: rect, label: "*Data Field*
+**End Timestamp**"}
+422==>|"Collection Membership"|494
+495@{ shape: rect, label: "*Data Field*
+**Governance Engine Name**"}
+422==>|"Collection Membership"|495
+496@{ shape: rect, label: "*Data Field*
+**Request Type**"}
+422==>|"Collection Membership"|496
+497@{ shape: rect, label: "*Data Field*
+**Metadata Collection Name**"}
+422==>|"Collection Membership"|497
+498@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Metadata Collection Id**"}
+422==>|"Collection Membership"|498
+499@{ shape: rect, label: "*Data Field*
+**Bean Class Name**"}
+422==>|"Collection Membership"|499
+500@{ shape: rect, label: "*Data Field*
+**Open Metadata Attribute Status**"}
+422==>|"Collection Membership"|500
+501@{ shape: rect, label: "*Data Field*
+**Open Metadata Property Name**"}
+422==>|"Collection Membership"|501
+502@{ shape: rect, label: "*Data Field*
+**Open Metadata Attribute Type Name**"}
+422==>|"Collection Membership"|502
+503@{ shape: rect, label: "*Data Field*
+**Open Metadata Type Status**"}
+422==>|"Collection Membership"|503
+504@{ shape: rect, label: "*Data Field*
+**Criticality Level**"}
+422==>|"Collection Membership"|504
+505@{ shape: rect, label: "*Data Field*
+**Confidence Level**"}
+422==>|"Collection Membership"|505
+506@{ shape: rect, label: "*Data Field*
+**Confidentiality Level**"}
+422==>|"Collection Membership"|506
+507@{ shape: rect, label: "*Data Field*
+**Action Target Type Name**"}
+422==>|"Collection Membership"|507
+508@{ shape: rect, label: "*Data Field*
+**Survey Subject Type Name**"}
+422==>|"Collection Membership"|508
+509@{ shape: rect, label: "*Data Field*
+**Annotation Type Name**"}
+422==>|"Collection Membership"|509
+510@{ shape: rect, label: "*Data Field*
+**Owner Type Name**"}
+422==>|"Collection Membership"|510
+511@{ shape: rect, label: "*Data Field*
+**Asset Type Name**"}
+422==>|"Collection Membership"|511
+512@{ shape: rect, label: "*Data Field*
+**Open Metadata Type Name**"}
+422==>|"Collection Membership"|512
+513@{ shape: rect, label: "*Data Field*
+**Open Metadata Super Types**"}
+422==>|"Collection Membership"|513
+514@{ shape: rect, label: "*Data Field*
+**Open Metadata Subtypes**"}
+422==>|"Collection Membership"|514
+515@{ shape: rect, label: "*Data Field*
+**Ordinal**"}
+422==>|"Collection Membership"|515
+516@{ shape: rect, label: "*Data Field*
+**Is Default Value?**"}
+422==>|"Collection Membership"|516
+517@{ shape: rect, label: "*Data Field*
+**Source**"}
+422==>|"Collection Membership"|517
+518@{ shape: rect, label: "*Data Field*
+**Label**"}
+422==>|"Collection Membership"|518
+519@{ shape: rect, label: "*Data Field*
+**Additional Properties**"}
+422==>|"Collection Membership"|519
+520@{ shape: rect, label: "*Data Field*
+**Abbreviation**"}
+422==>|"Collection Membership"|520
+521@{ shape: rect, label: "*Data Field*
+**Usage**"}
+422==>|"Collection Membership"|521
+522@{ shape: rect, label: "*Data Field*
+**Scope**"}
+422==>|"Collection Membership"|522
+523@{ shape: rect, label: "*Data Field*
+**Data Type**"}
+422==>|"Collection Membership"|523
+524@{ shape: rect, label: "*Data Field*
+**Is Nullable?**"}
+422==>|"Collection Membership"|524
+525@{ shape: rect, label: "*Data Field*
+**Is Case Sensitive?**"}
+422==>|"Collection Membership"|525
+526@{ shape: rect, label: "*Data Field*
+**Search Keywords**"}
+422==>|"Collection Membership"|526
+527@{ shape: rect, label: "*Data Field*
+**Informal Tags**"}
+422==>|"Collection Membership"|527
+528@{ shape: rect, label: "*Data Field*
+**Distinguished Name**"}
+422==>|"Collection Membership"|528
+529@{ shape: rect, label: "*Data Field*
+**Archive Date**"}
+422==>|"Collection Membership"|529
+530@{ shape: rect, label: "*Data Field*
+**Initiator User Identifier (userId)**"}
+422==>|"Collection Membership"|530
+531@{ shape: rect, label: "*Data Field*
+**Maintained By User Identifiers (userIds)**"}
+422==>|"Collection Membership"|531
+532@{ shape: rect, label: "*Data Field*
+**Last Updated By User Identifier (userId)**"}
+422==>|"Collection Membership"|532
+533@{ shape: rect, label: "*Data Field*
+**Created By User Identifier (userId)**"}
+422==>|"Collection Membership"|533
+534@{ shape: rect, label: "*Data Field*
+**User Account Status**"}
+422==>|"Collection Membership"|534
+535@{ shape: rect, label: "*Data Field*
+**User Account Type**"}
+422==>|"Collection Membership"|535
+536@{ shape: rect, label: "*Data Field*
+**User Identifier (userId)**"}
+422==>|"Collection Membership"|536
+537@{ shape: rect, label: "*Data Field*
+**Preferred Value**"}
+422==>|"Collection Membership"|537
+538@{ shape: rect, label: "*Data Field*
+**Network Address**"}
+422==>|"Collection Membership"|538
+539@{ shape: rect, label: "*Data Field*
+**Location Postal Address**"}
+422==>|"Collection Membership"|539
+540@{ shape: rect, label: "*Data Field*
+**Location Map Projection**"}
+422==>|"Collection Membership"|540
+541@{ shape: rect, label: "*Data Field*
+**Location Coordinates**"}
+422==>|"Collection Membership"|541
+542@{ shape: rect, label: "*Data Field*
+**Location Classification Name**"}
+422==>|"Collection Membership"|542
+543@{ shape: rect, label: "*Data Field*
+**Expected Behaviour**"}
+422==>|"Collection Membership"|543
+544@{ shape: rect, label: "*Data Field*
+**Deployed Implementation Type (Technology Type)**"}
+422==>|"Collection Membership"|544
+545@{ shape: rect, label: "*Data Field*
+**NamespacePath**"}
+422==>|"Collection Membership"|545
+546@{ shape: rect, label: "*Data Field*
+**Resource Name**"}
+422==>|"Collection Membership"|546
+547@{ shape: rect, label: "*Data Field*
+**Example**"}
+422==>|"Collection Membership"|547
+548@{ shape: rect, label: "*Data Field*
+**Purpose**"}
+422==>|"Collection Membership"|548
+549@{ shape: rect, label: "*Data Field*
+**Mission**"}
+422==>|"Collection Membership"|549
+550@{ shape: rect, label: "*Data Field*
+**Summary**"}
+422==>|"Collection Membership"|550
+551@{ shape: rect, label: "*Data Field*
+**Authors**"}
+422==>|"Collection Membership"|551
+552@{ shape: rect, label: "*Data Field*
+**URL Link**"}
+422==>|"Collection Membership"|552
+553@{ shape: rect, label: "*Data Field*
+**Category**"}
+422==>|"Collection Membership"|553
+554@{ shape: rect, label: "*Data Field*
+**Description**"}
+422==>|"Collection Membership"|554
+555@{ shape: rect, label: "*Data Field*
+**Version**"}
+422==>|"Collection Membership"|555
+556@{ shape: rect, label: "*Data Field*
+**Version Identifier**"}
+422==>|"Collection Membership"|556
+557@{ shape: rect, label: "*Data Field*
+**Display Name**"}
+422==>|"Collection Membership"|557
+558@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Property Name**"}
+422==>|"Collection Membership"|558
+559@{ shape: rect, label: "*Data Field*
+**Identifier**"}
+422==>|"Collection Membership"|559
+560@{ shape: rect, label: "*Data Field*
+**Qualified Name**"}
+422==>|"Collection Membership"|560
+561@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Sync Time**"}
+422==>|"Collection Membership"|561
+562@{ shape: rect, label: "*Data Field*
+**Deployment Status**"}
+422==>|"Collection Membership"|562
+563@{ shape: rect, label: "*Data Field*
+**Content Status**"}
+422==>|"Collection Membership"|563
+564@{ shape: rect, label: "*Data Field*
+**Activity Status**"}
+422==>|"Collection Membership"|564
+565@{ shape: rect, label: "*Data Field*
+**Element Status**"}
+422==>|"Collection Membership"|565
+566@{ shape: rect, label: "*Data Field*
+**Last Review Time**"}
+422==>|"Collection Membership"|566
+567@{ shape: rect, label: "*Data Field*
+**Next Review Date**"}
+422==>|"Collection Membership"|567
+568@{ shape: rect, label: "*Data Field*
+**Element Last Update Time**"}
+422==>|"Collection Membership"|568
+569@{ shape: rect, label: "*Data Field*
+**Element Create Time**"}
+422==>|"Collection Membership"|569
+570@{ shape: rect, label: "*Data Field*
+**Coverage End**"}
+422==>|"Collection Membership"|570
+571@{ shape: rect, label: "*Data Field*
+**Coverage Start**"}
+422==>|"Collection Membership"|571
+572@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Notes**"}
+422==>|"Collection Membership"|572
+573@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Licensee Property Name**"}
+422==>|"Collection Membership"|573
+574@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Licensee Type Name**"}
+422==>|"Collection Membership"|574
+575@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Licensee**"}
+422==>|"Collection Membership"|575
+576@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Licensed By Property Name**"}
+422==>|"Collection Membership"|576
+577@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Licensed By Type Name**"}
+422==>|"Collection Membership"|577
+578@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Licensed By**"}
+422==>|"Collection Membership"|578
+579@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Certified By Property Name**"}
+422==>|"Collection Membership"|579
+580@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Certified By Type Name**"}
+422==>|"Collection Membership"|580
+581@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Certified By**"}
+422==>|"Collection Membership"|581
+582@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Recipient Property Name**"}
+422==>|"Collection Membership"|582
+583@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Recipient Type Name**"}
+422==>|"Collection Membership"|583
+584@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Recipient**"}
+422==>|"Collection Membership"|584
+585@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Custodian Property Name**"}
+422==>|"Collection Membership"|585
+586@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Custodian Type Name**"}
+422==>|"Collection Membership"|586
+587@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Custodian**"}
+422==>|"Collection Membership"|587
+588@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Steward Property Name**"}
+422==>|"Collection Membership"|588
+589@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Steward Type Name**"}
+422==>|"Collection Membership"|589
+590@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Steward**"}
+422==>|"Collection Membership"|590
+591@{ shape: rect, label: "*Data Field*
+**Membership Rationale**"}
+422==>|"Collection Membership"|591
+592@{ shape: rect, label: "*Data Field*
+**Membership Type**"}
+422==>|"Collection Membership"|592
+593@{ shape: rect, label: "*Data Field*
+**Sub Team Count**"}
+422==>|"Collection Membership"|593
+594@{ shape: rect, label: "*Data Field*
+**Organization Name**"}
+422==>|"Collection Membership"|594
+595@{ shape: rect, label: "*Data Field*
+**Organization Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|595
+596@{ shape: rect, label: "*Data Field*
+**Super Team Name**"}
+422==>|"Collection Membership"|596
+597@{ shape: rect, label: "*Data Field*
+**Super Team Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|597
+598@{ shape: rect, label: "*Data Field*
+**Team Type**"}
+422==>|"Collection Membership"|598
+599@{ shape: rect, label: "*Data Field*
+**Department Name**"}
+422==>|"Collection Membership"|599
+600@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Department Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|600
+601@{ shape: rect, label: "*Data Field*
+**Business Implementation Type**"}
+422==>|"Collection Membership"|601
+602@{ shape: rect, label: "*Data Field*
+**Business Capability Type**"}
+422==>|"Collection Membership"|602
+603@{ shape: rect, label: "*Data Field*
+**Business Capability Name**"}
+422==>|"Collection Membership"|603
+604@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Business Capability Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|604
+605@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Origin Business Capability Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|605
+606@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Origin Organization Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|606
+607@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Owner Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|607
+608@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Asset Location Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|608
+609@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Action Target Name**"}
+422==>|"Collection Membership"|609
+610@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Action Target Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|610
+611@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Action Target Relationship Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|611
+612@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Action Request Name**"}
+422==>|"Collection Membership"|612
+613@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Action Request Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|613
+614@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Engine Action Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|614
+615@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Annotation Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|615
+616@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Annotation Subject Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|616
+617@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Survey Report Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|617
+618@{ shape: rect, label: "*Data Field*
+**API Operation Name**"}
+422==>|"Collection Membership"|618
+619@{ shape: rect, label: "*Data Field*
+**API Service Name**"}
+422==>|"Collection Membership"|619
+620@{ shape: rect, label: "*Data Field*
+**Server Name**"}
+422==>|"Collection Membership"|620
+621@{ shape: rect, label: "*Data Field*
+**Zone Membership**"}
+422==>|"Collection Membership"|621
+622@{ shape: rect, label: "*Data Field*
+**Total Elements for Zone of Type**"}
+422==>|"Collection Membership"|622
+623@{ shape: rect, label: "*Data Field*
+**Total Elements for Zone**"}
+422==>|"Collection Membership"|623
+624@{ shape: rect, label: "*Data Field*
+**Total Anchored Type Elements of Zone for Type**"}
+422==>|"Collection Membership"|624
+625@{ shape: rect, label: "*Data Field*
+**Total Anchored Elements of Zone**"}
+422==>|"Collection Membership"|625
+626@{ shape: rect, label: "*Data Field*
+**Total Membership of Zone for Type**"}
+422==>|"Collection Membership"|626
+627@{ shape: rect, label: "*Data Field*
+**Total Membership of Zone**"}
+422==>|"Collection Membership"|627
+628@{ shape: rect, label: "*Data Field*
+**Criteria**"}
+422==>|"Collection Membership"|628
+629@{ shape: rect, label: "*Data Field*
+**Disabled Account Count**"}
+422==>|"Collection Membership"|629
+630@{ shape: rect, label: "*Data Field*
+**Locked Account Count**"}
+422==>|"Collection Membership"|630
+631@{ shape: rect, label: "*Data Field*
+**Expired Account Count**"}
+422==>|"Collection Membership"|631
+632@{ shape: rect, label: "*Data Field*
+**Active Account Count**"}
+422==>|"Collection Membership"|632
+633@{ shape: rect, label: "*Data Field*
+**Digital Account Count**"}
+422==>|"Collection Membership"|633
+634@{ shape: rect, label: "*Data Field*
+**External Account Count**"}
+422==>|"Collection Membership"|634
+635@{ shape: rect, label: "*Data Field*
+**Contractor Account Count**"}
+422==>|"Collection Membership"|635
+636@{ shape: rect, label: "*Data Field*
+**Employee Account Count**"}
+422==>|"Collection Membership"|636
+637@{ shape: rect, label: "*Data Field*
+**User Account Count**"}
+422==>|"Collection Membership"|637
+638@{ shape: rect, label: "*Data Field*
+**Refresh Time Interval**"}
+422==>|"Collection Membership"|638
+639@{ shape: rect, label: "*Data Field*
+**Secrets Collection Name**"}
+422==>|"Collection Membership"|639
+640@{ shape: rect, label: "*Data Field*
+**Secrets Collection GUID**"}
+422==>|"Collection Membership"|640
+641@{ shape: rect, label: "*Data Field*
+**Secrets Store GUID**"}
+422==>|"Collection Membership"|641
+642@{ shape: rect, label: "*Data Field*
+**Security Groups**"}
+422==>|"Collection Membership"|642
+643@{ shape: rect, label: "*Data Field*
+**Security Roles**"}
+422==>|"Collection Membership"|643
+644@{ shape: rect, label: "*Data Field*
+**Profile Type Name**"}
+422==>|"Collection Membership"|644
+645@{ shape: rect, label: "*Data Field*
+**Profile Name**"}
+422==>|"Collection Membership"|645
+646@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Profile Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|646
+647@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Exception Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|647
+648@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Exception Type Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|648
+649@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Project Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|649
+650@{ shape: rect, label: "*Data Field [Object Identifier]*
+**License Type Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|650
+651@{ shape: rect, label: "*Data Field [Object Identifier]*
+**License Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|651
+652@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Certification Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|652
+653@{ shape: rect, label: "*Data Field*
+**Domain Identifier**"}
+422==>|"Collection Membership"|653
+654@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Element Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|654
+655@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Certification Type Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|655
+656@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Semantic Assignment Glossary Term Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|656
+657@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Report Subject Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|657
+658@{ shape: rect, label: "*Data Field [Object Identifier]*
+**Globally Unique Identifier (GUID)**"}
+422==>|"Collection Membership"|658
+659@{ shape: rect, label: "*Collection Folder*
+**Product Perspectives**"}
+1==>|"Collection Membership"|659
+660@{ shape: trap-t, label: "*Perspective*
+**Administration**"}
+659==>|"Collection Membership"|660
+661@{ shape: trap-t, label: "*Perspective*
+**Architecture**"}
+659==>|"Collection Membership"|661
+662@{ shape: trap-t, label: "*Perspective*
+**Data Expert**"}
+659==>|"Collection Membership"|662
+663@{ shape: trap-t, label: "*Perspective*
+**Community**"}
+659==>|"Collection Membership"|663
+664@{ shape: trap-t, label: "*Perspective*
+**Privacy**"}
+659==>|"Collection Membership"|664
+665@{ shape: trap-t, label: "*Perspective*
+**App/AI Builder**"}
+659==>|"Collection Membership"|665
+666@{ shape: trap-t, label: "*Perspective*
+**Consumer**"}
+659==>|"Collection Membership"|666
+667@{ shape: trap-t, label: "*Perspective*
+**Owner**"}
+659==>|"Collection Membership"|667
+668@{ shape: trap-t, label: "*Perspective*
+**Steward**"}
+659==>|"Collection Membership"|668
+669@{ shape: trap-t, label: "*Perspective*
+**Financial**"}
+659==>|"Collection Membership"|669
+670@{ shape: trap-t, label: "*Perspective*
+**Governance**"}
+659==>|"Collection Membership"|670
+671@{ shape: trap-t, label: "*Perspective*
+**Security**"}
+659==>|"Collection Membership"|671
+672@{ shape: rect, label: "*Glossary*
+**Product Glossary**"}
+1==>|"Collection Membership"|672
+673@{ shape: rect, label: "*Collection Folder*
+**Glossary Questions**"}
+672==>|"Collection Membership"|673
+674@{ shape: rect, label: "*Glossary Term*
+**Business Capability Departments**"}
+673==>|"Collection Membership"|674
+675@{ shape: rect, label: "*Glossary Term*
+**Departments**"}
+673==>|"Collection Membership"|675
+676@{ shape: rect, label: "*Glossary Term*
+**Business Capabilities**"}
+673==>|"Collection Membership"|676
+677@{ shape: rect, label: "*Glossary Term*
+**Organization Structure**"}
+673==>|"Collection Membership"|677
+678@{ shape: rect, label: "*Glossary Term*
+**Services Exposed**"}
+673==>|"Collection Membership"|678
+679@{ shape: rect, label: "*Glossary Term*
+**Zone Contents By Type**"}
+673==>|"Collection Membership"|679
+680@{ shape: rect, label: "*Glossary Term*
+**Zone Sizes**"}
+673==>|"Collection Membership"|680
+681@{ shape: rect, label: "*Glossary Term*
+**Visibility Of Metadata**"}
+673==>|"Collection Membership"|681
+682@{ shape: rect, label: "*Glossary Term*
+**User Identities**"}
+673==>|"Collection Membership"|682
+683@{ shape: rect, label: "*Glossary Term*
+**User Population**"}
+673==>|"Collection Membership"|683
+684@{ shape: rect, label: "*Glossary Term*
+**Secrets Collections**"}
+673==>|"Collection Membership"|684
+685@{ shape: rect, label: "*Glossary Term*
+**Secrets Stores**"}
+673==>|"Collection Membership"|685
+686@{ shape: rect, label: "*Glossary Term*
+**Secrets Management**"}
+673==>|"Collection Membership"|686
+687@{ shape: rect, label: "*Glossary Term*
+**Security Posture**"}
+673==>|"Collection Membership"|687
+688@{ shape: rect, label: "*Glossary Term*
+**Software Servers**"}
+673==>|"Collection Membership"|688
+689@{ shape: rect, label: "*Glossary Term*
+**IT Operations Health**"}
+673==>|"Collection Membership"|689
+690@{ shape: rect, label: "*Glossary Term*
+**Licenses Granted**"}
+673==>|"Collection Membership"|690
+691@{ shape: rect, label: "*Glossary Term*
+**Certifications Held**"}
+673==>|"Collection Membership"|691
+692@{ shape: rect, label: "*Glossary Term*
+**Governance Exceptions**"}
+673==>|"Collection Membership"|692
+693@{ shape: rect, label: "*Glossary Term*
+**Governance Controls In Place**"}
+673==>|"Collection Membership"|693
+694@{ shape: rect, label: "*Glossary Term*
+**Governance Activity**"}
+673==>|"Collection Membership"|694
+695@{ shape: rect, label: "*Glossary Term*
+**Organization Activity**"}
+673==>|"Collection Membership"|695
+696@{ shape: rect, label: "*Glossary Term*
+**Unclassified Files**"}
+673==>|"Collection Membership"|696
+697@{ shape: rect, label: "*Glossary Term*
+**Data Profile**"}
+673==>|"Collection Membership"|697
+698@{ shape: rect, label: "*Glossary Term*
+**Resource Physical Details**"}
+673==>|"Collection Membership"|698
+699@{ shape: rect, label: "*Glossary Term*
+**Directory Contents**"}
+673==>|"Collection Membership"|699
+700@{ shape: rect, label: "*Glossary Term*
+**File Details**"}
+673==>|"Collection Membership"|700
+701@{ shape: rect, label: "*Glossary Term*
+**Column Profile**"}
+673==>|"Collection Membership"|701
+702@{ shape: rect, label: "*Glossary Term*
+**Table Size And Activity**"}
+673==>|"Collection Membership"|702
+703@{ shape: rect, label: "*Glossary Term*
+**Schema Size**"}
+673==>|"Collection Membership"|703
+704@{ shape: rect, label: "*Glossary Term*
+**Database Server Size**"}
+673==>|"Collection Membership"|704
+705@{ shape: rect, label: "*Glossary Term*
+**Elements Needing Action**"}
+673==>|"Collection Membership"|705
+706@{ shape: rect, label: "*Glossary Term*
+**Actions Requested By Surveys**"}
+673==>|"Collection Membership"|706
+707@{ shape: rect, label: "*Glossary Term*
+**Survey Findings**"}
+673==>|"Collection Membership"|707
+708@{ shape: rect, label: "*Glossary Term*
+**Surveys Run**"}
+673==>|"Collection Membership"|708
+709@{ shape: rect, label: "*Glossary Term*
+**Survey Insights**"}
+673==>|"Collection Membership"|709
+710@{ shape: rect, label: "*Glossary Term*
+**Locations**"}
+673==>|"Collection Membership"|710
+711@{ shape: rect, label: "*Glossary Term*
+**Digital Product Catalog Contents**"}
+673==>|"Collection Membership"|711
+712@{ shape: rect, label: "*Glossary Term*
+**People**"}
+673==>|"Collection Membership"|712
+713@{ shape: rect, label: "*Glossary Term*
+**Organizations**"}
+673==>|"Collection Membership"|713
+714@{ shape: rect, label: "*Glossary Term*
+**Master Data**"}
+673==>|"Collection Membership"|714
+715@{ shape: rect, label: "*Glossary Term*
+**Attributes Of A Type**"}
+673==>|"Collection Membership"|715
+716@{ shape: rect, label: "*Glossary Term*
+**Open Metadata Type Catalog**"}
+673==>|"Collection Membership"|716
+717@{ shape: rect, label: "*Glossary Term*
+**Open Metadata Properties**"}
+673==>|"Collection Membership"|717
+718@{ shape: rect, label: "*Glossary Term*
+**Property Data Types**"}
+673==>|"Collection Membership"|718
+719@{ shape: rect, label: "*Glossary Term*
+**Open Metadata Model**"}
+673==>|"Collection Membership"|719
+720@{ shape: rect, label: "*Glossary Term*
+**Reference Data Set Catalog**"}
+673==>|"Collection Membership"|720
+721@{ shape: rect, label: "*Glossary Term*
+**Reference Data Available**"}
+673==>|"Collection Membership"|721
+722@{ shape: rect, label: "*Glossary Term*
+**Properties With Valid Values**"}
+673==>|"Collection Membership"|722
+723@{ shape: rect, label: "*Glossary Term*
+**Standard Values**"}
+673==>|"Collection Membership"|723
+724@{ shape: rect, label: "*Glossary Term*
+**User Type Profile**"}
+673==>|"Collection Membership"|724
+725@{ shape: rect, label: "*Glossary Term*
+**User Account Status**"}
+673==>|"Collection Membership"|725
+726@{ shape: rect, label: "*Collection Folder*
+**Data Item Semantics**"}
+672==>|"Collection Membership"|726
+727@{ shape: rect, label: "*Glossary Term*
+**User Identifier**"}
+726==>|"Collection Membership"|727
+728@{ shape: rect, label: "*Glossary Term*
+**Open Metadata Type Name**"}
+726==>|"Collection Membership"|728
+729@{ shape: rect, label: "*Glossary Term*
+**Related Unique Identifier**"}
+726==>|"Collection Membership"|729
+730@{ shape: rect, label: "*Glossary Term*
+**Unique Identifier**"}
+726==>|"Collection Membership"|730
+731@{ shape: rect, label: "*Collection Folder*
+**Digital Subscriptions**"}
+672==>|"Collection Membership"|731
+732@{ shape: rect, label: "*Glossary Term*
+**Weekly Refresh Subscription**"}
+731==>|"Collection Membership"|732
+733@{ shape: rect, label: "*Glossary Term*
+**Daily Refresh Subscription**"}
+731==>|"Collection Membership"|733
+734@{ shape: rect, label: "*Glossary Term*
+**Ongoing Update Subscription**"}
+731==>|"Collection Membership"|734
+735@{ shape: rect, label: "*Glossary Term*
+**Evaluation Subscription**"}
+731==>|"Collection Membership"|735
+736@{ shape: rect, label: "*Collection Folder*
+**Digital Product Basics**"}
+672==>|"Collection Membership"|736
+737@{ shape: rect, label: "*Glossary Term*
+**Digital Product**"}
+736==>|"Collection Membership"|737
+738@{ shape: rect, label: "*Solution Blueprint*
+**Open Metadata Digital Product Catalog Solution**"}
+1==>|"Solution Design"|738
+style 1 color:#000000, fill:#e0ab18, stroke:#004563
+style 2 color:#FFFFFF, fill:#006400, stroke:#000000
+style 3 color:#000000, fill:#2e8b57, stroke:#000000
+style 4 color:#000000, fill:#f5fffa, stroke:#000000
+style 5 color:#000000, fill:#838cc7, stroke:#3079ab
+style 6 color:#000000, fill:#838cc7, stroke:#3079ab
+style 7 color:#000000, fill:#DDA0DD, stroke:#000000
+style 8 color:#000000, fill:#BDB76B, stroke:#004563
+style 9 color:#000000, fill:#DDA0DD, stroke:#000000
+style 700 color:#000000, fill:#66CDAA, stroke:#008080
+style 701 color:#000000, fill:#66CDAA, stroke:#008080
+style 702 color:#000000, fill:#66CDAA, stroke:#008080
+style 703 color:#000000, fill:#66CDAA, stroke:#008080
+style 704 color:#000000, fill:#66CDAA, stroke:#008080
+style 705 color:#000000, fill:#66CDAA, stroke:#008080
+style 706 color:#000000, fill:#66CDAA, stroke:#008080
+style 707 color:#000000, fill:#66CDAA, stroke:#008080
+style 708 color:#000000, fill:#66CDAA, stroke:#008080
+style 709 color:#000000, fill:#66CDAA, stroke:#008080
+style 710 color:#000000, fill:#66CDAA, stroke:#008080
+style 711 color:#000000, fill:#66CDAA, stroke:#008080
+style 712 color:#000000, fill:#66CDAA, stroke:#008080
+style 713 color:#000000, fill:#66CDAA, stroke:#008080
+style 714 color:#000000, fill:#66CDAA, stroke:#008080
+style 715 color:#000000, fill:#66CDAA, stroke:#008080
+style 716 color:#000000, fill:#66CDAA, stroke:#008080
+style 717 color:#000000, fill:#66CDAA, stroke:#008080
+style 718 color:#000000, fill:#66CDAA, stroke:#008080
+style 719 color:#000000, fill:#66CDAA, stroke:#008080
+style 720 color:#000000, fill:#66CDAA, stroke:#008080
+style 600 color:#000000, fill:#ffe3cc, stroke:#000000
+style 721 color:#000000, fill:#66CDAA, stroke:#008080
+style 601 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 722 color:#000000, fill:#66CDAA, stroke:#008080
+style 602 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 723 color:#000000, fill:#66CDAA, stroke:#008080
+style 603 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 724 color:#000000, fill:#66CDAA, stroke:#008080
+style 604 color:#000000, fill:#ffe3cc, stroke:#000000
+style 725 color:#000000, fill:#66CDAA, stroke:#008080
+style 605 color:#000000, fill:#ffe3cc, stroke:#000000
+style 726 color:#000000, fill:#8fbc8f, stroke:#000000
+style 606 color:#000000, fill:#ffe3cc, stroke:#000000
+style 727 color:#000000, fill:#66CDAA, stroke:#008080
+style 607 color:#000000, fill:#ffe3cc, stroke:#000000
+style 728 color:#000000, fill:#66CDAA, stroke:#008080
+style 608 color:#000000, fill:#ffe3cc, stroke:#000000
+style 729 color:#000000, fill:#66CDAA, stroke:#008080
+style 609 color:#000000, fill:#ffe3cc, stroke:#000000
+style 730 color:#000000, fill:#66CDAA, stroke:#008080
+style 610 color:#000000, fill:#ffe3cc, stroke:#000000
+style 731 color:#000000, fill:#8fbc8f, stroke:#000000
+style 611 color:#000000, fill:#ffe3cc, stroke:#000000
+style 732 color:#000000, fill:#66CDAA, stroke:#008080
+style 612 color:#000000, fill:#ffe3cc, stroke:#000000
+style 733 color:#000000, fill:#66CDAA, stroke:#008080
+style 613 color:#000000, fill:#ffe3cc, stroke:#000000
+style 734 color:#000000, fill:#66CDAA, stroke:#008080
+style 614 color:#000000, fill:#ffe3cc, stroke:#000000
+style 735 color:#000000, fill:#66CDAA, stroke:#008080
+style 615 color:#000000, fill:#ffe3cc, stroke:#000000
+style 736 color:#000000, fill:#8fbc8f, stroke:#000000
+style 616 color:#000000, fill:#ffe3cc, stroke:#000000
+style 737 color:#000000, fill:#66CDAA, stroke:#008080
+style 617 color:#000000, fill:#ffe3cc, stroke:#000000
+style 738 color:#000000, fill:#f5fffa, stroke:#000000
+style 618 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 619 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 620 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 500 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 621 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 501 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 622 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 502 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 623 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 503 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 624 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 504 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 625 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 505 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 626 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 506 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 627 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 507 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 628 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 508 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 629 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 509 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 630 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 510 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 631 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 511 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 632 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 512 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 633 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 513 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 634 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 514 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 635 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 515 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 636 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 516 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 637 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 517 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 638 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 518 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 639 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 519 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 640 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 520 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 641 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 400 color:#000000, fill:#DDA0DD, stroke:#000000
+style 521 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 642 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 401 color:#000000, fill:#BDB76B, stroke:#004563
+style 522 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 643 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 402 color:#000000, fill:#838cc7, stroke:#3079ab
+style 523 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 644 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 403 color:#000000, fill:#DDA0DD, stroke:#000000
+style 524 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 645 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 404 color:#000000, fill:#BDB76B, stroke:#004563
+style 525 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 646 color:#000000, fill:#ffe3cc, stroke:#000000
+style 405 color:#000000, fill:#838cc7, stroke:#3079ab
+style 526 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 647 color:#000000, fill:#ffe3cc, stroke:#000000
+style 406 color:#000000, fill:#DDA0DD, stroke:#000000
+style 527 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 648 color:#000000, fill:#ffe3cc, stroke:#000000
+style 407 color:#000000, fill:#BDB76B, stroke:#004563
+style 528 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 649 color:#000000, fill:#ffe3cc, stroke:#000000
+style 408 color:#000000, fill:#838cc7, stroke:#3079ab
+style 529 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 409 color:#000000, fill:#DDA0DD, stroke:#000000
+style 650 color:#000000, fill:#ffe3cc, stroke:#000000
+style 530 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 651 color:#000000, fill:#ffe3cc, stroke:#000000
+style 410 color:#000000, fill:#BDB76B, stroke:#004563
+style 531 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 652 color:#000000, fill:#ffe3cc, stroke:#000000
+style 411 color:#000000, fill:#838cc7, stroke:#3079ab
+style 532 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 653 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 412 color:#000000, fill:#DDA0DD, stroke:#000000
+style 533 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 654 color:#000000, fill:#ffe3cc, stroke:#000000
+style 413 color:#000000, fill:#BDB76B, stroke:#004563
+style 534 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 655 color:#000000, fill:#ffe3cc, stroke:#000000
+style 414 color:#000000, fill:#838cc7, stroke:#3079ab
+style 535 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 656 color:#000000, fill:#ffe3cc, stroke:#000000
+style 415 color:#000000, fill:#DDA0DD, stroke:#000000
+style 536 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 657 color:#000000, fill:#ffe3cc, stroke:#000000
+style 416 color:#000000, fill:#BDB76B, stroke:#004563
+style 537 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 658 color:#000000, fill:#ffe3cc, stroke:#000000
+style 417 color:#000000, fill:#838cc7, stroke:#3079ab
+style 538 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 659 color:#000000, fill:#8fbc8f, stroke:#000000
+style 418 color:#000000, fill:#DDA0DD, stroke:#000000
+style 539 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 419 color:#000000, fill:#BDB76B, stroke:#004563
+style 660 color:#000000, fill:#FFE599, stroke:#000000
+style 540 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 661 color:#000000, fill:#FFE599, stroke:#000000
+style 420 color:#000000, fill:#DDA0DD, stroke:#000000
+style 541 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 662 color:#000000, fill:#FFE599, stroke:#000000
+style 300 color:#000000, fill:#838cc7, stroke:#3079ab
+style 421 color:#000000, fill:#BDB76B, stroke:#004563
+style 542 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 663 color:#000000, fill:#FFE599, stroke:#000000
+style 301 color:#000000, fill:#DDA0DD, stroke:#000000
+style 422 color:#000000, fill:#d2691e, stroke:#000000
+style 543 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 664 color:#000000, fill:#FFE599, stroke:#000000
+style 302 color:#000000, fill:#BDB76B, stroke:#004563
+style 423 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 544 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 665 color:#000000, fill:#FFE599, stroke:#000000
+style 303 color:#000000, fill:#838cc7, stroke:#3079ab
+style 424 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 545 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 666 color:#000000, fill:#FFE599, stroke:#000000
+style 304 color:#000000, fill:#DDA0DD, stroke:#000000
+style 425 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 546 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 667 color:#000000, fill:#FFE599, stroke:#000000
+style 305 color:#000000, fill:#BDB76B, stroke:#004563
+style 426 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 547 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 668 color:#000000, fill:#FFE599, stroke:#000000
+style 306 color:#000000, fill:#838cc7, stroke:#3079ab
+style 427 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 548 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 669 color:#000000, fill:#FFE599, stroke:#000000
+style 307 color:#000000, fill:#DDA0DD, stroke:#000000
+style 428 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 549 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 308 color:#000000, fill:#BDB76B, stroke:#004563
+style 429 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 309 color:#000000, fill:#838cc7, stroke:#3079ab
+style 670 color:#000000, fill:#FFE599, stroke:#000000
+style 550 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 671 color:#000000, fill:#FFE599, stroke:#000000
+style 430 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 551 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 672 color:#FFFFFF, fill:#008080, stroke:#000000
+style 310 color:#000000, fill:#DDA0DD, stroke:#000000
+style 431 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 552 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 673 color:#000000, fill:#8fbc8f, stroke:#000000
+style 311 color:#000000, fill:#BDB76B, stroke:#004563
+style 432 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 553 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 674 color:#000000, fill:#66CDAA, stroke:#008080
+style 312 color:#000000, fill:#838cc7, stroke:#3079ab
+style 433 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 554 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 675 color:#000000, fill:#66CDAA, stroke:#008080
+style 313 color:#000000, fill:#DDA0DD, stroke:#000000
+style 434 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 555 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 676 color:#000000, fill:#66CDAA, stroke:#008080
+style 314 color:#000000, fill:#BDB76B, stroke:#004563
+style 435 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 556 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 677 color:#000000, fill:#66CDAA, stroke:#008080
+style 315 color:#000000, fill:#838cc7, stroke:#3079ab
+style 436 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 557 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 678 color:#000000, fill:#66CDAA, stroke:#008080
+style 316 color:#000000, fill:#DDA0DD, stroke:#000000
+style 437 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 558 color:#000000, fill:#ffe3cc, stroke:#000000
+style 679 color:#000000, fill:#66CDAA, stroke:#008080
+style 317 color:#000000, fill:#BDB76B, stroke:#004563
+style 438 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 559 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 318 color:#000000, fill:#838cc7, stroke:#3079ab
+style 439 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 319 color:#000000, fill:#DDA0DD, stroke:#000000
+style 680 color:#000000, fill:#66CDAA, stroke:#008080
+style 560 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 681 color:#000000, fill:#66CDAA, stroke:#008080
+style 440 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 561 color:#000000, fill:#ffe3cc, stroke:#000000
+style 682 color:#000000, fill:#66CDAA, stroke:#008080
+style 320 color:#000000, fill:#BDB76B, stroke:#004563
+style 441 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 562 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 683 color:#000000, fill:#66CDAA, stroke:#008080
+style 200 color:#000000, fill:#BDB76B, stroke:#004563
+style 321 color:#000000, fill:#838cc7, stroke:#3079ab
+style 442 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 563 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 684 color:#000000, fill:#66CDAA, stroke:#008080
+style 201 color:#000000, fill:#838cc7, stroke:#3079ab
+style 322 color:#000000, fill:#DDA0DD, stroke:#000000
+style 443 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 564 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 685 color:#000000, fill:#66CDAA, stroke:#008080
+style 202 color:#000000, fill:#DDA0DD, stroke:#000000
+style 323 color:#000000, fill:#BDB76B, stroke:#004563
+style 444 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 565 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 686 color:#000000, fill:#66CDAA, stroke:#008080
+style 203 color:#000000, fill:#BDB76B, stroke:#004563
+style 324 color:#000000, fill:#838cc7, stroke:#3079ab
+style 445 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 566 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 687 color:#000000, fill:#66CDAA, stroke:#008080
+style 204 color:#000000, fill:#838cc7, stroke:#3079ab
+style 325 color:#000000, fill:#DDA0DD, stroke:#000000
+style 446 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 567 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 688 color:#000000, fill:#66CDAA, stroke:#008080
+style 205 color:#000000, fill:#DDA0DD, stroke:#000000
+style 326 color:#000000, fill:#BDB76B, stroke:#004563
+style 447 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 568 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 689 color:#000000, fill:#66CDAA, stroke:#008080
+style 206 color:#000000, fill:#BDB76B, stroke:#004563
+style 327 color:#000000, fill:#838cc7, stroke:#3079ab
+style 448 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 569 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 207 color:#000000, fill:#838cc7, stroke:#3079ab
+style 328 color:#000000, fill:#DDA0DD, stroke:#000000
+style 449 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 208 color:#000000, fill:#DDA0DD, stroke:#000000
+style 329 color:#000000, fill:#BDB76B, stroke:#004563
+style 209 color:#000000, fill:#BDB76B, stroke:#004563
+style 690 color:#000000, fill:#66CDAA, stroke:#008080
+style 570 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 691 color:#000000, fill:#66CDAA, stroke:#008080
+style 450 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 571 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 692 color:#000000, fill:#66CDAA, stroke:#008080
+style 330 color:#000000, fill:#838cc7, stroke:#3079ab
+style 451 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 572 color:#000000, fill:#ffe3cc, stroke:#000000
+style 693 color:#000000, fill:#66CDAA, stroke:#008080
+style 210 color:#000000, fill:#838cc7, stroke:#3079ab
+style 331 color:#000000, fill:#DDA0DD, stroke:#000000
+style 452 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 573 color:#000000, fill:#ffe3cc, stroke:#000000
+style 694 color:#000000, fill:#66CDAA, stroke:#008080
+style 211 color:#000000, fill:#DDA0DD, stroke:#000000
+style 332 color:#000000, fill:#BDB76B, stroke:#004563
+style 453 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 574 color:#000000, fill:#ffe3cc, stroke:#000000
+style 695 color:#000000, fill:#66CDAA, stroke:#008080
+style 212 color:#000000, fill:#BDB76B, stroke:#004563
+style 333 color:#000000, fill:#838cc7, stroke:#3079ab
+style 454 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 575 color:#000000, fill:#ffe3cc, stroke:#000000
+style 696 color:#000000, fill:#66CDAA, stroke:#008080
+style 213 color:#000000, fill:#838cc7, stroke:#3079ab
+style 334 color:#000000, fill:#DDA0DD, stroke:#000000
+style 455 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 576 color:#000000, fill:#ffe3cc, stroke:#000000
+style 697 color:#000000, fill:#66CDAA, stroke:#008080
+style 214 color:#000000, fill:#DDA0DD, stroke:#000000
+style 335 color:#000000, fill:#BDB76B, stroke:#004563
+style 456 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 577 color:#000000, fill:#ffe3cc, stroke:#000000
+style 698 color:#000000, fill:#66CDAA, stroke:#008080
+style 215 color:#000000, fill:#BDB76B, stroke:#004563
+style 336 color:#000000, fill:#838cc7, stroke:#3079ab
+style 457 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 578 color:#000000, fill:#ffe3cc, stroke:#000000
+style 699 color:#000000, fill:#66CDAA, stroke:#008080
+style 216 color:#000000, fill:#838cc7, stroke:#3079ab
+style 337 color:#000000, fill:#DDA0DD, stroke:#000000
+style 458 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 579 color:#000000, fill:#ffe3cc, stroke:#000000
+style 217 color:#000000, fill:#DDA0DD, stroke:#000000
+style 338 color:#000000, fill:#BDB76B, stroke:#004563
+style 459 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 218 color:#000000, fill:#BDB76B, stroke:#004563
+style 339 color:#000000, fill:#838cc7, stroke:#3079ab
+style 219 color:#000000, fill:#838cc7, stroke:#3079ab
+style 580 color:#000000, fill:#ffe3cc, stroke:#000000
+style 460 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 581 color:#000000, fill:#ffe3cc, stroke:#000000
+style 340 color:#000000, fill:#DDA0DD, stroke:#000000
+style 461 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 582 color:#000000, fill:#ffe3cc, stroke:#000000
+style 220 color:#000000, fill:#DDA0DD, stroke:#000000
+style 341 color:#000000, fill:#BDB76B, stroke:#004563
+style 462 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 583 color:#000000, fill:#ffe3cc, stroke:#000000
+style 100 color:#000000, fill:#DDA0DD, stroke:#000000
+style 221 color:#000000, fill:#BDB76B, stroke:#004563
+style 342 color:#000000, fill:#838cc7, stroke:#3079ab
+style 463 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 584 color:#000000, fill:#ffe3cc, stroke:#000000
+style 101 color:#000000, fill:#BDB76B, stroke:#004563
+style 222 color:#000000, fill:#838cc7, stroke:#3079ab
+style 343 color:#000000, fill:#DDA0DD, stroke:#000000
+style 464 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 585 color:#000000, fill:#ffe3cc, stroke:#000000
+style 102 color:#000000, fill:#838cc7, stroke:#3079ab
+style 223 color:#000000, fill:#DDA0DD, stroke:#000000
+style 344 color:#000000, fill:#BDB76B, stroke:#004563
+style 465 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 586 color:#000000, fill:#ffe3cc, stroke:#000000
+style 103 color:#000000, fill:#DDA0DD, stroke:#000000
+style 224 color:#000000, fill:#BDB76B, stroke:#004563
+style 345 color:#000000, fill:#838cc7, stroke:#3079ab
+style 466 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 587 color:#000000, fill:#ffe3cc, stroke:#000000
+style 104 color:#000000, fill:#BDB76B, stroke:#004563
+style 225 color:#000000, fill:#838cc7, stroke:#3079ab
+style 346 color:#000000, fill:#DDA0DD, stroke:#000000
+style 467 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 588 color:#000000, fill:#ffe3cc, stroke:#000000
+style 105 color:#000000, fill:#838cc7, stroke:#3079ab
+style 226 color:#000000, fill:#DDA0DD, stroke:#000000
+style 347 color:#000000, fill:#BDB76B, stroke:#004563
+style 468 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 589 color:#000000, fill:#ffe3cc, stroke:#000000
+style 106 color:#000000, fill:#DDA0DD, stroke:#000000
+style 227 color:#000000, fill:#BDB76B, stroke:#004563
+style 348 color:#000000, fill:#838cc7, stroke:#3079ab
+style 469 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 107 color:#000000, fill:#BDB76B, stroke:#004563
+style 228 color:#000000, fill:#838cc7, stroke:#3079ab
+style 349 color:#000000, fill:#DDA0DD, stroke:#000000
+style 108 color:#000000, fill:#838cc7, stroke:#3079ab
+style 229 color:#000000, fill:#DDA0DD, stroke:#000000
+style 109 color:#000000, fill:#DDA0DD, stroke:#000000
+style 590 color:#000000, fill:#ffe3cc, stroke:#000000
+style 470 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 591 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 350 color:#000000, fill:#BDB76B, stroke:#004563
+style 471 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 592 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 230 color:#000000, fill:#BDB76B, stroke:#004563
+style 351 color:#000000, fill:#838cc7, stroke:#3079ab
+style 472 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 593 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 110 color:#000000, fill:#BDB76B, stroke:#004563
+style 231 color:#000000, fill:#838cc7, stroke:#3079ab
+style 352 color:#000000, fill:#DDA0DD, stroke:#000000
+style 473 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 594 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 111 color:#000000, fill:#DDA0DD, stroke:#000000
+style 232 color:#000000, fill:#DDA0DD, stroke:#000000
+style 353 color:#000000, fill:#BDB76B, stroke:#004563
+style 474 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 595 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 112 color:#000000, fill:#BDB76B, stroke:#004563
+style 233 color:#000000, fill:#BDB76B, stroke:#004563
+style 354 color:#000000, fill:#838cc7, stroke:#3079ab
+style 475 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 596 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 113 color:#000000, fill:#838cc7, stroke:#3079ab
+style 234 color:#000000, fill:#838cc7, stroke:#3079ab
+style 355 color:#000000, fill:#DDA0DD, stroke:#000000
+style 476 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 597 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 114 color:#000000, fill:#838cc7, stroke:#3079ab
+style 235 color:#000000, fill:#DDA0DD, stroke:#000000
+style 356 color:#000000, fill:#BDB76B, stroke:#004563
+style 477 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 598 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 115 color:#000000, fill:#DDA0DD, stroke:#000000
+style 236 color:#000000, fill:#BDB76B, stroke:#004563
+style 357 color:#000000, fill:#838cc7, stroke:#3079ab
+style 478 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 599 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 116 color:#000000, fill:#BDB76B, stroke:#004563
+style 237 color:#000000, fill:#838cc7, stroke:#3079ab
+style 358 color:#000000, fill:#DDA0DD, stroke:#000000
+style 479 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 117 color:#000000, fill:#838cc7, stroke:#3079ab
+style 238 color:#000000, fill:#DDA0DD, stroke:#000000
+style 359 color:#000000, fill:#BDB76B, stroke:#004563
+style 118 color:#000000, fill:#DDA0DD, stroke:#000000
+style 239 color:#000000, fill:#BDB76B, stroke:#004563
+style 119 color:#000000, fill:#BDB76B, stroke:#004563
+style 10 color:#000000, fill:#BDB76B, stroke:#004563
+style 11 color:#000000, fill:#838cc7, stroke:#3079ab
+style 12 color:#000000, fill:#838cc7, stroke:#3079ab
+style 13 color:#000000, fill:#DDA0DD, stroke:#000000
+style 14 color:#000000, fill:#BDB76B, stroke:#004563
+style 15 color:#000000, fill:#838cc7, stroke:#3079ab
+style 16 color:#000000, fill:#DDA0DD, stroke:#000000
+style 17 color:#000000, fill:#BDB76B, stroke:#004563
+style 18 color:#000000, fill:#838cc7, stroke:#3079ab
+style 19 color:#000000, fill:#DDA0DD, stroke:#000000
+style 480 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 360 color:#000000, fill:#838cc7, stroke:#3079ab
+style 481 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 240 color:#000000, fill:#838cc7, stroke:#3079ab
+style 361 color:#000000, fill:#DDA0DD, stroke:#000000
+style 482 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 120 color:#000000, fill:#838cc7, stroke:#3079ab
+style 241 color:#000000, fill:#DDA0DD, stroke:#000000
+style 362 color:#000000, fill:#BDB76B, stroke:#004563
+style 483 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 121 color:#000000, fill:#DDA0DD, stroke:#000000
+style 242 color:#000000, fill:#BDB76B, stroke:#004563
+style 363 color:#000000, fill:#838cc7, stroke:#3079ab
+style 484 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 122 color:#000000, fill:#BDB76B, stroke:#004563
+style 243 color:#000000, fill:#838cc7, stroke:#3079ab
+style 364 color:#000000, fill:#DDA0DD, stroke:#000000
+style 485 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 123 color:#000000, fill:#838cc7, stroke:#3079ab
+style 244 color:#000000, fill:#DDA0DD, stroke:#000000
+style 365 color:#000000, fill:#BDB76B, stroke:#004563
+style 486 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 124 color:#000000, fill:#DDA0DD, stroke:#000000
+style 245 color:#000000, fill:#BDB76B, stroke:#004563
+style 366 color:#000000, fill:#838cc7, stroke:#3079ab
+style 487 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 125 color:#000000, fill:#BDB76B, stroke:#004563
+style 246 color:#000000, fill:#838cc7, stroke:#3079ab
+style 367 color:#000000, fill:#DDA0DD, stroke:#000000
+style 488 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 126 color:#000000, fill:#838cc7, stroke:#3079ab
+style 247 color:#000000, fill:#DDA0DD, stroke:#000000
+style 368 color:#000000, fill:#BDB76B, stroke:#004563
+style 489 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 127 color:#000000, fill:#DDA0DD, stroke:#000000
+style 248 color:#000000, fill:#BDB76B, stroke:#004563
+style 369 color:#000000, fill:#838cc7, stroke:#3079ab
+style 128 color:#000000, fill:#BDB76B, stroke:#004563
+style 249 color:#000000, fill:#838cc7, stroke:#3079ab
+style 129 color:#000000, fill:#DDA0DD, stroke:#000000
+style 20 color:#000000, fill:#BDB76B, stroke:#004563
+style 21 color:#000000, fill:#838cc7, stroke:#3079ab
+style 22 color:#000000, fill:#DDA0DD, stroke:#000000
+style 23 color:#000000, fill:#BDB76B, stroke:#004563
+style 24 color:#000000, fill:#DDA0DD, stroke:#000000
+style 25 color:#000000, fill:#BDB76B, stroke:#004563
+style 26 color:#000000, fill:#838cc7, stroke:#3079ab
+style 27 color:#000000, fill:#838cc7, stroke:#3079ab
+style 28 color:#000000, fill:#DDA0DD, stroke:#000000
+style 29 color:#000000, fill:#BDB76B, stroke:#004563
+style 490 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 370 color:#000000, fill:#DDA0DD, stroke:#000000
+style 491 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 250 color:#000000, fill:#DDA0DD, stroke:#000000
+style 371 color:#000000, fill:#BDB76B, stroke:#004563
+style 492 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 130 color:#000000, fill:#BDB76B, stroke:#004563
+style 251 color:#000000, fill:#BDB76B, stroke:#004563
+style 372 color:#000000, fill:#838cc7, stroke:#3079ab
+style 493 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 131 color:#000000, fill:#838cc7, stroke:#3079ab
+style 252 color:#000000, fill:#838cc7, stroke:#3079ab
+style 373 color:#000000, fill:#DDA0DD, stroke:#000000
+style 494 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 132 color:#000000, fill:#838cc7, stroke:#3079ab
+style 253 color:#000000, fill:#DDA0DD, stroke:#000000
+style 374 color:#000000, fill:#BDB76B, stroke:#004563
+style 495 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 133 color:#000000, fill:#DDA0DD, stroke:#000000
+style 254 color:#000000, fill:#BDB76B, stroke:#004563
+style 375 color:#000000, fill:#838cc7, stroke:#3079ab
+style 496 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 134 color:#000000, fill:#BDB76B, stroke:#004563
+style 255 color:#000000, fill:#838cc7, stroke:#3079ab
+style 376 color:#000000, fill:#DDA0DD, stroke:#000000
+style 497 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 135 color:#000000, fill:#838cc7, stroke:#3079ab
+style 256 color:#000000, fill:#DDA0DD, stroke:#000000
+style 377 color:#000000, fill:#BDB76B, stroke:#004563
+style 498 color:#000000, fill:#ffe3cc, stroke:#000000
+style 136 color:#000000, fill:#DDA0DD, stroke:#000000
+style 257 color:#000000, fill:#BDB76B, stroke:#004563
+style 378 color:#000000, fill:#838cc7, stroke:#3079ab
+style 499 color:#000000, fill:#ffe3cc, stroke:#FFA500
+style 137 color:#000000, fill:#BDB76B, stroke:#004563
+style 258 color:#000000, fill:#838cc7, stroke:#3079ab
+style 379 color:#000000, fill:#DDA0DD, stroke:#000000
+style 138 color:#000000, fill:#838cc7, stroke:#3079ab
+style 259 color:#000000, fill:#DDA0DD, stroke:#000000
+style 139 color:#000000, fill:#DDA0DD, stroke:#000000
+style 30 color:#000000, fill:#838cc7, stroke:#3079ab
+style 31 color:#000000, fill:#DDA0DD, stroke:#000000
+style 32 color:#000000, fill:#BDB76B, stroke:#004563
+style 33 color:#000000, fill:#838cc7, stroke:#3079ab
+style 34 color:#000000, fill:#DDA0DD, stroke:#000000
+style 35 color:#000000, fill:#BDB76B, stroke:#004563
+style 36 color:#000000, fill:#838cc7, stroke:#3079ab
+style 37 color:#000000, fill:#DDA0DD, stroke:#000000
+style 38 color:#000000, fill:#BDB76B, stroke:#004563
+style 39 color:#000000, fill:#838cc7, stroke:#3079ab
+style 380 color:#000000, fill:#BDB76B, stroke:#004563
+style 260 color:#000000, fill:#BDB76B, stroke:#004563
+style 381 color:#000000, fill:#838cc7, stroke:#3079ab
+style 140 color:#000000, fill:#BDB76B, stroke:#004563
+style 261 color:#000000, fill:#838cc7, stroke:#3079ab
+style 382 color:#000000, fill:#DDA0DD, stroke:#000000
+style 141 color:#000000, fill:#838cc7, stroke:#3079ab
+style 262 color:#000000, fill:#DDA0DD, stroke:#000000
+style 383 color:#000000, fill:#BDB76B, stroke:#004563
+style 142 color:#000000, fill:#DDA0DD, stroke:#000000
+style 263 color:#000000, fill:#BDB76B, stroke:#004563
+style 384 color:#000000, fill:#838cc7, stroke:#3079ab
+style 143 color:#000000, fill:#BDB76B, stroke:#004563
+style 264 color:#000000, fill:#838cc7, stroke:#3079ab
+style 385 color:#000000, fill:#DDA0DD, stroke:#000000
+style 144 color:#000000, fill:#838cc7, stroke:#3079ab
+style 265 color:#000000, fill:#DDA0DD, stroke:#000000
+style 386 color:#000000, fill:#BDB76B, stroke:#004563
+style 145 color:#000000, fill:#DDA0DD, stroke:#000000
+style 266 color:#000000, fill:#BDB76B, stroke:#004563
+style 387 color:#000000, fill:#838cc7, stroke:#3079ab
+style 146 color:#000000, fill:#BDB76B, stroke:#004563
+style 267 color:#000000, fill:#838cc7, stroke:#3079ab
+style 388 color:#000000, fill:#DDA0DD, stroke:#000000
+style 147 color:#000000, fill:#838cc7, stroke:#3079ab
+style 268 color:#000000, fill:#DDA0DD, stroke:#000000
+style 389 color:#000000, fill:#BDB76B, stroke:#004563
+style 148 color:#000000, fill:#DDA0DD, stroke:#000000
+style 269 color:#000000, fill:#BDB76B, stroke:#004563
+style 149 color:#000000, fill:#BDB76B, stroke:#004563
+style 40 color:#000000, fill:#DDA0DD, stroke:#000000
+style 41 color:#000000, fill:#BDB76B, stroke:#004563
+style 42 color:#000000, fill:#838cc7, stroke:#3079ab
+style 43 color:#000000, fill:#DDA0DD, stroke:#000000
+style 44 color:#000000, fill:#BDB76B, stroke:#004563
+style 45 color:#000000, fill:#838cc7, stroke:#3079ab
+style 46 color:#000000, fill:#DDA0DD, stroke:#000000
+style 47 color:#000000, fill:#BDB76B, stroke:#004563
+style 48 color:#000000, fill:#838cc7, stroke:#3079ab
+style 49 color:#000000, fill:#DDA0DD, stroke:#000000
+style 390 color:#000000, fill:#838cc7, stroke:#3079ab
+style 270 color:#000000, fill:#838cc7, stroke:#3079ab
+style 391 color:#000000, fill:#DDA0DD, stroke:#000000
+style 150 color:#000000, fill:#838cc7, stroke:#3079ab
+style 271 color:#000000, fill:#DDA0DD, stroke:#000000
+style 392 color:#000000, fill:#BDB76B, stroke:#004563
+style 151 color:#000000, fill:#DDA0DD, stroke:#000000
+style 272 color:#000000, fill:#BDB76B, stroke:#004563
+style 393 color:#000000, fill:#838cc7, stroke:#3079ab
+style 152 color:#000000, fill:#BDB76B, stroke:#004563
+style 273 color:#000000, fill:#838cc7, stroke:#3079ab
+style 394 color:#000000, fill:#DDA0DD, stroke:#000000
+style 153 color:#000000, fill:#838cc7, stroke:#3079ab
+style 274 color:#000000, fill:#DDA0DD, stroke:#000000
+style 395 color:#000000, fill:#BDB76B, stroke:#004563
+style 154 color:#000000, fill:#DDA0DD, stroke:#000000
+style 275 color:#000000, fill:#BDB76B, stroke:#004563
+style 396 color:#000000, fill:#838cc7, stroke:#3079ab
+style 155 color:#000000, fill:#BDB76B, stroke:#004563
+style 276 color:#000000, fill:#838cc7, stroke:#3079ab
+style 397 color:#000000, fill:#DDA0DD, stroke:#000000
+style 156 color:#000000, fill:#838cc7, stroke:#3079ab
+style 277 color:#000000, fill:#DDA0DD, stroke:#000000
+style 398 color:#000000, fill:#BDB76B, stroke:#004563
+style 157 color:#000000, fill:#DDA0DD, stroke:#000000
+style 278 color:#000000, fill:#BDB76B, stroke:#004563
+style 399 color:#000000, fill:#838cc7, stroke:#3079ab
+style 158 color:#000000, fill:#BDB76B, stroke:#004563
+style 279 color:#000000, fill:#838cc7, stroke:#3079ab
+style 159 color:#000000, fill:#838cc7, stroke:#3079ab
+style 50 color:#000000, fill:#BDB76B, stroke:#004563
+style 51 color:#000000, fill:#838cc7, stroke:#3079ab
+style 52 color:#000000, fill:#DDA0DD, stroke:#000000
+style 53 color:#000000, fill:#BDB76B, stroke:#004563
+style 54 color:#000000, fill:#838cc7, stroke:#3079ab
+style 55 color:#000000, fill:#DDA0DD, stroke:#000000
+style 56 color:#000000, fill:#BDB76B, stroke:#004563
+style 57 color:#000000, fill:#838cc7, stroke:#3079ab
+style 58 color:#000000, fill:#DDA0DD, stroke:#000000
+style 59 color:#000000, fill:#BDB76B, stroke:#004563
+style 280 color:#000000, fill:#DDA0DD, stroke:#000000
+style 160 color:#000000, fill:#DDA0DD, stroke:#000000
+style 281 color:#000000, fill:#BDB76B, stroke:#004563
+style 161 color:#000000, fill:#BDB76B, stroke:#004563
+style 282 color:#000000, fill:#838cc7, stroke:#3079ab
+style 162 color:#000000, fill:#838cc7, stroke:#3079ab
+style 283 color:#000000, fill:#DDA0DD, stroke:#000000
+style 163 color:#000000, fill:#DDA0DD, stroke:#000000
+style 284 color:#000000, fill:#BDB76B, stroke:#004563
+style 164 color:#000000, fill:#BDB76B, stroke:#004563
+style 285 color:#000000, fill:#838cc7, stroke:#3079ab
+style 165 color:#000000, fill:#838cc7, stroke:#3079ab
+style 286 color:#000000, fill:#DDA0DD, stroke:#000000
+style 166 color:#000000, fill:#DDA0DD, stroke:#000000
+style 287 color:#000000, fill:#BDB76B, stroke:#004563
+style 167 color:#000000, fill:#BDB76B, stroke:#004563
+style 288 color:#000000, fill:#838cc7, stroke:#3079ab
+style 168 color:#000000, fill:#838cc7, stroke:#3079ab
+style 289 color:#000000, fill:#DDA0DD, stroke:#000000
+style 169 color:#000000, fill:#DDA0DD, stroke:#000000
+style 60 color:#000000, fill:#838cc7, stroke:#3079ab
+style 61 color:#000000, fill:#DDA0DD, stroke:#000000
+style 62 color:#000000, fill:#BDB76B, stroke:#004563
+style 63 color:#000000, fill:#838cc7, stroke:#3079ab
+style 64 color:#000000, fill:#DDA0DD, stroke:#000000
+style 65 color:#000000, fill:#BDB76B, stroke:#004563
+style 66 color:#000000, fill:#DDA0DD, stroke:#000000
+style 67 color:#000000, fill:#BDB76B, stroke:#004563
+style 68 color:#000000, fill:#838cc7, stroke:#3079ab
+style 69 color:#000000, fill:#838cc7, stroke:#3079ab
+style 290 color:#000000, fill:#BDB76B, stroke:#004563
+style 170 color:#000000, fill:#BDB76B, stroke:#004563
+style 291 color:#000000, fill:#838cc7, stroke:#3079ab
+style 171 color:#000000, fill:#838cc7, stroke:#3079ab
+style 292 color:#000000, fill:#DDA0DD, stroke:#000000
+style 172 color:#000000, fill:#DDA0DD, stroke:#000000
+style 293 color:#000000, fill:#BDB76B, stroke:#004563
+style 173 color:#000000, fill:#BDB76B, stroke:#004563
+style 294 color:#000000, fill:#838cc7, stroke:#3079ab
+style 174 color:#000000, fill:#838cc7, stroke:#3079ab
+style 295 color:#000000, fill:#DDA0DD, stroke:#000000
+style 175 color:#000000, fill:#DDA0DD, stroke:#000000
+style 296 color:#000000, fill:#BDB76B, stroke:#004563
+style 176 color:#000000, fill:#BDB76B, stroke:#004563
+style 297 color:#000000, fill:#838cc7, stroke:#3079ab
+style 177 color:#000000, fill:#838cc7, stroke:#3079ab
+style 298 color:#000000, fill:#DDA0DD, stroke:#000000
+style 178 color:#000000, fill:#DDA0DD, stroke:#000000
+style 299 color:#000000, fill:#BDB76B, stroke:#004563
+style 179 color:#000000, fill:#BDB76B, stroke:#004563
+style 70 color:#000000, fill:#DDA0DD, stroke:#000000
+style 71 color:#000000, fill:#BDB76B, stroke:#004563
+style 72 color:#000000, fill:#838cc7, stroke:#3079ab
+style 73 color:#000000, fill:#838cc7, stroke:#3079ab
+style 74 color:#000000, fill:#DDA0DD, stroke:#000000
+style 75 color:#000000, fill:#BDB76B, stroke:#004563
+style 76 color:#000000, fill:#838cc7, stroke:#3079ab
+style 77 color:#000000, fill:#DDA0DD, stroke:#000000
+style 78 color:#000000, fill:#BDB76B, stroke:#004563
+style 79 color:#000000, fill:#838cc7, stroke:#3079ab
+style 180 color:#000000, fill:#838cc7, stroke:#3079ab
+style 181 color:#000000, fill:#DDA0DD, stroke:#000000
+style 182 color:#000000, fill:#BDB76B, stroke:#004563
+style 183 color:#000000, fill:#838cc7, stroke:#3079ab
+style 184 color:#000000, fill:#DDA0DD, stroke:#000000
+style 185 color:#000000, fill:#BDB76B, stroke:#004563
+style 186 color:#000000, fill:#838cc7, stroke:#3079ab
+style 187 color:#000000, fill:#DDA0DD, stroke:#000000
+style 188 color:#000000, fill:#BDB76B, stroke:#004563
+style 189 color:#000000, fill:#838cc7, stroke:#3079ab
+style 80 color:#000000, fill:#DDA0DD, stroke:#000000
+style 81 color:#000000, fill:#BDB76B, stroke:#004563
+style 82 color:#000000, fill:#DDA0DD, stroke:#000000
+style 83 color:#000000, fill:#BDB76B, stroke:#004563
+style 84 color:#000000, fill:#838cc7, stroke:#3079ab
+style 85 color:#000000, fill:#DDA0DD, stroke:#000000
+style 86 color:#000000, fill:#BDB76B, stroke:#004563
+style 87 color:#000000, fill:#838cc7, stroke:#3079ab
+style 88 color:#000000, fill:#DDA0DD, stroke:#000000
+style 89 color:#000000, fill:#BDB76B, stroke:#004563
+style 190 color:#000000, fill:#DDA0DD, stroke:#000000
+style 191 color:#000000, fill:#BDB76B, stroke:#004563
+style 192 color:#000000, fill:#838cc7, stroke:#3079ab
+style 193 color:#000000, fill:#DDA0DD, stroke:#000000
+style 194 color:#000000, fill:#BDB76B, stroke:#004563
+style 195 color:#000000, fill:#838cc7, stroke:#3079ab
+style 196 color:#000000, fill:#DDA0DD, stroke:#000000
+style 197 color:#000000, fill:#BDB76B, stroke:#004563
+style 198 color:#000000, fill:#838cc7, stroke:#3079ab
+style 199 color:#000000, fill:#DDA0DD, stroke:#000000
+style 90 color:#000000, fill:#838cc7, stroke:#3079ab
+style 91 color:#000000, fill:#DDA0DD, stroke:#000000
+style 92 color:#000000, fill:#BDB76B, stroke:#004563
+style 93 color:#000000, fill:#838cc7, stroke:#3079ab
+style 94 color:#000000, fill:#DDA0DD, stroke:#000000
+style 95 color:#000000, fill:#BDB76B, stroke:#004563
+style 96 color:#000000, fill:#DDA0DD, stroke:#000000
+style 97 color:#000000, fill:#BDB76B, stroke:#004563
+style 98 color:#000000, fill:#838cc7, stroke:#3079ab
+style 99 color:#000000, fill:#838cc7, stroke:#3079ab
+click 670 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/jules-keeper/" "Click for more documentation" _blank
+click 660 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/gary-geeke/" "Click for more documentation" _blank
+click 671 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/ivor-padlock/" "Click for more documentation" _blank
+click 661 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/erin-overview/" "Click for more documentation" _blank
+click 662 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/peter-profile/" "Click for more documentation" _blank
+click 663 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/tom-tally/" "Click for more documentation" _blank
+click 664 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/faith-broker/" "Click for more documentation" _blank
+click 730 "https://egeria-project.org/concepts/guid/" "Click for more documentation" _blank
+click 665 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/bob-nitter/" "Click for more documentation" _blank
+click 666 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/callie-quartile/" "Click for more documentation" _blank
+click 732 "https://egeria-project.org/concepts/digital-subscription/" "Click for more documentation" _blank
+click 667 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/tessa-tube/" "Click for more documentation" _blank
+click 733 "https://egeria-project.org/concepts/digital-subscription/" "Click for more documentation" _blank
+click 668 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/tanya-tidie/" "Click for more documentation" _blank
+click 734 "https://egeria-project.org/concepts/digital-subscription/" "Click for more documentation" _blank
+click 669 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/reggie-mint/" "Click for more documentation" _blank
+click 735 "https://egeria-project.org/concepts/digital-subscription/" "Click for more documentation" _blank
+click 737 "https://egeria-project.org/types/7/0710-Digital-Products/" "Click for more documentation" _blank
+click 727 "https://egeria-project.org/concepts/user-identity/" "Click for more documentation" _blank
+click 728 "https://egeria-project.org/concepts/open-metadata-type-definitions/" "Click for more documentation" _blank
+click 729 "https://egeria-project.org/concepts/guid/" "Click for more documentation" _blank

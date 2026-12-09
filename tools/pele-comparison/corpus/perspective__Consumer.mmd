@@ -1,0 +1,166 @@
+---
+title: Perspective - Consumer [c996ada0-8c32-406d-90dc-c89cddc7b6c2]
+---
+flowchart TD
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+
+1@{ shape: rounded, label: "*Perspective*
+**Consumer**"}
+2@{ shape: rect, label: "*Collection Folder*
+**Product Perspectives**"}
+2==>|"Collection Membership"|1
+3@{ shape: rect, label: "*Glossary Term*
+**What do we know about the data itself — columns, size, formats — and what has not been read?**"}
+3==>|"Scoped By"|1
+4@{ shape: rect, label: "*Glossary Term*
+**Is this dataset kept to its stated cadence, and when was it last modified?**"}
+4==>|"Scoped By"|1
+5@{ shape: rect, label: "*Glossary Term*
+**Is this dataset's licence usable for our purpose, and what does it require of us?**"}
+5==>|"Scoped By"|1
+6@{ shape: rect, label: "*Glossary Term*
+**Is database 1 the same as database 2?**"}
+6==>|"Scoped By"|1
+7@{ shape: rect, label: "*Glossary Term*
+**Is the schema of database 1 the same as the schema of database 2?**"}
+7==>|"Scoped By"|1
+8@{ shape: rect, label: "*Glossary Term*
+**What do the narrative files inside it (README, INDEX, ABOUT, NOTES, a data dictionary, a codebook, LICENSE, CHANGELOG) say the contents are, folder by folder?**"}
+8==>|"Scoped By"|1
+9@{ shape: rect, label: "*Glossary Term*
+**Which tabular or structured files are here, with what columns and types?**"}
+9==>|"Scoped By"|1
+10@{ shape: rect, label: "*Glossary Term*
+**Does it fit our estate — the platforms we run, our monitoring, our security controls?**"}
+10==>|"Scoped By"|1
+11@{ shape: rect, label: "*Glossary Term*
+**Does this filesystem contain recognizable tabular or structured data files, and what do their schemas look like?**"}
+11==>|"Scoped By"|1
+12@{ shape: rect, label: "*Glossary Term*
+**How complete and consistent is this database's documentation — what fraction of its tables and columns carry comments?**"}
+12==>|"Scoped By"|1
+13@{ shape: rect, label: "*Glossary Term*
+**Which glossary terms do these columns probably mean?**"}
+13==>|"Scoped By"|1
+14@{ shape: rect, label: "*Glossary Term*
+**Could this be in scope for what I am looking for — worth the full pass?**"}
+14==>|"Scoped By"|1
+15@{ shape: rect, label: "*Glossary Term*
+**What period and places does this appear to cover, from catalog statistics and names alone?**"}
+15==>|"Scoped By"|1
+16@{ shape: rect, label: "*Glossary Term*
+**What is this data about — which subjects, business terms or data classes does it appear to hold?**"}
+16==>|"Scoped By"|1
+17@{ shape: rect, label: "*Glossary Term*
+**Which tables would a consumer start with?**"}
+17==>|"Scoped By"|1
+18@{ shape: rect, label: "*Glossary Term*
+**What is the grain of each table — one row per what?**"}
+18==>|"Scoped By"|1
+19@{ shape: rect, label: "*Glossary Term*
+**Is there demand for this — subscriptions, requests, feedback or existing use?**"}
+19==>|"Scoped By"|1
+20@{ shape: rect, label: "*Glossary Term*
+**Is this resource ready to be offered as a data product — owner, description, license or agreement, schema, freshness, contact and scope?**"}
+20==>|"Scoped By"|1
+21@{ shape: rect, label: "*Glossary Term*
+**Are there any restrictions for use beyond the license — classification, zone or terms of use?**"}
+21==>|"Scoped By"|1
+22@{ shape: rect, label: "*Glossary Term*
+**What code symbols — classes, functions, endpoints — does it define, and where?**"}
+22==>|"Scoped By"|1
+23@{ shape: rect, label: "*Glossary Term*
+**What languages and file types make up this repository?**"}
+23==>|"Scoped By"|1
+24@{ shape: rect, label: "*Glossary Term*
+**What kind of thing is this repository — a library, an application, a tool, or samples?**"}
+24==>|"Scoped By"|1
+25@{ shape: rect, label: "*Glossary Term*
+**How is it supported?**"}
+25==>|"Scoped By"|1
+26@{ shape: rect, label: "*Glossary Term*
+**How well documented is it?**"}
+26==>|"Scoped By"|1
+27@{ shape: rect, label: "*Glossary Term*
+**What does it talk to — Egeria, databases, services, message buses?**"}
+27==>|"Scoped By"|1
+28@{ shape: rect, label: "*Glossary Term*
+**What is the upgrade process?**"}
+28==>|"Scoped By"|1
+29@{ shape: rect, label: "*Glossary Term*
+**What dependencies does this require?**"}
+29==>|"Scoped By"|1
+30@{ shape: rect, label: "*Glossary Term*
+**Any known feedback?**"}
+30==>|"Scoped By"|1
+31@{ shape: rect, label: "*Glossary Term*
+**Is there any existing use within our organization?**"}
+31==>|"Scoped By"|1
+32@{ shape: rect, label: "*Glossary Term*
+**How widely adopted and active is the community around this repository?**"}
+32==>|"Scoped By"|1
+33@{ shape: rect, label: "*Glossary Term*
+**What is this resource, and what is it for?**"}
+33==>|"Scoped By"|1
+34@{ shape: rect, label: "*Glossary Term*
+**Is this repository actively maintained?**"}
+34==>|"Scoped By"|1
+35@{ shape: rect, label: "*Glossary Term*
+**Licenses Granted**"}
+35==>|"Scoped By"|1
+36@{ shape: rect, label: "*Glossary Term*
+**Certifications Held**"}
+36==>|"Scoped By"|1
+37@{ shape: rect, label: "*Glossary Term*
+**Digital Product Catalog Contents**"}
+37==>|"Scoped By"|1
+38@{ shape: rect, label: "*Glossary Term*
+**Master Data**"}
+38==>|"Scoped By"|1
+39@{ shape: rect, label: "*Glossary Term*
+**Reference Data Available**"}
+39==>|"Scoped By"|1
+40@{ shape: rect, label: "*Glossary Term*
+**Standard Values**"}
+40==>|"Scoped By"|1
+style 22 color:#000000, fill:#66CDAA, stroke:#008080
+style 23 color:#000000, fill:#66CDAA, stroke:#008080
+style 24 color:#000000, fill:#66CDAA, stroke:#008080
+style 25 color:#000000, fill:#66CDAA, stroke:#008080
+style 26 color:#000000, fill:#66CDAA, stroke:#008080
+style 27 color:#000000, fill:#66CDAA, stroke:#008080
+style 28 color:#000000, fill:#66CDAA, stroke:#008080
+style 29 color:#000000, fill:#66CDAA, stroke:#008080
+style 30 color:#000000, fill:#66CDAA, stroke:#008080
+style 31 color:#000000, fill:#66CDAA, stroke:#008080
+style 10 color:#000000, fill:#66CDAA, stroke:#008080
+style 32 color:#000000, fill:#66CDAA, stroke:#008080
+style 11 color:#000000, fill:#66CDAA, stroke:#008080
+style 33 color:#000000, fill:#66CDAA, stroke:#008080
+style 12 color:#000000, fill:#66CDAA, stroke:#008080
+style 34 color:#000000, fill:#66CDAA, stroke:#008080
+style 13 color:#000000, fill:#66CDAA, stroke:#008080
+style 35 color:#000000, fill:#66CDAA, stroke:#008080
+style 14 color:#000000, fill:#66CDAA, stroke:#008080
+style 36 color:#000000, fill:#66CDAA, stroke:#008080
+style 15 color:#000000, fill:#66CDAA, stroke:#008080
+style 37 color:#000000, fill:#66CDAA, stroke:#008080
+style 16 color:#000000, fill:#66CDAA, stroke:#008080
+style 38 color:#000000, fill:#66CDAA, stroke:#008080
+style 17 color:#000000, fill:#66CDAA, stroke:#008080
+style 39 color:#000000, fill:#66CDAA, stroke:#008080
+style 18 color:#000000, fill:#66CDAA, stroke:#008080
+style 19 color:#000000, fill:#66CDAA, stroke:#008080
+style 1 color:#000000, fill:#e0ab18, stroke:#004563
+style 2 color:#000000, fill:#8fbc8f, stroke:#000000
+style 3 color:#000000, fill:#66CDAA, stroke:#008080
+style 4 color:#000000, fill:#66CDAA, stroke:#008080
+style 5 color:#000000, fill:#66CDAA, stroke:#008080
+style 6 color:#000000, fill:#66CDAA, stroke:#008080
+style 7 color:#000000, fill:#66CDAA, stroke:#008080
+style 8 color:#000000, fill:#66CDAA, stroke:#008080
+style 9 color:#000000, fill:#66CDAA, stroke:#008080
+style 40 color:#000000, fill:#66CDAA, stroke:#008080
+style 20 color:#000000, fill:#66CDAA, stroke:#008080
+style 21 color:#000000, fill:#66CDAA, stroke:#008080
+click 1 "https://egeria-project.org/practices/coco-pharmaceuticals/personas/callie-quartile/" "Click for more documentation" _blank

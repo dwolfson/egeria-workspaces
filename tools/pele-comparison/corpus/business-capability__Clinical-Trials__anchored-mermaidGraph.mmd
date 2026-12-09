@@ -1,0 +1,29 @@
+---
+title: Anchor Element - Clinical Trials [8fdd647d-87cd-46f3-b432-7d9a979ae932]
+---
+flowchart LR
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+
+1@{ shape: odd, label: "*Business Capability*
+**Clinical Trials**"}
+2@{ shape: rounded, label: "*Team*
+**Department::0003**"}
+1==>|"Collection Membership"|2
+3@{ shape: rounded, label: "*Team*
+**Department::0006**"}
+1==>|"Collection Membership"|3
+4@{ shape: rounded, label: "*Root Collection*
+**RootCollection::Coco Pharmaceuticals Business Areas**"}
+4==>|"Collection Membership"|1
+5@{ shape: rounded, label: "*Governance Role*
+**governance-representative::C-TRL-SUSTAINABILITY-CHAMP**"}
+5==>|"Assignment Scope"|1
+6@{ shape: rounded, label: "*Team*
+**Department::4051**"}
+1==>|"Collection Membership"|6
+style 1 color:#000000, fill:#C0C0C0, stroke:#000000
+style 2 color:#000000, fill:#39add1, stroke:#004563
+style 3 color:#000000, fill:#39add1, stroke:#004563
+style 4 color:#000000, fill:#39add1, stroke:#004563
+style 5 color:#000000, fill:#39add1, stroke:#004563
+style 6 color:#000000, fill:#39add1, stroke:#004563

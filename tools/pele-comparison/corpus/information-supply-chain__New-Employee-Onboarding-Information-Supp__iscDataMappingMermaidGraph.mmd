@@ -1,0 +1,471 @@
+---
+title: Information Supply Chain Data Mapping - New Employee Onboarding Information Supply Chain [022009d9-53cb-4469-afeb-16ee81d8f9bc]
+---
+flowchart TD
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+
+1@{ shape: lin-cyl, label: "*Relational Database*
+**PostgreSQL Relational Database::Coco PostgreSQL Server 1::coco_data_hub**"}
+2@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.entra_id**"}
+3@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.workday_hcm**"}
+4@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.workday_hcm**"}
+5@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.uk_payroll**"}
+6@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.active_directory**"}
+7@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.nl_payroll**"}
+8@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.sec_admin**"}
+9@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.cocopages**"}
+10@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.active_directory**"}
+11@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.ukg_dimensions**"}
+12@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.coco_expenses**"}
+13@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.kronos_workforce**"}
+14@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.ca_payroll**"}
+15@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.sap_concur**"}
+16@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.cornerstone_lms**"}
+17@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.microsoft_365**"}
+18@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.microsoft_365**"}
+19@{ shape: win-pane, label: "*Deployed Database Schema*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.coco_hrim**"}
+subgraph 20 [Data Mapping]
+21@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_austin_systems.entra_id.load__access_entitlements__entitlement**"}
+22@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database::Coco PostgreSQL Server 1::coco_data_hub::access_entitlements::entitlement**"}
+23@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.entra_id::users**"}
+24@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.entra_id::service_principal_app_role**"}
+25@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.entra_id::app_role_assignment**"}
+26@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_bucharest_systems.workday_hcm.load__payroll_results__payroll_posting**"}
+27@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database::Coco PostgreSQL Server 1::coco_data_hub::payroll_results::payroll_posting**"}
+28@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.workday_hcm::worker**"}
+29@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.workday_hcm::payroll_result**"}
+30@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_bucharest_systems.workday_hcm.load__payroll_results__payroll_run**"}
+31@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database::Coco PostgreSQL Server 1::coco_data_hub::payroll_results::payroll_run**"}
+32@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.workday_hcm::pay_run**"}
+33@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_austin_systems.workday_hcm.load__worker_master_data__worker_assignment**"}
+34@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database::Coco PostgreSQL Server 1::coco_data_hub::worker_master_data::worker_assignment**"}
+35@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.workday_hcm::worker_position**"}
+36@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.workday_hcm::job_profile**"}
+37@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_austin_systems.workday_hcm.load__payroll_results__payroll_posting**"}
+38@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.workday_hcm::worker**"}
+39@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.workday_hcm::payroll_result**"}
+40@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_austin_systems.workday_hcm.load__payroll_results__payroll_run**"}
+41@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.workday_hcm::pay_run**"}
+42@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_coco_pharma.uk_payroll.load__payroll_results__payroll_run**"}
+43@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.uk_payroll::pay_run**"}
+44@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_coco_pharma.uk_payroll.load__payroll_results__payroll_posting**"}
+45@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.uk_payroll::pay_result**"}
+46@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.uk_payroll::pay_employee**"}
+47@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_austin_systems.active_directory.load__access_entitlements__entitlement**"}
+48@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.active_directory::ad_user**"}
+49@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.active_directory::ad_group_member**"}
+50@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.active_directory::ad_group**"}
+51@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_coco_pharma.nl_payroll.load__payroll_results__payroll_run**"}
+52@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.nl_payroll::verloningsrun**"}
+53@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_coco_pharma.nl_payroll.load__payroll_results__payroll_posting**"}
+54@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.nl_payroll::medewerker**"}
+55@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.nl_payroll::loonstrook**"}
+56@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_austin_systems.entra_id.apply__worker_master_data**"}
+57@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_austin_systems.active_directory.apply__worker_master_data**"}
+58@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_coco_pharma.sec_admin.apply__worker_master_data**"}
+59@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.sec_admin::sa_hr_feed**"}
+60@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_coco_pharma.cocopages.apply__worker_master_data**"}
+61@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.cocopages::hr_sync**"}
+62@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_bucharest_systems.active_directory.apply__worker_master_data**"}
+63@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.active_directory::ad_user**"}
+64@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_austin_systems.ukg_dimensions.apply__worker_master_data**"}
+65@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.ukg_dimensions::person**"}
+66@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_coco_pharma.coco_expenses.apply__worker_master_data**"}
+67@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.coco_expenses::employee_profile**"}
+68@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.coco_expenses::employee_import**"}
+69@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_bucharest_systems.kronos_workforce.apply__worker_master_data**"}
+70@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.kronos_workforce::person**"}
+71@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_coco_pharma.ca_payroll.apply__worker_master_data**"}
+72@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.ca_payroll::hr_interface**"}
+73@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.ca_payroll::employee_master**"}
+74@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_coco_pharma.nl_payroll.apply__worker_master_data**"}
+75@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.nl_payroll::hr_mutatie**"}
+76@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_coco_pharma.uk_payroll.apply__worker_master_data**"}
+77@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.uk_payroll::hr_feed**"}
+78@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_bucharest_systems.sap_concur.apply__worker_master_data**"}
+79@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.sap_concur::employee**"}
+80@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_austin_systems.cornerstone_lms.apply__worker_master_data**"}
+81@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.cornerstone_lms::users**"}
+82@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_austin_systems.microsoft_365.apply__worker_master_data**"}
+83@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.microsoft_365::exo_recipient**"}
+84@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_subscriptions_bucharest_systems.microsoft_365.apply__worker_master_data**"}
+85@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.microsoft_365::exo_recipient**"}
+86@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_bucharest_systems.workday_hcm.load__worker_master_data__worker_assignment**"}
+87@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.workday_hcm::worker_position**"}
+88@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.workday_hcm::job_profile**"}
+89@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_bucharest_systems.kronos_workforce.load__payroll_results__payroll_posting**"}
+90@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.kronos_workforce::pay_statement**"}
+91@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.kronos_workforce::laboracct**"}
+92@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_bucharest_systems.active_directory.load__access_entitlements__entitlement**"}
+93@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.active_directory::ad_group_member**"}
+94@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.active_directory::ad_group**"}
+95@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_austin_systems.ukg_dimensions.load__payroll_results__payroll_posting**"}
+96@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.ukg_dimensions::pay_statement**"}
+97@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_coco_pharma.coco_hrim.load__worker_lifecycle_events__event_distribution_status**"}
+98@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database::Coco PostgreSQL Server 1::coco_data_hub::worker_lifecycle_events::event_distribution_status**"}
+99@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.coco_hrim::hr_event_dist**"}
+100@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_bucharest_systems.workday_hcm.load__worker_lifecycle_events__event_distribution_status**"}
+101@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.workday_hcm::integration_event**"}
+102@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_bucharest_systems.workday_hcm.load__worker_lifecycle_events__worker_event**"}
+103@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database::Coco PostgreSQL Server 1::coco_data_hub::worker_lifecycle_events::worker_event**"}
+104@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::bucharest_systems.workday_hcm::business_process_event**"}
+105@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_coco_pharma.coco_hrim.load__worker_lifecycle_events__worker_event**"}
+106@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.coco_hrim::person**"}
+107@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::coco_pharma.coco_hrim::hr_event**"}
+108@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_austin_systems.workday_hcm.load__worker_lifecycle_events__event_distribution_status**"}
+109@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.workday_hcm::integration_event**"}
+110@{ shape: subproc, label: "*Deployed Software Component*
+**DeployedSoftwareComponent::egeria-workspace::coco_feed_austin_systems.workday_hcm.load__worker_lifecycle_events__worker_event**"}
+111@{ shape: rect, label: "*Relational Table*
+**PostgreSQL Relational Database Schema::Coco PostgreSQL Server 1::austin_systems.workday_hcm::business_process_event**"}
+end
+21==>|"Data Mapping"|22
+23==>|"Data Mapping"|21
+24==>|"Data Mapping"|21
+25==>|"Data Mapping"|21
+26==>|"Data Mapping"|27
+28==>|"Data Mapping"|26
+29==>|"Data Mapping"|26
+30==>|"Data Mapping"|31
+32==>|"Data Mapping"|30
+33==>|"Data Mapping"|34
+35==>|"Data Mapping"|33
+36==>|"Data Mapping"|33
+37==>|"Data Mapping"|27
+38==>|"Data Mapping"|37
+39==>|"Data Mapping"|37
+40==>|"Data Mapping"|31
+41==>|"Data Mapping"|40
+42==>|"Data Mapping"|31
+43==>|"Data Mapping"|42
+44==>|"Data Mapping"|27
+45==>|"Data Mapping"|44
+46==>|"Data Mapping"|44
+47==>|"Data Mapping"|22
+48==>|"Data Mapping"|47
+49==>|"Data Mapping"|47
+50==>|"Data Mapping"|47
+51==>|"Data Mapping"|31
+52==>|"Data Mapping"|51
+53==>|"Data Mapping"|27
+52==>|"Data Mapping"|53
+54==>|"Data Mapping"|53
+55==>|"Data Mapping"|53
+56==>|"Data Mapping"|23
+57==>|"Data Mapping"|48
+58==>|"Data Mapping"|59
+60==>|"Data Mapping"|61
+62==>|"Data Mapping"|63
+64==>|"Data Mapping"|65
+66==>|"Data Mapping"|67
+66==>|"Data Mapping"|68
+69==>|"Data Mapping"|70
+71==>|"Data Mapping"|72
+71==>|"Data Mapping"|73
+74==>|"Data Mapping"|54
+74==>|"Data Mapping"|75
+76==>|"Data Mapping"|46
+76==>|"Data Mapping"|77
+78==>|"Data Mapping"|79
+80==>|"Data Mapping"|81
+82==>|"Data Mapping"|83
+84==>|"Data Mapping"|85
+86==>|"Data Mapping"|34
+87==>|"Data Mapping"|86
+88==>|"Data Mapping"|86
+89==>|"Data Mapping"|27
+70==>|"Data Mapping"|89
+90==>|"Data Mapping"|89
+91==>|"Data Mapping"|89
+92==>|"Data Mapping"|22
+63==>|"Data Mapping"|92
+93==>|"Data Mapping"|92
+94==>|"Data Mapping"|92
+95==>|"Data Mapping"|27
+96==>|"Data Mapping"|95
+97==>|"Data Mapping"|98
+99==>|"Data Mapping"|97
+100==>|"Data Mapping"|98
+101==>|"Data Mapping"|100
+102==>|"Data Mapping"|103
+104==>|"Data Mapping"|102
+105==>|"Data Mapping"|103
+106==>|"Data Mapping"|105
+107==>|"Data Mapping"|105
+108==>|"Data Mapping"|98
+109==>|"Data Mapping"|108
+110==>|"Data Mapping"|103
+111==>|"Data Mapping"|110
+1-->|"Anchor for"|22
+1-->|"Anchor for"|27
+1-->|"Anchor for"|31
+1-->|"Anchor for"|34
+1-->|"Anchor for"|98
+1-->|"Anchor for"|103
+2-->|"Anchor for"|23
+2-->|"Anchor for"|24
+2-->|"Anchor for"|25
+3-->|"Anchor for"|28
+3-->|"Anchor for"|29
+3-->|"Anchor for"|32
+3-->|"Anchor for"|87
+3-->|"Anchor for"|88
+3-->|"Anchor for"|101
+3-->|"Anchor for"|104
+4-->|"Anchor for"|35
+4-->|"Anchor for"|36
+4-->|"Anchor for"|38
+4-->|"Anchor for"|39
+4-->|"Anchor for"|41
+4-->|"Anchor for"|109
+4-->|"Anchor for"|111
+5-->|"Anchor for"|43
+5-->|"Anchor for"|45
+5-->|"Anchor for"|46
+5-->|"Anchor for"|77
+6-->|"Anchor for"|48
+6-->|"Anchor for"|49
+6-->|"Anchor for"|50
+7-->|"Anchor for"|52
+7-->|"Anchor for"|54
+7-->|"Anchor for"|55
+7-->|"Anchor for"|75
+8-->|"Anchor for"|59
+9-->|"Anchor for"|61
+10-->|"Anchor for"|63
+10-->|"Anchor for"|93
+10-->|"Anchor for"|94
+11-->|"Anchor for"|65
+11-->|"Anchor for"|96
+12-->|"Anchor for"|67
+12-->|"Anchor for"|68
+13-->|"Anchor for"|70
+13-->|"Anchor for"|90
+13-->|"Anchor for"|91
+14-->|"Anchor for"|72
+14-->|"Anchor for"|73
+15-->|"Anchor for"|79
+16-->|"Anchor for"|81
+17-->|"Anchor for"|83
+18-->|"Anchor for"|85
+19-->|"Anchor for"|99
+19-->|"Anchor for"|106
+19-->|"Anchor for"|107
+style 88 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 89 color:#000000, fill:#BDB76B, stroke:#004563
+style 110 color:#000000, fill:#BDB76B, stroke:#004563
+style 111 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 90 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 91 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 92 color:#000000, fill:#BDB76B, stroke:#004563
+style 93 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 94 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 95 color:#000000, fill:#BDB76B, stroke:#004563
+style 96 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 97 color:#000000, fill:#BDB76B, stroke:#004563
+style 10 color:#000000, fill:#BDB76B, stroke:#004563
+style 98 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 11 color:#000000, fill:#BDB76B, stroke:#004563
+style 99 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 12 color:#000000, fill:#BDB76B, stroke:#004563
+style 13 color:#000000, fill:#BDB76B, stroke:#004563
+style 14 color:#000000, fill:#BDB76B, stroke:#004563
+style 15 color:#000000, fill:#BDB76B, stroke:#004563
+style 16 color:#000000, fill:#BDB76B, stroke:#004563
+style 17 color:#000000, fill:#BDB76B, stroke:#004563
+style 18 color:#000000, fill:#BDB76B, stroke:#004563
+style 19 color:#000000, fill:#BDB76B, stroke:#004563
+style 1 color:#000000, fill:#BDB76B, stroke:#004563
+style 2 color:#000000, fill:#BDB76B, stroke:#004563
+style 3 color:#000000, fill:#BDB76B, stroke:#004563
+style 4 color:#000000, fill:#BDB76B, stroke:#004563
+style 5 color:#000000, fill:#BDB76B, stroke:#004563
+style 6 color:#000000, fill:#BDB76B, stroke:#004563
+style 7 color:#000000, fill:#BDB76B, stroke:#004563
+style 8 color:#000000, fill:#BDB76B, stroke:#004563
+style 9 color:#000000, fill:#BDB76B, stroke:#004563
+style 20 color:#004563, fill:#b7c0c7, stroke:#004563
+style 21 color:#000000, fill:#BDB76B, stroke:#004563
+style 22 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 23 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 24 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 25 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 26 color:#000000, fill:#BDB76B, stroke:#004563
+style 27 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 28 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 29 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 30 color:#000000, fill:#BDB76B, stroke:#004563
+style 31 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 32 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 33 color:#000000, fill:#BDB76B, stroke:#004563
+style 34 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 35 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 36 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 37 color:#000000, fill:#BDB76B, stroke:#004563
+style 38 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 39 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 40 color:#000000, fill:#BDB76B, stroke:#004563
+style 41 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 42 color:#000000, fill:#BDB76B, stroke:#004563
+style 43 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 44 color:#000000, fill:#BDB76B, stroke:#004563
+style 45 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 46 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 47 color:#000000, fill:#BDB76B, stroke:#004563
+style 48 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 49 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 50 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 51 color:#000000, fill:#BDB76B, stroke:#004563
+style 52 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 53 color:#000000, fill:#BDB76B, stroke:#004563
+style 54 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 55 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 56 color:#000000, fill:#BDB76B, stroke:#004563
+style 57 color:#000000, fill:#BDB76B, stroke:#004563
+style 58 color:#000000, fill:#BDB76B, stroke:#004563
+style 59 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 60 color:#000000, fill:#BDB76B, stroke:#004563
+style 61 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 62 color:#000000, fill:#BDB76B, stroke:#004563
+style 63 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 64 color:#000000, fill:#BDB76B, stroke:#004563
+style 65 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 66 color:#000000, fill:#BDB76B, stroke:#004563
+style 67 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 68 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 69 color:#000000, fill:#BDB76B, stroke:#004563
+style 70 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 71 color:#000000, fill:#BDB76B, stroke:#004563
+style 72 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 73 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 74 color:#000000, fill:#BDB76B, stroke:#004563
+style 75 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 76 color:#000000, fill:#BDB76B, stroke:#004563
+style 77 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 78 color:#000000, fill:#BDB76B, stroke:#004563
+style 79 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 100 color:#000000, fill:#BDB76B, stroke:#004563
+style 101 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 102 color:#000000, fill:#BDB76B, stroke:#004563
+style 103 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 104 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 105 color:#000000, fill:#BDB76B, stroke:#004563
+style 106 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 80 color:#000000, fill:#BDB76B, stroke:#004563
+style 107 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 81 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 108 color:#000000, fill:#BDB76B, stroke:#004563
+style 82 color:#000000, fill:#BDB76B, stroke:#004563
+style 109 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 83 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 84 color:#000000, fill:#BDB76B, stroke:#004563
+style 85 color:#ffffe0, fill:#800080, stroke:#CCFFFF
+style 86 color:#000000, fill:#BDB76B, stroke:#004563
+style 87 color:#ffffe0, fill:#800080, stroke:#CCFFFF

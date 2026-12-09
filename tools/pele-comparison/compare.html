@@ -1,0 +1,56 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Pele vs mermaid.js on the Portal's real diagrams</title>
+<style>
+ body{font:13px system-ui;margin:12px} table{border-collapse:collapse;width:100%;table-layout:fixed} th:nth-child(1){width:3%} th:nth-child(2){width:18%} td,th{border:1px solid #ccc;padding:4px;vertical-align:top}
+ .ok{color:#080}.bad{color:#b00;font-weight:600} .pane{max-height:260px;overflow:auto;background:#fff} .pane svg{width:100%;max-width:100%;height:auto}
+ code{font-size:11px} #sum{margin:8px 0;font-weight:600}
+</style>
+<h3>Pele 1.13.0 vs mermaid.js 11.17.2 (the Portal's version), same source, same page</h3>
+<p>mermaid.js is called as the Portal calls it (<code>securityLevel:'strict'</code>, shape-label escaping as in <code>egeria-shared-ui.js</code>); Pele gets the source unchanged, as trellis does. Add <code>?draw=0</code> to time and record without inserting the SVG, <code>?only=kind</code> to filter.</p>
+<div id="sum">running…</div>
+<table id="t"><thead><tr><th>#</th><th>source</th><th>mermaid.js</th><th>Pele</th></tr></thead><tbody></tbody></table>
+<script src="vendor/mermaid-11.17.2.min.js"></script>
+<script src="vendor/pele-1.13.0.min.js"></script>
+<script>
+// Same escaping the Portal applies before mermaid.render (static/egeria-shared-ui.js escapeMermaidShapeLabels).
+function escapeMermaidShapeLabels(code){
+  var slashes=function(s){return s.replace(/\\/g,'\\\\\\\\');};
+  return String(code).replace(/(@\{[^"\n]*\blabel:\s*")([\s\S]*?)("\s*\})/g,function(_,open,text,close){
+    var m=/^([\s\S]*?\*\*)([\s\S]*)(\*\*)$/.exec(text);
+    if(!m)return open+slashes(text)+close;
+    var name=m[2].replace(/[\\*_]|<(?!br\s*\/?>)/g,function(c){return c==='\\'?'\\\\\\\\':c==='<'?'&lt;':'\\\\'+c;});
+    return open+slashes(m[1])+name+m[3]+close;});
+}
+var q=new URLSearchParams(location.search), DRAW=q.get('draw')!=='0', ONLY=q.get('only');
+mermaid.initialize({startOnLoad:false,theme:'default',securityLevel:'strict'});
+function ms(){return performance.now();}
+function cell(r){return r.ok?'<span class="ok">drew</span> '+r.ms.toFixed(1)+' ms, svg '+r.bytes+' B':'<span class="bad">failed</span> '+r.ms.toFixed(1)+' ms<br><code>'+String(r.err).replace(/[<&]/g,'')+'</code>';}
+(async function(){
+  var idx=await (await fetch('corpus/index.json')).json(); window.__results=[];
+  var tb=document.querySelector('#t tbody'), n=0;
+  for(var e of idx){
+    if(ONLY&&e.kind.indexOf(ONLY)<0)continue;
+    var src=await (await fetch('corpus/'+e.file)).text(), row={file:e.file,kind:e.kind,type:e.diagram_type,chars:src.length,nodes:e.nodes_approx};
+    var t=ms(),mm,pe;
+    try{var r=await mermaid.render('m'+(++n),escapeMermaidShapeLabels(src));mm={ok:true,ms:ms()-t,bytes:r.svg.length,svg:r.svg};}catch(x){mm={ok:false,ms:ms()-t,err:(x&&x.message)||x};}
+    t=ms();
+    try{var p=pele.render(src);if(!p||!p.svg)throw new Error('no svg returned');pe={ok:true,ms:ms()-t,bytes:p.svg.length,svg:p.svg};}catch(x){pe={ok:false,ms:ms()-t,err:(x&&x.message)||x};}
+    row.mermaid={ok:mm.ok,ms:mm.ms,bytes:mm.bytes,err:mm.err&&String(mm.err).slice(0,300)};row.pele={ok:pe.ok,ms:pe.ms,bytes:pe.bytes,err:pe.err&&String(pe.err).slice(0,300)};
+    // mermaid.js turns an over-limit source into a small placeholder diagram instead of throwing: count that as not drawn.
+    if(mm.ok&&/Maximum Text size|Edge limit/i.test(new DOMParser().parseFromString(mm.svg,'image/svg+xml').documentElement.textContent)){mm.ok=false;mm.err='over-limit placeholder (default maxTextSize 50000)';row.mermaid.ok=false;row.mermaid.err=mm.err;}
+    if(!mm.ok||!pe.ok){ // second try with the limits raised, to say what each can do at all
+      row.raised={};
+      t=ms();try{mermaid.initialize({startOnLoad:false,theme:'default',securityLevel:'strict',maxTextSize:1000000,maxEdges:5000});var r2=await mermaid.render('r'+(++n),escapeMermaidShapeLabels(src));row.raised.mermaid={ok:true,ms:ms()-t,bytes:r2.svg.length};}catch(x){row.raised.mermaid={ok:false,ms:ms()-t,err:String((x&&x.message)||x).slice(0,200)};}
+      mermaid.initialize({startOnLoad:false,theme:'default',securityLevel:'strict'});
+      t=ms();try{var p2=pele.render(src,{limit:1000000,maxEdges:5000,outputLimit:50000000});row.raised.pele={ok:true,ms:ms()-t,bytes:p2.svg.length};}catch(x){row.raised.pele={ok:false,ms:ms()-t,err:String((x&&x.message)||x).slice(0,200)};}
+    }
+    window.__results.push(row);
+    var tr=document.createElement('tr');if(row.raised)tr.title=JSON.stringify(row.raised);
+    tr.innerHTML='<td>'+n+'</td><td><b>'+e.kind+'</b> ('+e.diagram_type+')<br><code>'+e.file+'</code><br>'+src.length+' chars, ~'+e.nodes_approx+' nodes</td><td>'+cell(mm)+(DRAW&&mm.ok?'<div class="pane">'+mm.svg+'</div>':'')+'</td><td>'+cell(pe)+(DRAW&&pe.ok?'<div class="pane">'+pe.svg+'</div>':'')+'</td>';
+    tb.appendChild(tr);
+  }
+  var R=window.__results;document.getElementById('sum').textContent='done: '+R.length+' sources; mermaid.js drew '+R.filter(r=>r.mermaid.ok).length+', Pele drew '+R.filter(r=>r.pele.ok).length;
+  window.__done=true;
+})();
+</script>

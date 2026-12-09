@@ -1,0 +1,594 @@
+{
+ "mermaid": "11.17.2",
+ "pele": "1.13.0",
+ "note": "one cold run, one browser; timings in ms",
+ "rows": [
+  {
+   "file": "solution-blueprint__Oracle-Database-Content-Pack.mmd",
+   "kind": "solution blueprint",
+   "type": "flowchart",
+   "chars": 42072,
+   "nodes": 135,
+   "mermaid": {
+    "ok": true,
+    "ms": 1265.300000011921,
+    "bytes": 543494
+   },
+   "pele": {
+    "ok": true,
+    "ms": 19.30000001192093,
+    "bytes": 207215
+   }
+  },
+  {
+   "file": "solution-blueprint__Apache-Kafka-Content-Pack__solutionBlueprintMermaidGraph.mmd",
+   "kind": "solution blueprint",
+   "type": "flowchart",
+   "chars": 3207,
+   "nodes": 10,
+   "mermaid": {
+    "ok": true,
+    "ms": 68.10000002384186,
+    "bytes": 46282
+   },
+   "pele": {
+    "ok": true,
+    "ms": 3.300000011920929,
+    "bytes": 15291
+   }
+  },
+  {
+   "file": "solution-blueprint__Open-APIs-Content-Pack__solutionBlueprintMermaidGraph.mmd",
+   "kind": "solution blueprint",
+   "type": "flowchart",
+   "chars": 734,
+   "nodes": 2,
+   "mermaid": {
+    "ok": true,
+    "ms": 10.800000011920929,
+    "bytes": 13601
+   },
+   "pele": {
+    "ok": true,
+    "ms": 1.800000011920929,
+    "bytes": 2714
+   }
+  },
+  {
+   "file": "solution-component__Accounting-ledgers__anchored-mermaidGraph.mmd",
+   "kind": "solution component",
+   "type": "flowchart",
+   "chars": 1821,
+   "nodes": 8,
+   "mermaid": {
+    "ok": true,
+    "ms": 24.30000001192093,
+    "bytes": 24862
+   },
+   "pele": {
+    "ok": true,
+    "ms": 1,
+    "bytes": 9809
+   }
+  },
+  {
+   "file": "solution-component__Profile-Measurements.mmd",
+   "kind": "solution component",
+   "type": "flowchart",
+   "chars": 1130,
+   "nodes": 6,
+   "mermaid": {
+    "ok": true,
+    "ms": 23.30000001192093,
+    "bytes": 106795
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.800000011920929,
+    "bytes": 6541
+   }
+  },
+  {
+   "file": "solution-component__Unity-Catalog-Registered-Model-Version.mmd",
+   "kind": "solution component",
+   "type": "flowchart",
+   "chars": 674,
+   "nodes": 2,
+   "mermaid": {
+    "ok": true,
+    "ms": 8.199999988079071,
+    "bytes": 11865
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.699999988079071,
+    "bytes": 2908
+   }
+  },
+  {
+   "file": "information-supply-chain__New-Employee-Onboarding-Information-Supp__iscDataMappingMermaidGraph.mmd",
+   "kind": "information supply chain",
+   "type": "flowchart",
+   "chars": 27483,
+   "nodes": 129,
+   "mermaid": {
+    "ok": true,
+    "ms": 469.19999998807907,
+    "bytes": 289557
+   },
+   "pele": {
+    "ok": true,
+    "ms": 17.600000023841858,
+    "bytes": 169529
+   }
+  },
+  {
+   "file": "information-supply-chain__Data-Subject-Rights-Information-Supply-C__iscDataMappingMermaidGraph.mmd",
+   "kind": "information supply chain",
+   "type": "flowchart",
+   "chars": 4282,
+   "nodes": 19,
+   "mermaid": {
+    "ok": true,
+    "ms": 49,
+    "bytes": 50522
+   },
+   "pele": {
+    "ok": true,
+    "ms": 2.199999988079071,
+    "bytes": 25200
+   }
+  },
+  {
+   "file": "information-supply-chain__Security-Access-Information-Supply-Chain.mmd",
+   "kind": "information supply chain",
+   "type": "flowchart",
+   "chars": 493,
+   "nodes": 2,
+   "mermaid": {
+    "ok": true,
+    "ms": 8.300000011920929,
+    "bytes": 11533
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.3999999761581421,
+    "bytes": 2578
+   }
+  },
+  {
+   "file": "data-spec__Access-Entitlements-Data-Spec__anchored-mermaidGraph.mmd",
+   "kind": "data spec",
+   "type": "flowchart",
+   "chars": 834,
+   "nodes": 4,
+   "mermaid": {
+    "ok": true,
+    "ms": 11.900000035762787,
+    "bytes": 15529
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.5999999642372131,
+    "bytes": 4572
+   }
+  },
+  {
+   "file": "data-spec__Data-Specification-for-Assignment-Type-V.mmd",
+   "kind": "data spec",
+   "type": "flowchart",
+   "chars": 687,
+   "nodes": 3,
+   "mermaid": {
+    "ok": true,
+    "ms": 10.399999976158142,
+    "bytes": 13774
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.6000000238418579,
+    "bytes": 3765
+   }
+  },
+  {
+   "file": "data-spec__Data-Specification-for-Metric-Valid-Valu.mmd",
+   "kind": "data spec",
+   "type": "flowchart",
+   "chars": 651,
+   "nodes": 3,
+   "mermaid": {
+    "ok": true,
+    "ms": 9.900000035762787,
+    "bytes": 13720
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.5,
+    "bytes": 3566
+   }
+  },
+  {
+   "file": "data-design-structure__Data-Structure-for-Analysis-Step-Valid-V.mmd",
+   "kind": "data design structure",
+   "type": "flowchart",
+   "chars": 3580,
+   "nodes": 20,
+   "mermaid": {
+    "ok": true,
+    "ms": 62.19999998807907,
+    "bytes": 52591
+   },
+   "pele": {
+    "ok": true,
+    "ms": 1.300000011920929,
+    "bytes": 21165
+   }
+  },
+  {
+   "file": "data-design-structure__account.mmd",
+   "kind": "data design structure",
+   "type": "flowchart",
+   "chars": 1569,
+   "nodes": 10,
+   "mermaid": {
+    "ok": true,
+    "ms": 26.899999976158142,
+    "bytes": 27487
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.9000000357627869,
+    "bytes": 9929
+   }
+  },
+  {
+   "file": "data-design-structure__Authorisation-Condition.mmd",
+   "kind": "data design structure",
+   "type": "flowchart",
+   "chars": 1277,
+   "nodes": 7,
+   "mermaid": {
+    "ok": true,
+    "ms": 22,
+    "bytes": 23005
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.6000000238418579,
+    "bytes": 7426
+   }
+  },
+  {
+   "file": "digital-product__Open-Metadata-Digital-Product-Catalog.mmd",
+   "kind": "digital product",
+   "type": "flowchart",
+   "chars": 135430,
+   "nodes": 738,
+   "mermaid": {
+    "ok": false,
+    "ms": 6.699999988079071,
+    "bytes": 9604,
+    "err": "over-limit placeholder (default maxTextSize 50000)"
+   },
+   "pele": {
+    "ok": false,
+    "ms": 0,
+    "err": "Diagram source is longer than the limit of 50000 characters."
+   },
+   "raised": {
+    "mermaid": {
+     "ok": true,
+     "ms": 16915.600000023842,
+     "bytes": 1666118
+    },
+    "pele": {
+     "ok": true,
+     "ms": 74,
+     "bytes": 806998
+    }
+   }
+  },
+  {
+   "file": "digital-product__Coco-Pharmaceuticals-Strategic-Digital-P__anchored-mermaidGraph.mmd",
+   "kind": "digital product",
+   "type": "flowchart",
+   "chars": 2768,
+   "nodes": 13,
+   "mermaid": {
+    "ok": true,
+    "ms": 33.39999997615814,
+    "bytes": 33060
+   },
+   "pele": {
+    "ok": true,
+    "ms": 1.100000023841858,
+    "bytes": 14619
+   }
+  },
+  {
+   "file": "digital-product__Coco-Pharmaceuticals-Strategic-Digital-P__collectionMermaidMindMap.mmd",
+   "kind": "digital product",
+   "type": "mindmap",
+   "chars": 517,
+   "nodes": 0,
+   "mermaid": {
+    "ok": true,
+    "ms": 68.80000001192093,
+    "bytes": 36224
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.699999988079071,
+    "bytes": 7020
+   }
+  },
+  {
+   "file": "digital-product__Open-Metadata-Digital-Product-Catalog__collectionMermaidMindMap.mmd",
+   "kind": "digital product",
+   "type": "mindmap",
+   "chars": 992,
+   "nodes": 0,
+   "mermaid": {
+    "ok": true,
+    "ms": 56,
+    "bytes": 46525
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.6000000238418579,
+    "bytes": 9347
+   }
+  },
+  {
+   "file": "governance-definition__A-complete-copy-of-the-product-data-is-d__anchored-mermaidGraph.mmd",
+   "kind": "governance definition",
+   "type": "flowchart",
+   "chars": 67477,
+   "nodes": 293,
+   "mermaid": {
+    "ok": false,
+    "ms": 6.599999964237213,
+    "bytes": 9657,
+    "err": "over-limit placeholder (default maxTextSize 50000)"
+   },
+   "pele": {
+    "ok": false,
+    "ms": 0,
+    "err": "Diagram source is longer than the limit of 50000 characters."
+   },
+   "raised": {
+    "mermaid": {
+     "ok": true,
+     "ms": 2977.400000035763,
+     "bytes": 659662
+    },
+    "pele": {
+     "ok": true,
+     "ms": 30.099999964237213,
+     "bytes": 338874
+    }
+   }
+  },
+  {
+   "file": "governance-definition__Analysis-Survey-Repo-Dependency__actionMermaidGraph.mmd",
+   "kind": "governance definition",
+   "type": "flowchart",
+   "chars": 921,
+   "nodes": 4,
+   "mermaid": {
+    "ok": true,
+    "ms": 20.30000001192093,
+    "bytes": 16563
+   },
+   "pele": {
+    "ok": true,
+    "ms": 1,
+    "bytes": 4903
+   }
+  },
+  {
+   "file": "governance-definition__cancel-digital-subscription-EgeriaGovern__actionMermaidGraph.mmd",
+   "kind": "governance definition",
+   "type": "flowchart",
+   "chars": 543,
+   "nodes": 2,
+   "mermaid": {
+    "ok": true,
+    "ms": 8.399999976158142,
+    "bytes": 11951
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.3999999761581421,
+    "bytes": 2694
+   }
+  },
+  {
+   "file": "business-capability__Manufacturing.mmd",
+   "kind": "business capability",
+   "type": "flowchart",
+   "chars": 2312,
+   "nodes": 14,
+   "mermaid": {
+    "ok": true,
+    "ms": 38.19999998807907,
+    "bytes": 37625
+   },
+   "pele": {
+    "ok": true,
+    "ms": 1,
+    "bytes": 14150
+   }
+  },
+  {
+   "file": "business-capability__Clinical-Trials__anchored-mermaidGraph.mmd",
+   "kind": "business capability",
+   "type": "flowchart",
+   "chars": 1065,
+   "nodes": 6,
+   "mermaid": {
+    "ok": true,
+    "ms": 16,
+    "bytes": 20719
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.699999988079071,
+    "bytes": 6161
+   }
+  },
+  {
+   "file": "business-capability__Human-Resources.mmd",
+   "kind": "business capability",
+   "type": "flowchart",
+   "chars": 890,
+   "nodes": 5,
+   "mermaid": {
+    "ok": true,
+    "ms": 14.200000047683716,
+    "bytes": 17752
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.5,
+    "bytes": 5322
+   }
+  },
+  {
+   "file": "perspective__Administration__anchored-mermaidGraph.mmd",
+   "kind": "perspective",
+   "type": "flowchart",
+   "chars": 12877,
+   "nodes": 61,
+   "mermaid": {
+    "ok": true,
+    "ms": 169.5,
+    "bytes": 128485
+   },
+   "pele": {
+    "ok": true,
+    "ms": 3.600000023841858,
+    "bytes": 67049
+   }
+  },
+  {
+   "file": "perspective__Consumer.mmd",
+   "kind": "perspective",
+   "type": "flowchart",
+   "chars": 7484,
+   "nodes": 40,
+   "mermaid": {
+    "ok": true,
+    "ms": 101.29999995231628,
+    "bytes": 85259
+   },
+   "pele": {
+    "ok": true,
+    "ms": 3.700000047683716,
+    "bytes": 45032
+   }
+  },
+  {
+   "file": "perspective__Financial.mmd",
+   "kind": "perspective",
+   "type": "flowchart",
+   "chars": 3843,
+   "nodes": 20,
+   "mermaid": {
+    "ok": true,
+    "ms": 49,
+    "bytes": 46583
+   },
+   "pele": {
+    "ok": true,
+    "ms": 1.5999999642372131,
+    "bytes": 22689
+   }
+  },
+  {
+   "file": "lineage__Quickstart-OMAG-Server-Platform.mmd",
+   "kind": "lineage",
+   "type": "flowchart",
+   "chars": 31608,
+   "nodes": 157,
+   "mermaid": {
+    "ok": true,
+    "ms": 907,
+    "bytes": 428890
+   },
+   "pele": {
+    "ok": true,
+    "ms": 11.900000035762787,
+    "bytes": 210655
+   }
+  },
+  {
+   "file": "lineage__Quickstart-OMAG-Server-Platform__activityMermaidGraph.mmd",
+   "kind": "lineage",
+   "type": "flowchart",
+   "chars": 595,
+   "nodes": 2,
+   "mermaid": {
+    "ok": true,
+    "ms": 8.599999964237213,
+    "bytes": 11777
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.5,
+    "bytes": 2800
+   }
+  },
+  {
+   "file": "lineage__coco-user-directory-omsecrets__linkedAssets-0-userAccountTypePr.mmd",
+   "kind": "lineage",
+   "type": "pie",
+   "chars": 128,
+   "nodes": 0,
+   "mermaid": {
+    "ok": true,
+    "ms": 34.69999998807907,
+    "bytes": 4362
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.800000011920929,
+    "bytes": 2621
+   }
+  },
+  {
+   "file": "type-hierarchy__Root-Technology-Type.mmd",
+   "kind": "type hierarchy",
+   "type": "flowchart",
+   "chars": 2562,
+   "nodes": 10,
+   "mermaid": {
+    "ok": true,
+    "ms": 28,
+    "bytes": 29409
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.699999988079071,
+    "bytes": 11648
+   }
+  },
+  {
+   "file": "portal-built__governance-metrics-flow.mmd",
+   "kind": "portal-built",
+   "type": "flowchart",
+   "chars": 457,
+   "nodes": 4,
+   "mermaid": {
+    "ok": true,
+    "ms": 12.699999988079071,
+    "bytes": 15051
+   },
+   "pele": {
+    "ok": true,
+    "ms": 0.800000011920929,
+    "bytes": 3423
+   }
+  }
+ ]
+}

@@ -51,6 +51,7 @@ function cell(r){return r.ok?'<span class="ok">drew</span> '+r.ms.toFixed(1)+' m
     tb.appendChild(tr);
   }
   var R=window.__results;document.getElementById('sum').textContent='done: '+R.length+' sources; mermaid.js drew '+R.filter(r=>r.mermaid.ok).length+', Pele drew '+R.filter(r=>r.pele.ok).length;
+  if(q.get('save')==='1'){await fetch('results',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({mermaid:'11.17.2',pele:'1.13.0',note:'one cold run, one browser; timings in ms',rows:R},null,1)});}
   window.__done=true;
 })();
 </script>

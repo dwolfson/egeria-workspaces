@@ -7,16 +7,23 @@
 #
 #   docker compose -f docker-compose.yaml up -d
 #
-# Phoenix has no authentication by default, so its ports are bound to loopback
+# Sign-in is off (PHOENIX_ENABLE_AUTH=false), so its ports are bound to loopback
 # only, whatever EGERIA_BIND_IP says. Reach it remotely through an SSH tunnel.
+# Sign-in is also off for every container on egeria_network, which can reach it
+# as http://phoenix:6006 without a key.
+#
+# From Phoenix 23, sign-in is on by default whenever Phoenix listens on anything
+# but loopback, as it does inside this container; then trace exports without an
+# API key get 401. The image is pinned so a new release cannot change this unseen.
 
 services:
   phoenix:
-    image: arizephoenix/phoenix:latest
+    image: arizephoenix/phoenix:23.2.0@sha256:1da28a01ffc354d504210ba015c8feed2830691ba3b7d7142c55fd803e13aa21
     container_name: phoenix
     restart: unless-stopped
     environment:
       PHOENIX_WORKING_DIR: /mnt/data # SQLite trace store lives on the volume
+      PHOENIX_ENABLE_AUTH: "false" # Sign-in off; see the note above
     volumes:
       - phoenix-data:/mnt/data # Traces survive restarts
     ports:

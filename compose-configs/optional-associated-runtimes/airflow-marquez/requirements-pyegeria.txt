@@ -1,0 +1,4 @@
+# Installed into its own virtual environment, /opt/pyegeria, not into Airflow's: pyegeria's dependencies
+# conflict with Airflow's constraints.  Not used by the coco-dags (they call Egeria's REST APIs directly);
+# it is there for your own DAGs.  Same minimum as the rest of the workspaces.
+pyegeria>=6.3.15

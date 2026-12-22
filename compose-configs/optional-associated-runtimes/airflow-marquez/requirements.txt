@@ -1,8 +1,13 @@
-apache-airflow-providers-openlineage>=2.21.0
-apache-airflow-providers-postgres
-confluent-kafka>=2.16.2
+# Installed into the Airflow image by the Dockerfile, under Airflow's constraints file for the base image's
+# Airflow and Python (constraints-3.3.2/constraints-3.13.txt).  Every minimum here must be one that file allows,
+# or the build fails.  Keep apache-airflow pinned to the base image's version so pip cannot move it.
+# pyegeria is not here: see requirements-pyegeria.txt.
+apache-airflow==3.3.2
 
-pyegeria>=6.1.16
-apache-airflow-providers-apache-kafka
+# 2.20.1 is what the base image ships and the constraints pin; it has the [openlineage] emission_policy option.
+apache-airflow-providers-openlineage>=2.20.1
+apache-airflow-providers-postgres>=7.0.2
+apache-airflow-providers-apache-kafka>=2.0.0
+confluent-kafka>=2.15.1
 
 unitycatalog

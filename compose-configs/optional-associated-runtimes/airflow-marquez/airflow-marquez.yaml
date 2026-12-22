@@ -4,7 +4,7 @@ name: airflow-marquez
 
 x-airflow-common: &airflow-common
   build: .
-  image: airflow-egeria:3.3.1
+  image: airflow-egeria:3.3.2
   user: "${AIRFLOW_UID:-50000}:0"
   env_file:
     - .env
@@ -34,6 +34,10 @@ x-airflow-common: &airflow-common
     # Adds Egeria's egeria_informationSupplyChain run facet to the coco-dags tasks' events.  The function lives in
     # the coco-dags bundle, which Airflow does not put on the import path, so PYTHONPATH adds it.
     AIRFLOW__OPENLINEAGE__CUSTOM_RUN_FACETS: 'coco_lineage_facets.information_supply_chain'
+    # No task events from the coco-dags' wait_for_* sensors.  In reschedule mode every check (about once a minute)
+    # is a new try, and each one sent a START event with no inputs or outputs: about 90% of all events.  DAG run
+    # events, and the events of the load and apply tasks, which carry the lineage, are unchanged.
+    AIRFLOW__OPENLINEAGE__EMISSION_POLICY: '[{"scope": {"dag_id": "coco_.*", "task_id": "wait_for_(changes|deliveries)"}, "match_mode": "regex", "controls": {"emit_task_events": false}}]'
     PYTHONPATH: '/opt/airflow/coco-dags'
 
     AIRFLOW__API__PORT: "8072"

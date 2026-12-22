@@ -18,7 +18,22 @@ as soon as their data changes; and the `coco_subscriptions_*` DAGs, which apply 
 deliver to the subscribing systems. See [its README](../../../exchange-quickstart/coco-dags/README.md). 
 
 
-The pyegeria and OpenLineage python packages are installed into the Airflow Docker image for your use.
+The OpenLineage python packages are installed into the Airflow Docker image for your use. pyegeria is installed too,
+in its own virtual environment, `/opt/pyegeria`, because its dependencies conflict with the versions Airflow pins.
+To use it from a DAG, run the task in that environment:
+
+```python
+from airflow.sdk import task
+
+@task.external_python(python="/opt/pyegeria/bin/python")
+def list_assets(platform_url: str, user_id: str, password: str):
+    from pyegeria import EgeriaTech   # imported inside the task: pyegeria isn't in Airflow's own environment
+    ...
+```
+
+`ExternalPythonOperator(python="/opt/pyegeria/bin/python", ...)` does the same. Airflow isn't installed in that
+environment, so the task can't read the Airflow context (`ti`, `ds` and so on): pass what it needs as arguments.
+The coco-dags don't use pyegeria; they call Egeria's REST APIs directly.
 Airflow emits an OpenLineage event as each task starts and finishes. By default each event goes to two places
 (a composite transport):
 
